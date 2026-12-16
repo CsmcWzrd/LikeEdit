@@ -1,0 +1,14 @@
+7f8044e00000-7f8044e28000 r--p 00000000 fe:10 530447                     /workspace/scratch/be6a607e15e3/platform/sysroots/ubuntu2204/lib/x86_64-linux-gnu/libc.so.6
+7f8044e28000-7f8044fbd000 r-xp 00028000 fe:10 530447                     /workspace/scratch/be6a607e15e3/platform/sysroots/ubuntu2204/lib/x86_64-linux-gnu/libc.so.6
+7f8044fbd000-7f8045015000 r--p 001bd000 fe:10 530447                     /workspace/scratch/be6a607e15e3/platform/sysroots/ubuntu2204/lib/x86_64-linux-gnu/libc.so.6
+7f8045015000-7f8045019000 r--p 00214000 fe:10 530447                     /workspace/scratch/be6a607e15e3/platform/sysroots/ubuntu2204/lib/x86_64-linux-gnu/libc.so.6
+7f8045019000-7f804501b000 rw-p 00218000 fe:10 530447                     /workspace/scratch/be6a607e15e3/platform/sysroots/ubuntu2204/lib/x86_64-linux-gnu/libc.so.6
+7f8045124000-7f804512c000 r--p 00000000 fe:10 540775                     /workspace/scratch/be6a607e15e3/platform/binaries/ubuntu22.04-x86_64/likeedit
+7f804512c000-7f8045142000 r-xp 00007000 fe:10 540775                     /workspace/scratch/be6a607e15e3/platform/binaries/ubuntu22.04-x86_64/likeedit
+7f8045142000-7f8045143000 r--p 0001c000 fe:10 540775                     /workspace/scratch/be6a607e15e3/platform/binaries/ubuntu22.04-x86_64/likeedit
+7f8045143000-7f8045144000 rw-p 0001c000 fe:10 540775                     /workspace/scratch/be6a607e15e3/platform/binaries/ubuntu22.04-x86_64/likeedit
+7f8045154000-7f8045156000 r--p 00000000 fe:10 530444                     /workspace/scratch/be6a607e15e3/platform/sysroots/ubuntu2204/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2
+7f8045156000-7f8045180000 r-xp 00002000 fe:10 530444                     /workspace/scratch/be6a607e15e3/platform/sysroots/ubuntu2204/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2
+7f8045180000-7f804518b000 r--p 0002c000 fe:10 530444                     /workspace/scratch/be6a607e15e3/platform/sysroots/ubuntu2204/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2
+7f804518c000-7f804518e000 r--p 00037000 fe:10 530444                     /workspace/scratch/be6a607e15e3/platform/sysroots/ubuntu2204/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2
+7f804518e000-7f8045190000 rw-p 00039000 fe:10 530444                     /workspace/scratch/be6a607e15e3/platform/sysroots/ubuntu2204/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2

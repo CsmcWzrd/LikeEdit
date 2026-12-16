@@ -1,0 +1,24 @@
+ LikeEdit DIRECTORY DIFF | READ ONLY | recursive                                                    
+ left                                             right                                             
+> changed           changed.txt                                                                     
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+ 2 entries | 1 differences | 0 errors | differences only | selected 1/1                             
+ Enter view  f filter  n/p difference  arrows scroll  r rescan  ? help  q quit                      

@@ -1,0 +1,164 @@
+{
+  "version": "LikeEdit 1.4.0",
+  "binary": "/workspace/scratch/be6a607e15e3/build-release/likeedit",
+  "binary_sha256": "c6a71fa7347c58c0c0233a5f7fae0f1d7ea98ac3d6c14411b43bf477fbaccc33",
+  "method": "Captured output of the built application on Linux through real POSIX pseudo-terminals. ANSI terminal cells rendered exactly using Pillow.",
+  "not_a_desktop_screenshot": true,
+  "no_invented_ui": true,
+  "font": "/usr/share/fonts/truetype/dejavu/DejaVuSansMono.ttf",
+  "palette": "Campbell 16-color ANSI palette",
+  "note": "Graphical history could not run: Xorg could not create sockets in this executor. File History shows the real terminal fallback.",
+  "captures": [
+    {
+      "name": "LikeEdit-1.4.0-Editor.png",
+      "dimensions": [
+        1560,
+        832
+      ],
+      "argv": [
+        "/workspace/scratch/be6a607e15e3/build-release/likeedit",
+        "after/include/project.h",
+        "after/tools/report.py",
+        "after/README.md",
+        "after/src/main.c"
+      ],
+      "input_keys_hex": [
+        "6a6a6a6a6a6a6a6a6a4120"
+      ],
+      "raw_bytes": 151152,
+      "raw_sha256": "614803f2dd15fd0829d32bc0befb8ca8e819d7ddf32f4cd1cdff37a896c8f390",
+      "plain_sha256": "718902b11cb67b507f6235cff24ed9ff6d3b8da7aeeba6faad9703108909950f",
+      "image_sha256": "553739f8235772b767f29091b7bfa7cacccd582ba1ee7b4ec756087f7bed48ad",
+      "terminal": [
+        130,
+        32
+      ],
+      "cursor_visible": true,
+      "capture_method": "Real POSIX pseudo-terminal; exact ANSI cells rendered with Pillow",
+      "expected_screen_text": [
+        "LikeEdit [EDIT]",
+        "main.c *",
+        "worker_count = 4",
+        "project.h"
+      ],
+      "exit_code": 0,
+      "terminal_settings_restored": true
+    },
+    {
+      "name": "LikeEdit-1.4.0-File-Diff.png",
+      "dimensions": [
+        1560,
+        832
+      ],
+      "argv": [
+        "/workspace/scratch/be6a607e15e3/build-release/likeedit",
+        "-d",
+        "before/src/main.c",
+        "after/src/main.c"
+      ],
+      "input_keys_hex": [],
+      "raw_bytes": 18734,
+      "raw_sha256": "8ecd6869d2edc3ec3d378cb335d513f50b4cc13b194dd89d1c1c98aa423019c9",
+      "plain_sha256": "f311afb015ec07ef9c207572a26a1b9585ab5e59ddc3bb8251ef5f67f52bfb27",
+      "image_sha256": "555f37738b27594a1db91d7ad4f8b9788ad0cc92ec3d8dcd361e7c8e91c7a9b9",
+      "terminal": [
+        130,
+        32
+      ],
+      "cursor_visible": false,
+      "capture_method": "Real POSIX pseudo-terminal; exact ANSI cells rendered with Pillow",
+      "expected_screen_text": [
+        "LikeEdit DIFF | READ ONLY | DIFFERENT",
+        "> LEFT",
+        "RIGHT",
+        "before/src/main.c",
+        "after/src/main.c"
+      ],
+      "exit_code": 1,
+      "terminal_settings_restored": true
+    },
+    {
+      "name": "LikeEdit-1.4.0-Directory-Diff.png",
+      "dimensions": [
+        1560,
+        832
+      ],
+      "argv": [
+        "/workspace/scratch/be6a607e15e3/build-release/likeedit",
+        "-d",
+        "before",
+        "after"
+      ],
+      "input_keys_hex": [
+        "6e6e6e"
+      ],
+      "raw_bytes": 51840,
+      "raw_sha256": "359b6ab68dd91cf46898c2579e445142b8130bf1a334d94a336b9454f3ac1896",
+      "plain_sha256": "176fbf949cc60e1c19356ea8ad30b9b08596c3ab536beada74c246f81623b756",
+      "image_sha256": "923d6d5658144e52350b098c965531f1d44863758a82a47eaf9d5c7146fccdcb",
+      "terminal": [
+        130,
+        32
+      ],
+      "cursor_visible": false,
+      "capture_method": "Real POSIX pseudo-terminal; exact ANSI cells rendered with Pillow",
+      "expected_screen_text": [
+        "LikeEdit DIRECTORY DIFF",
+        "binary-different",
+        "type-mismatch",
+        "left-only",
+        "right-only",
+        "0 errors"
+      ],
+      "exit_code": 1,
+      "terminal_settings_restored": true
+    },
+    {
+      "name": "LikeEdit-1.4.0-File-History.png",
+      "dimensions": [
+        1560,
+        832
+      ],
+      "argv": [
+        "/workspace/scratch/be6a607e15e3/build-release/likeedit",
+        "after/README.md",
+        "after/CMakeLists.txt",
+        "after/Makefile",
+        "after/.editorconfig",
+        "after/config/defaults.json",
+        "after/docs/build.md",
+        "after/docs/usage.md",
+        "after/docs/release-notes.md",
+        "after/tests/test_config.c",
+        "after/tests/test_format.c",
+        "after/src/config.c",
+        "after/src/format.c",
+        "after/tools/report.py",
+        "after/include/project.h",
+        "after/src/main.c"
+      ],
+      "input_keys_hex": [
+        "3a686973746f727920746578740d",
+        "6a6a"
+      ],
+      "raw_bytes": 236528,
+      "raw_sha256": "f37efd35fd624eebf51d62c15b637d0d5819ac82f9e0269738a05ca598467877",
+      "plain_sha256": "49a1578bdbc6b535d550984444a61c5c331ac50523bd874a8a90f2a0d736d3ca",
+      "image_sha256": "c047e311022801cb29e76e7ff2184b6e00c20c7fe49b37582b1758e2ed89a43e",
+      "terminal": [
+        130,
+        32
+      ],
+      "cursor_visible": false,
+      "capture_method": "Real POSIX pseudo-terminal; exact ANSI cells rendered with Pillow",
+      "expected_screen_text": [
+        "HISTORY |",
+        "/ 8192 files",
+        "newest first | terminal window",
+        "Double-click or Enter: open a new tab"
+      ],
+      "exit_code": 0,
+      "terminal_settings_restored": true
+    }
+  ]
+}

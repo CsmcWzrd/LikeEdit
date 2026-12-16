@@ -1,0 +1,191 @@
+{
+  "conio-ncurses": {
+    "version": "1.0.0",
+    "source_archive": "conio-ncurses-1.0.0.zip",
+    "library_file_id": "libfile_669c0d325fd48191a2f8ec6ef7237288",
+    "archive_sha256": "64fd2ea51f3413a9fe2079ac4dac1f30db176fb2652c5e4131e26a443f05cdd0",
+    "source_unmodified": true,
+    "files": [
+      {
+        "path": ".github/workflows/ci.yml",
+        "bytes": 1173,
+        "sha256": "727759e9d39faaa6c3f42d85c346cd2e50e9b86f80f3ac3330706a97fe448ad5"
+      },
+      {
+        "path": ".gitignore",
+        "bytes": 306,
+        "sha256": "ad62363dd47630b00abdca93fe6a4aaf5ddd6479210719da39289277a4dc5985"
+      },
+      {
+        "path": "CMakeLists.txt",
+        "bytes": 4053,
+        "sha256": "df9c22f07c0afd127aa70ce97f1f40a43c064e9e5893c9f57630b748c81ef063"
+      },
+      {
+        "path": "LICENSE",
+        "bytes": 1083,
+        "sha256": "7a45aaf1c62c6131c79bbae798da0b528af7eb2db3a2ae594de94ec5669ead5c"
+      },
+      {
+        "path": "Makefile",
+        "bytes": 2259,
+        "sha256": "61cc86638d3c26aacf7c22ce580bf0f5a5f481482a8676569e8d55b33c79e62f"
+      },
+      {
+        "path": "Makefile.am",
+        "bytes": 779,
+        "sha256": "357781a758c5d180b447f7bacda7cb84874a177013944a1f21add1478627af24"
+      },
+      {
+        "path": "Makefile.in",
+        "bytes": 48799,
+        "sha256": "40c210b7704c01e231878fb8a9f37e24cd9521d36d4dd397d1ab13c4e496adb1"
+      },
+      {
+        "path": "README.md",
+        "bytes": 6653,
+        "sha256": "7e59caffdc39bd90d9d0f80b623a86b28a47e15fa2d2f2b25e755b3808bc8e38"
+      },
+      {
+        "path": "aclocal.m4",
+        "bytes": 48793,
+        "sha256": "075881aec323ea8326478adf248f245d93467397dd2e65407cfbfb2c57e594d4"
+      },
+      {
+        "path": "cmake/conio.pc.in",
+        "bytes": 321,
+        "sha256": "38158e069fc47afb843ffe882b9417284f61f112ba4fceb5dfafc3dfd8a910a6"
+      },
+      {
+        "path": "cmake/conioConfig.cmake.in",
+        "bytes": 374,
+        "sha256": "9aa694813d5841f40a7c82a8206b76f1e37d2f18150d217a8cd6b8d1f87deee3"
+      },
+      {
+        "path": "compile",
+        "bytes": 7621,
+        "sha256": "07089708e9aba8bcd58d7d4b150a6a7d9f6669dda23a169e6609a448332b9800"
+      },
+      {
+        "path": "config.guess",
+        "bytes": 50743,
+        "sha256": "e3d148130e9151735f8b9a8e69a70d06890ece51468a9762eb7ac0feddddcc2f"
+      },
+      {
+        "path": "config.h.in",
+        "bytes": 2016,
+        "sha256": "3dc8438fed045172bb96d0f50db4f0107fd3566f977fb70ad03e95a6cdac96ff"
+      },
+      {
+        "path": "config.sub",
+        "bytes": 39713,
+        "sha256": "11c54f55c3ac99e5d2c3dc2bb0bcccbf69f8223cc68f6b2438daa806cf0d16d8"
+      },
+      {
+        "path": "configure",
+        "bytes": 499482,
+        "sha256": "829f6e5f6e1bd8ddd9fe1837d62453a439869584bf804f0a1a9a6716678f7923"
+      },
+      {
+        "path": "configure.ac",
+        "bytes": 931,
+        "sha256": "f987ec69f5e92bdaf13264a14851d6d50e7251a3310a737fa4c578b9da0ea5c2"
+      },
+      {
+        "path": "depcomp",
+        "bytes": 23695,
+        "sha256": "62cde010a373e569b5921b8ef1ef34e1f47f2c7b62086c7e8b4a67e4737b79c2"
+      },
+      {
+        "path": "docs/API.md",
+        "bytes": 2879,
+        "sha256": "85dfb9125459113c694928ed4e4955d2589defa62a5b1227182fbdf0f4306bce"
+      },
+      {
+        "path": "docs/conio.3",
+        "bytes": 1060,
+        "sha256": "b9253c7085d95bb9d4ff83bb2eedd34d9d8f1381f47434f761ff2b49d740974f"
+      },
+      {
+        "path": "examples/demo.c",
+        "bytes": 744,
+        "sha256": "e69917ff89ffc82b16cf3eb9dc9b0838b971329a63ae15ac4ffbba2c42083d0b"
+      },
+      {
+        "path": "examples/legacy_demo.c",
+        "bytes": 335,
+        "sha256": "b41fcd43237e832fac0ef0b30cdc3d7f3d45f7eec7b664c4ed04de9b11143d50"
+      },
+      {
+        "path": "include/conio.h",
+        "bytes": 7047,
+        "sha256": "97a7c8f9d92c8717e2da33841e5689e641fb47b3e590b612b38946a70ebb6946"
+      },
+      {
+        "path": "install-sh",
+        "bytes": 15437,
+        "sha256": "250865025dcfc1b511e3899a16f793a7d7717d3ac2af1bdea8af9171bf1dc9ff"
+      },
+      {
+        "path": "ltmain.sh",
+        "bytes": 337397,
+        "sha256": "f4c6251287177fd47c83fbf79584239d6bd9cf07342e8149cccf168a44bd7efb"
+      },
+      {
+        "path": "m4/libtool.m4",
+        "bytes": 311813,
+        "sha256": "467f27ce41c9b69519ddade6c3f9ebe360633591c3402430db69c0e7a48e7206"
+      },
+      {
+        "path": "m4/ltoptions.m4",
+        "bytes": 15441,
+        "sha256": "4cc29b667909fcde7a08c984367bce1a1902c860acf8774794484a2e1adeb07b"
+      },
+      {
+        "path": "m4/ltsugar.m4",
+        "bytes": 4395,
+        "sha256": "4f022724d2703c0c318eed04e04e833b82761b0a0cc02c865d0b7c1e5b2c6aba"
+      },
+      {
+        "path": "m4/ltversion.m4",
+        "bytes": 714,
+        "sha256": "40207e691ec7d3f06cedd592e50e44d7bc187b21ad791aeabdd50871b6606799"
+      },
+      {
+        "path": "m4/lt~obsolete.m4",
+        "bytes": 6151,
+        "sha256": "5a416905cc27c5d99ff81b61b9cf6a85c168b80178bb88f4c3eaf2e8f76c8cac"
+      },
+      {
+        "path": "missing",
+        "bytes": 7728,
+        "sha256": "1509d72c676d3b757ab9a0b251cb4c2ff5f1391d694839e71091358cb5e18f69"
+      },
+      {
+        "path": "src/conio.c",
+        "bytes": 19911,
+        "sha256": "1daa6e011ff6e935a851ef494b99368afab1069cd9d0ed8760bc62f2cdc2a899"
+      },
+      {
+        "path": "test-driver",
+        "bytes": 5215,
+        "sha256": "05d9c1057354db27b965fcd154860f938186324ccd72fdb8c5767083194c8b5a"
+      },
+      {
+        "path": "tests/run_pty.py",
+        "bytes": 1663,
+        "sha256": "9bf845a8f2790783f3735cdb852584aed7c57a80d0429d45f5f5ded745adbb75"
+      },
+      {
+        "path": "tests/run_pty.sh",
+        "bytes": 92,
+        "sha256": "9518eeb2e5d4dbd12c138685eb5de6112f3203c088b7305569daa229990d61b7"
+      },
+      {
+        "path": "tests/smoke.c",
+        "bytes": 2615,
+        "sha256": "4c1f781cac2582c2f515b6e4fa547be39a10b91234c2bc00881e27eb10dda59f"
+      }
+    ]
+  }
+}

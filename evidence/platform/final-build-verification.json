@@ -1,0 +1,33 @@
+{
+  "status": "pass",
+  "source_inputs_unchanged_since_rebuild": true,
+  "binaries": {
+    "windows10-x64": {
+      "sha256": "f8ece374fad3cce60a3224114216e56ebf0e732ace9700f81ebd58aab4058af0",
+      "bytes": 375296,
+      "source_hashes_verified": true,
+      "headers_verified": true,
+      "build_audit": "binaries/windows10-x64/build-audit.json",
+      "manifest_verified": true,
+      "native_execution": "pending"
+    },
+    "fedora22-x86_64": {
+      "sha256": "129ff98fb2d5502c68ad47d1b78dbb8183739bdf1b9b400c3573caf837e3ddac",
+      "bytes": 460232,
+      "source_hashes_verified": true,
+      "headers_verified": true,
+      "build_audit": "binaries/fedora22-x86_64/build-audit.json",
+      "runtime_tests": "runtime-fedora22/runtime-tests.json",
+      "native_target_kernel_tested": false
+    },
+    "ubuntu22.04-x86_64": {
+      "sha256": "0f29e81e937a078bc4dfb5801e6309bb39e6ee07db42da35b36909a286241c26",
+      "bytes": 452312,
+      "source_hashes_verified": true,
+      "headers_verified": true,
+      "build_audit": "binaries/ubuntu22.04-x86_64/build-audit.json",
+      "runtime_tests": "runtime-ubuntu2204/runtime-tests.json",
+      "native_target_kernel_tested": false
+    }
+  }
+}

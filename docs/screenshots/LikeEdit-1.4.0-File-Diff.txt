@@ -1,0 +1,32 @@
+> LEFT                                                             RIGHT                                                          
+before/src/main.c                                                after/src/main.c                                                 
+  1 |/* Sample project: prepare a build plan. */                |  1 |/* Sample project: prepare a build plan. */                 
+  2 |#include <stdio.h>                                         |  2 |#include <stdio.h>                                          
+  3 |#include <string.h>                                        |  3 |#include <string.h>                                         
+  4 |#include "project.h"                                       |  4 |#include "project.h"                                        
+  5 |                                                           |  5 |                                                            
+> 6 |static const unsigned worker_count = 2; [LF]               |> 6 |static const unsigned worker_count = 4; [LF]                
+  7 |static const char *output_dir = "build"; [LF]              |  7 |static const char *output_dir = "out/release"; [LF]         
+  8 |                                                           |  8 |                                                            
+  9 |int run_project(const char *name)                          |  9 |int run_project(const char *name)                           
+ 10 |{                                                          | 10 |{                                                           
+ 11 |    if (name == NULL) { [LF]                               | 11 |    if (name == NULL || *name == '\0') { [LF]               
+ 12 |        return 1; [LF]                                     | 12 |        return 2; [LF]                                      
+ 13 |    }                                                      | 13 |    }                                                       
+ 14 |                                                           | 14 |                                                            
+ 15 |    printf("Project: %s\n", name);                         | 15 |    printf("Project: %s\n", name);                          
+ 16 |    printf("Workers: %u\n", worker_count);                 | 16 |    printf("Workers: %u\n", worker_count);                  
+ 17 |    printf("Output: %s\n", output_dir);                    | 17 |    printf("Output: %s\n", output_dir);                     
+  ~                                                             | 18 |    puts("Build plan is ready."); [LF]                      
+ 18 |    return 0;                                              | 19 |    return 0;                                               
+ 19 |}                                                          | 20 |}                                                           
+ 20 |                                                           | 21 |                                                            
+ 21 |int main(int argc, char **argv)                            | 22 |int main(int argc, char **argv)                             
+ 22 |{                                                          | 23 |{                                                           
+ 23 |    const char *name = argc > 1 ? argv[1] : "demo";        | 24 |    const char *name = argc > 1 ? argv[1] : "demo";         
+ 24 |    return run_project(name);                              | 25 |    return run_project(name);                               
+ 25 |}                                                          | 26 |}                                                           
+                                                                |                                                                 
+                                                                |                                                                 
+ LikeEdit DIFF | READ ONLY | DIFFERENT | row 6/26 | change 1/3                                                                    
+ n/p change  Tab pane  arrows scroll  r refresh  ? help  q/Esc quit                                                               

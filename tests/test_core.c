@@ -1,173 +1,137 @@
-#include "editor_core.h"
-#include "syntax.h"
+#define _POSIX_C_SOURCE 200809L
+#include "editor.h"
+#include "platform.h"
+#include <assert.h>
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>
-
-static int passes = 0;
-#define CHECK(expr) do { if (!(expr)) { fprintf(stderr, "FAILED %s at %s:%d\n", #expr, __FILE__, __LINE__); return 0; } passes++; } while (0)
-
-static int test_text_operations(void) {
-    EdWorkspace ws;
-    EdBuffer *b;
-    ed_workspace_init(&ws);
-    CHECK(ed_workspace_new(&ws));
-    b = ed_workspace_current(&ws);
-    CHECK(b && b->line_count == 1 && b->lines[0].length == 0);
-    CHECK(ed_buffer_insert(b, "Hello", 5));
-    CHECK(b->col == 5 && !strcmp(b->lines[0].text, "Hello"));
-    ed_buffer_move_left(b);
-    CHECK(b->col == 4);
-    CHECK(ed_buffer_insert(b, "!", 1));
-    CHECK(!strcmp(b->lines[0].text, "Hell!o"));
-    CHECK(ed_buffer_split(b));
-    CHECK(b->line_count == 2 && !strcmp(b->lines[0].text, "Hell!") && !strcmp(b->lines[1].text, "o"));
-    CHECK(b->row == 1 && b->col == 0);
-    CHECK(ed_buffer_backspace(b));
-    CHECK(b->line_count == 1 && !strcmp(b->lines[0].text, "Hell!o"));
-    ed_buffer_go(b, 0);
-    CHECK(ed_buffer_delete(b));
-    CHECK(!strcmp(b->lines[0].text, "ell!o"));
-    CHECK(ed_buffer_insert_line(b, 1));
-    CHECK(b->row == 1 && b->line_count == 2);
-    CHECK(ed_buffer_delete_line(b));
-    CHECK(b->line_count == 1 && !strcmp(b->lines[0].text, "ell!o"));
-    CHECK(ed_buffer_delete_line(b));
-    CHECK(b->line_count == 1 && !strcmp(b->lines[0].text, ""));
-    ed_workspace_dispose(&ws);
-    return 1;
+#include <sys/stat.h>
+#ifdef _WIN32
+#include <windows.h>
+#include <io.h>
+#include <direct.h>
+#define unlink _unlink
+#define rmdir _rmdir
+static char *le_test_mkdtemp(char *name) {
+    char temp[MAX_PATH],candidate[MAX_PATH];
+    if(!GetTempPathA(MAX_PATH,temp)||!GetTempFileNameA(temp,"led",0,candidate))return NULL;
+    DeleteFileA(candidate);
+    if(!CreateDirectoryA(candidate,NULL))return NULL;
+    strcpy(name,candidate);return name;
 }
+#else
+#include <unistd.h>
+#define le_test_mkdtemp mkdtemp
+#endif
 
-static int test_unicode(void) {
-    const char *text = "a\xE2\x82\xAC\xE4\xB8\xAD"; /* a, EUR, CJK */
-    char encoded[4];
-    EdWorkspace ws;
-    EdBuffer *b;
-    ed_workspace_init(&ws);
-    CHECK(ed_utf8_valid((const unsigned char *)text, strlen(text)));
-    CHECK(!ed_utf8_valid((const unsigned char *)"\xC0\x80", 2));
-    CHECK(!ed_utf8_valid((const unsigned char *)"\xED\xA0\x80", 3));
-    CHECK(!ed_utf8_valid((const unsigned char *)"\xF4\x90\x80\x80", 4));
-    CHECK(ed_utf8_count(text, strlen(text)) == 3);
-    CHECK(ed_utf8_offset(text, strlen(text), 2) == 4);
-    CHECK(ed_utf8_prev(text, 7) == 4);
-    CHECK(ed_utf8_next(text, strlen(text), 1) == 4);
-    CHECK(ed_utf8_encode(0x1F680, encoded) == 4);
-    CHECK(ed_utf8_valid((const unsigned char *)encoded, 4));
-    CHECK(ed_workspace_new(&ws));
-    b = ed_workspace_current(&ws);
-    CHECK(ed_buffer_insert(b, text, strlen(text)));
-    CHECK(ed_utf8_count(b->lines[0].text, b->col) == 3);
-    ed_buffer_move_left(b);
-    CHECK(b->col == 4);
-    CHECK(ed_buffer_backspace(b));
-    CHECK(!strcmp(b->lines[0].text, "a\xE4\xB8\xAD"));
-    ed_workspace_dispose(&ws);
-    return 1;
+static int checks=0;
+#define CHECK(x) do {checks++; if(!(x)){fprintf(stderr,"FAIL %s:%d: %s\n",__FILE__,__LINE__,#x);exit(1);}}while(0)
+static void write_bytes(const char *p,const void *data,size_t n) {
+    FILE *f=fopen(p,"wb"); CHECK(f!=NULL);
+    CHECK(fwrite(data,1,n,f)==n);
+    CHECK(fclose(f)==0);
 }
-
-static int test_workspace(void) {
-    EdWorkspace ws;
-    ed_workspace_init(&ws);
-    CHECK(ed_workspace_new(&ws));
-    CHECK(ed_workspace_new(&ws));
-    CHECK(ed_workspace_new(&ws));
-    CHECK(ws.count == 3 && ws.active == 2);
-    CHECK(ed_workspace_switch(&ws, 0));
-    CHECK(ed_workspace_close(&ws, 1));
-    CHECK(ws.count == 2 && ws.active == 0);
-    CHECK(ed_workspace_switch(&ws, 1));
-    CHECK(ed_workspace_close(&ws, 0));
-    CHECK(ws.count == 1 && ws.active == 0);
-    CHECK(!ed_workspace_switch(&ws, 2));
-    ed_workspace_dispose(&ws);
-    return 1;
+static size_t read_bytes(const char *p,char *data,size_t cap) {
+    FILE *f=fopen(p,"rb");CHECK(f!=NULL);
+    size_t n=fread(data,1,cap,f);CHECK(!ferror(f));CHECK(fclose(f)==0);return n;
 }
-
-static int read_bytes(const char *path, unsigned char *dst, size_t *count) {
-    FILE *f = fopen(path, "rb");
-    long n;
-    if (!f) return 0;
-    if (fseek(f, 0, SEEK_END) || (n = ftell(f)) < 0 || n > 10000 || fseek(f, 0, SEEK_SET)) { fclose(f); return 0; }
-    *count = fread(dst, 1, (size_t)n, f);
-    fclose(f);
-    return *count == (size_t)n;
-}
-
-static int test_io(void) {
-    const char *source = "likeedit_test_source.tmp";
-    const char *output = "likeedit_test_output.tmp";
-    const unsigned char payload[] = { 0xEF,0xBB,0xBF,'a','\r','\n','b','\r','\n' };
-    unsigned char data[10000];
-    size_t count = 0;
-    FILE *f = fopen(source, "wb");
-    EdWorkspace ws;
-    EdBuffer *b;
-    char err[256] = {0};
-    if (!f) return 0;
-    CHECK(fwrite(payload, 1, sizeof(payload), f) == sizeof(payload));
-    CHECK(fclose(f) == 0);
-    ed_workspace_init(&ws);
-    CHECK(ed_workspace_open(&ws, source, err, sizeof(err)));
-    b = ed_workspace_current(&ws);
-    CHECK(b->line_count == 3 && b->crlf && b->has_utf8_bom);
-    CHECK(!strcmp(b->lines[0].text, "a") && !strcmp(b->lines[1].text, "b") && !strcmp(b->lines[2].text, ""));
-    CHECK(ed_buffer_save(b, output, err, sizeof(err)));
-    CHECK(read_bytes(output, data, &count));
-    CHECK(count == sizeof(payload) && memcmp(data, payload, sizeof(payload)) == 0);
-    CHECK(ed_workspace_open(&ws, output, err, sizeof(err)) && ws.count == 1);
-    ed_workspace_dispose(&ws);
-    remove(source);
-    remove(output);
-    return 1;
-}
-
-static int test_syntax(void) {
-    const char *start = "int a = 42; /* note";
-    const char *end = " continued */ return \"okay\";";
-    const char *py = "def hello(x): # greeting";
-    unsigned char colors[256];
-    int block = 0;
-    CHECK(ed_syntax_detect("main.cpp") == ED_LANG_CPP);
-    CHECK(ed_syntax_detect("script.py") == ED_LANG_PYTHON);
-    CHECK(ed_syntax_detect("test.cs") == ED_LANG_CSHARP);
-    CHECK(ed_syntax_detect("config.json") == ED_LANG_JSON);
-    CHECK(ed_syntax_detect("Makefile") == ED_LANG_PLAIN);
-    ed_syntax_line(ED_LANG_C, start, strlen(start), colors, &block);
-    CHECK(colors[0] == ED_COLOR_KEYWORD && block == 1);
-    CHECK(colors[8] == ED_COLOR_NUMBER);
-    ed_syntax_line(ED_LANG_C, end, strlen(end), colors, &block);
-    CHECK(colors[0] == ED_COLOR_COMMENT && block == 0);
-    CHECK(colors[14] == ED_COLOR_KEYWORD);
-    ed_syntax_line(ED_LANG_PYTHON, py, strlen(py), colors, &block);
-    CHECK(colors[0] == ED_COLOR_KEYWORD);
-    CHECK(colors[strlen(py) - 1] == ED_COLOR_COMMENT);
-    return 1;
-}
-
-static int test_line_stress(void) {
-    EdWorkspace ws;
-    EdBuffer *b;
-    size_t i;
-    ed_workspace_init(&ws);
-    CHECK(ed_workspace_new(&ws));
-    b = ed_workspace_current(&ws);
-    for (i = 0; i < 2000; ++i) {
-        CHECK(ed_buffer_insert_line(b, b->row + 1));
-        CHECK(ed_buffer_insert(b, "test", 4));
-    }
-    CHECK(b->line_count == 2001);
-    CHECK(!strcmp(b->lines[1500].text, "test"));
-    ed_buffer_go(b, 0);
-    for (i = 0; i < 2000; ++i) CHECK(ed_buffer_delete_line(b));
-    CHECK(b->line_count == 1 && !strcmp(b->lines[0].text, "test"));
-    ed_workspace_dispose(&ws);
-    return 1;
-}
-
 int main(void) {
-    if (!test_text_operations() || !test_unicode() || !test_workspace() ||
-        !test_io() || !test_syntax() || !test_line_stress()) return 1;
-    printf("PASS: %d editor core checks\n", passes);
+    CHECK(le_utf8_validate("hello",5));
+    CHECK(le_utf8_validate("\xe2\x82\xac",3));
+    CHECK(le_utf8_validate("\xf0\x9f\x9a\x80",4));
+    CHECK(!le_utf8_validate("\xc0\xaf",2));
+    CHECK(!le_utf8_validate("\xf0\x90\x80",3));
+    CHECK(!le_utf8_validate("\xed\xa0\x80",3));
+    CHECK(!le_utf8_validate("a\0b",3));
+    CHECK(!strcmp(le_language("a.cpp"),"cpp"));
+    CHECK(!strcmp(le_language("b.py"),"python"));
+    CHECK(!strcmp(le_language("c.json"),"json"));
+    CHECK(!strcmp(le_language("file.noext"),"plain"));
+    LE_Editor e;le_editor_init(&e);
+    CHECK(le_editor_new(&e)==0);
+    LE_Buffer *b=le_current(&e);
+    CHECK(b && b->count==1);
+    CHECK(le_insert(b,"a\xe2\x82\xac\xf0\x9f\x9a\x80",8)==0);
+    CHECK(le_line_columns(&b->lines[0])==3);
+    CHECK(b->cx==3);
+    CHECK(le_line_byte_at(&b->lines[0],2)==4);
+    CHECK(le_backspace(b)==0);
+    CHECK(b->cx==2 && b->lines[0].bytes==4);
+    CHECK(le_split(b)==0);
+    CHECK(b->count==2 && b->cy==1 && b->cx==0);
+    CHECK(le_insert(b,"tail",4)==0);
+    le_move(b,2,0);
+    CHECK(le_delete(b)==0);
+    CHECK(b->count==1 && !strcmp(b->lines[0].text,"a\xe2\x82\xac" "tail"));
+    CHECK(le_open_line(b,1)==0);
+    CHECK(b->cy==0 && b->count==2);
+    CHECK(le_delete_line(b)==0);
+    CHECK(b->count==1);
+    CHECK(le_insert(b,"!",1)==0);
+    CHECK(le_editor_dirty(&e));
+    CHECK(le_editor_new(&e)==0);
+    CHECK(e.count==2);
+    CHECK(le_editor_switch(&e,0)==0);
+    CHECK(le_editor_close(&e,0)==-1);
+    CHECK(le_editor_close(&e,1)==0);
+    CHECK(e.count==1);
+    le_editor_free(&e);
+
+    char folder[512]="/tmp/likeedit-core-XXXXXX";
+    CHECK(le_test_mkdtemp(folder)!=NULL);
+    char path[1024],badpath[1024],newpath[1024],raw[256];
+    snprintf(path,sizeof(path),"%s/sample.txt",folder);
+    snprintf(badpath,sizeof(badpath),"%s/binary",folder);
+    snprintf(newpath,sizeof(newpath),"%s/copy.txt",folder);
+    const char data[]="\xef\xbb\xbf" "Hello\r\n" "World\r\n";
+    write_bytes(path,data,sizeof(data)-1);
+    LE_Editor files;le_editor_init(&files);
+    char error[256]={0};
+    CHECK(le_editor_open(&files,path,error,sizeof(error))==0);
+    LE_Buffer *loaded=le_current(&files);
+    CHECK(loaded->bom==1 && loaded->crlf==1);
+    CHECK(loaded->count==3 && loaded->lines[2].bytes==0);
+    CHECK(le_buffer_save(loaded,NULL,error,sizeof(error))==0);
+    size_t n=read_bytes(path,raw,sizeof(raw));
+    CHECK(n==sizeof(data)-1&&memcmp(raw,data,n)==0);
+    CHECK(le_buffer_save(loaded,newpath,error,sizeof(error))==0);
+    CHECK(!strcmp(loaded->path,newpath));
+    CHECK(le_editor_open(&files,newpath,error,sizeof(error))==0);
+    CHECK(files.count==1); /* switches to already-open buffer after Save As */
+    CHECK(le_insert(loaded,"z",1)==0);
+    CHECK(loaded->dirty);
+    /* A history selection must load a separate disk snapshot without replacing
+       a dirty tab, including when the same pathname is already open. */
+    CHECK(le_editor_open_new_tab(&files,newpath,error,sizeof(error))==0);
+    CHECK(files.count==2 && files.active==1);
+    LE_Buffer *reopened=le_current(&files);
+    CHECK(reopened!=loaded && !reopened->dirty);
+    CHECK(!strcmp(reopened->lines[0].text,"Hello"));
+    CHECK(!strcmp(loaded->lines[0].text,"zHello") && loaded->dirty);
+    CHECK(le_insert(reopened,"n",1)==0);
+    CHECK(!strcmp(reopened->lines[0].text,"nHello"));
+    CHECK(!strcmp(loaded->lines[0].text,"zHello"));
+    char missing[1024];snprintf(missing,sizeof(missing),"%s/missing.txt",folder);
+    CHECK(le_editor_open_new_tab(&files,missing,error,sizeof(error))==-1);
+    CHECK(files.count==2); /* stale history must never create an empty tab */
+    CHECK(le_buffer_save(loaded,NULL,error,sizeof(error))==0);
+    CHECK(!loaded->dirty);
+    const char nul[]={'a','\0','b'};
+    write_bytes(badpath,nul,sizeof(nul));
+    CHECK(le_editor_open(&files,badpath,error,sizeof(error))==-1);
+    CHECK(files.count==2);
+    le_editor_free(&files);
+    CHECK(unlink(path)==0 && unlink(badpath)==0 && unlink(newpath)==0);
+    CHECK(rmdir(folder)==0);
+
+    const char *s="alpha // comment";int block=0,quote=0;size_t tok=0;
+    CHECK(le_lex_class("c",s,strlen(s),0,&block,&quote,&tok)==0);
+    CHECK(tok==5);
+    CHECK(le_lex_class("c",s,strlen(s),6,&block,&quote,&tok)==1);
+    CHECK(tok==strlen(s)-6);
+    const char *k="return 123";
+    CHECK(le_lex_class("c",k,strlen(k),0,&block,&quote,&tok)==3);
+    CHECK(le_lex_class("c",k,strlen(k),7,&block,&quote,&tok)==4);
+    fprintf(stdout,"LikeEditCoreTests passed %d checks\n",checks);
     return 0;
 }

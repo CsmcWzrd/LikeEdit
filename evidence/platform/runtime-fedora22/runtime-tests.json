@@ -1,0 +1,76 @@
+{
+  "label": "Fedora 22 glibc 2.21 userspace",
+  "binary_sha256": "129ff98fb2d5502c68ad47d1b78dbb8183739bdf1b9b400c3573caf837e3ddac",
+  "loader_sha256": "a8293f66bbebdb0a312918915f2e46aa695ff54700178de51b0624a63010b47e",
+  "host_kernel": "6.18.64",
+  "loader": "/workspace/scratch/be6a607e15e3/platform/sysroots/fedora22/lib64/ld-2.21.so",
+  "library_path": "/workspace/scratch/be6a607e15e3/platform/sysroots/fedora22/lib64",
+  "timestamp_utc": "2026-12-15T09:56:49.828537+00:00",
+  "native_distribution_kernel": false,
+  "results": [
+    {
+      "name": "loader-list",
+      "status": "pass",
+      "exit_code": 0,
+      "output": "\tlinux-vdso.so.1 (0x00007fb3aabc5000)\n\tlibc.so.6 => /workspace/scratch/be6a607e15e3/platform/sysroots/fedora22/lib64/libc.so.6 (0x00007fb3aa400000)\n\t/lib64/ld-linux-x86-64.so.2 => /workspace/scratch/be6a607e15e3/platform/sysroots/fedora22/lib64/ld-2.21.so (0x00007fb3aa800000)\n"
+    },
+    {
+      "name": "version",
+      "status": "pass",
+      "exit_code": 0,
+      "output": "LikeEdit 1.4.0\n"
+    },
+    {
+      "name": "core",
+      "status": "pass",
+      "exit_code": 0,
+      "output": "LikeEditCoreTests passed 79 checks\n"
+    },
+    {
+      "name": "diff",
+      "status": "pass",
+      "exit_code": 0,
+      "output": "LikeEditDiffTests passed 1036791 checks (6,000 randomized LCS oracles)\n"
+    },
+    {
+      "name": "diffdir",
+      "status": "pass",
+      "exit_code": 0,
+      "output": "LikeEditDirectoryTests passed 850 checks\n"
+    },
+    {
+      "name": "history",
+      "status": "pass",
+      "exit_code": 0,
+      "output": "LikeEditHistoryTests passed 17990 checks\n"
+    },
+    {
+      "name": "test_cli.py",
+      "status": "pass",
+      "exit_code": 0,
+      "output": "test_bad_arguments (__main__.CLI.test_bad_arguments) ... ok\ntest_binary (__main__.CLI.test_binary) ... ok\ntest_bom_is_significant (__main__.CLI.test_bom_is_significant) ... ok\ntest_brief (__main__.CLI.test_brief) ... ok\ntest_context (__main__.CLI.test_context) ... ok\ntest_directory_equal_and_options (__main__.CLI.test_directory_equal_and_options) ... ok\ntest_directory_links_special_and_control_names (__main__.CLI.test_directory_links_special_and_control_names) ... ok\ntest_directory_tree (__main__.CLI.test_directory_tree) ... ok\ntest_empty_identical (__main__.CLI.test_empty_identical) ... ok\ntest_fifo_does_not_block (__main__.CLI.test_fifo_does_not_block) ... ok\ntest_help_version (__main__.CLI.test_help_version) ... ok\ntest_ignore_space_case (__main__.CLI.test_ignore_space_case) ... ok\ntest_insert_and_delete_empty (__main__.CLI.test_insert_and_delete_empty) ... ok\ntest_line_endings (__main__.CLI.test_line_endings) ... ok\ntest_missing_mixed_and_links (__main__.CLI.test_missing_mixed_and_links) ... ok\ntest_no_final_newline (__main__.CLI.test_no_final_newline) ... ok\ntest_output_failure (__main__.CLI.test_output_failure) ... ok\ntest_oversize_refused (__main__.CLI.test_oversize_refused) ... ok\ntest_patches_reconstruct_target_bytes (__main__.CLI.test_patches_reconstruct_target_bytes) ... ok\ntest_paths_and_option_terminator (__main__.CLI.test_paths_and_option_terminator) ... ok\ntest_text_replacement (__main__.CLI.test_text_replacement) ... ok\ntest_unicode (__main__.CLI.test_unicode) ... ok\ntest_unreadable_error (__main__.CLI.test_unreadable_error) ... ok\n\n----------------------------------------------------------------------\nRan 23 tests in 0.801s\n\nOK\n"
+    },
+    {
+      "name": "pty_smoke.py",
+      "status": "pass",
+      "exit_code": 0,
+      "output": "LikeEdit PTY selector/save/quit smoke passed\n"
+    },
+    {
+      "name": "pty_diff.py",
+      "status": "pass",
+      "exit_code": 0,
+      "output": "test_directory_open_return_filter_refresh (__main__.PTY.test_directory_open_return_filter_refresh) ... ok\ntest_empty_and_binary_view (__main__.PTY.test_empty_and_binary_view) ... ok\ntest_external_terminate_restores (__main__.PTY.test_external_terminate_restores) ... ok\ntest_file_keys_hunks_readonly_and_restore (__main__.PTY.test_file_keys_hunks_readonly_and_restore) ... ok\ntest_inaccessible_descendant_not_treated_as_empty (__main__.PTY.test_inaccessible_descendant_not_treated_as_empty) ... ok\ntest_nested_refresh_updates_directory_status (__main__.PTY.test_nested_refresh_updates_directory_status) ... ok\ntest_refresh_observes_equality (__main__.PTY.test_refresh_observes_equality) ... ok\ntest_resize_and_unicode_controls (__main__.PTY.test_resize_and_unicode_controls) ... ok\n\n----------------------------------------------------------------------\nRan 8 tests in 4.145s\n\nOK\n"
+    },
+    {
+      "name": "pty_history.py",
+      "status": "pass",
+      "exit_code": 0,
+      "output": "test_clear_is_immediate_and_preserves_tabs (__main__.HistoryPTY.test_clear_is_immediate_and_preserves_tabs) ... ok\ntest_corrupt_history_can_be_explicitly_cleared (__main__.HistoryPTY.test_corrupt_history_can_be_explicitly_cleared) ... ok\ntest_double_click_full_path_with_identical_basenames (__main__.HistoryPTY.test_double_click_full_path_with_identical_basenames) ... ok\ntest_file_diff_remembers_inputs_directory_scan_does_not (__main__.HistoryPTY.test_file_diff_remembers_inputs_directory_scan_does_not) ... ok\ntest_gui_bridge_selection_opens_original_snapshot_index (__main__.HistoryPTY.test_gui_bridge_selection_opens_original_snapshot_index) ... ok\ntest_invalid_gui_response_falls_back_to_terminal (__main__.HistoryPTY.test_invalid_gui_response_falls_back_to_terminal) ... ok\ntest_missing_entry_does_not_create_empty_tab (__main__.HistoryPTY.test_missing_entry_does_not_create_empty_tab) ... ok\ntest_new_tab_keeps_existing_unsaved_buffer (__main__.HistoryPTY.test_new_tab_keeps_existing_unsaved_buffer) ... ok\ntest_persistence_across_processes_and_mru_dedup (__main__.HistoryPTY.test_persistence_across_processes_and_mru_dedup) ... ok\n\n----------------------------------------------------------------------\nRan 9 tests in 5.821s\n\nOK\n"
+    }
+  ],
+  "c_runtime_sha256": "de141b5bc91ff16ba4c240410a9236155f20b4a5b97e0a362e60655d3575afaf",
+  "gui_helper_path_override_for_explicit_loader": true,
+  "live_process_libc_verified": true,
+  "status": "passed with distribution loader/libc on the current host kernel"
+}

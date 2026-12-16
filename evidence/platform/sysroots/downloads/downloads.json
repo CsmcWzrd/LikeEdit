@@ -1,0 +1,22 @@
+[
+  {
+    "target": "fedora22",
+    "url": "https://archives.fedoraproject.org/pub/archive/fedora/linux/releases/22/Workstation/x86_64/os/Packages/g/glibc-2.21-5.fc22.x86_64.rpm",
+    "attempted_utc": "2026-12-15T09:48:47Z",
+    "bytes": 3634724,
+    "sha256": "9f7c5ed24bf7676d55b6c2c9cee482b948b7328398b135444215f440092dd340",
+    "response_status": 200,
+    "path": "/workspace/scratch/be6a607e15e3/platform/sysroots/downloads/glibc-2.21-5.fc22.x86_64.rpm",
+    "status": "downloaded"
+  },
+  {
+    "target": "ubuntu2204",
+    "url": "https://archive.ubuntu.com/ubuntu/pool/main/g/glibc/libc6_2.35-0ubuntu3_amd64.deb",
+    "attempted_utc": "2026-12-15T09:48:47Z",
+    "bytes": 3235142,
+    "sha256": "ea9a27e0ebdd0cfc9c750d94f8074f3a35d1f97dcc77ae04c370fb498a6b6db2",
+    "response_status": 200,
+    "path": "/workspace/scratch/be6a607e15e3/platform/sysroots/downloads/libc6_2.35-0ubuntu3_amd64.deb",
+    "status": "downloaded"
+  }
+]

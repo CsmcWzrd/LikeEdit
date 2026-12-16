@@ -1,0 +1,24 @@
+   1 one.c                 2 two.py                                                                 
+ 1 XΩ漢int first = 1;                                                                               
+ 2                                                                                                  
+ 3 int main(void) { return first; }                                                                 
+ 4                                                                                                  
+~                                                                                                   
+~                                                                                                   
+~                                                                                                   
+~                                                                                                   
+~                                                                                                   
+~                                                                                                   
+~                                                                                                   
+~                                                                                                   
+~                                                                                                   
+~                                                                                                   
+~                                                                                                   
+~                                                                                                   
+~                                                                                                   
+~                                                                                                   
+~                                                                                                   
+~                                                                                                   
+~                                                                                                   
+ LikeEdit [COMMAND] one.c  c  1:4  1/2                                                              
+File saved                                                                                          

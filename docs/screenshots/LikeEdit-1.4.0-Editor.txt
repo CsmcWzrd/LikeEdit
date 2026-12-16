@@ -1,0 +1,32 @@
+   1 project.h             2 report.py             3 README.md             4 main.c *                                             
+  1 /* Sample project: prepare a build plan. */                                                                                   
+  2 #include <stdio.h>                                                                                                            
+  3 #include <string.h>                                                                                                           
+  4 #include "project.h"                                                                                                          
+  5                                                                                                                               
+  6 static const unsigned worker_count = 4;                                                                                       
+  7 static const char *output_dir = "out/release";                                                                                
+  8                                                                                                                               
+  9 int run_project(const char *name)                                                                                             
+ 10 {                                                                                                                             
+ 11     if (name == NULL || *name == '\0') {                                                                                      
+ 12         return 2;                                                                                                             
+ 13     }                                                                                                                         
+ 14                                                                                                                               
+ 15     printf("Project: %s\n", name);                                                                                            
+ 16     printf("Workers: %u\n", worker_count);                                                                                    
+ 17     printf("Output: %s\n", output_dir);                                                                                       
+ 18     puts("Build plan is ready.");                                                                                             
+ 19     return 0;                                                                                                                 
+ 20 }                                                                                                                             
+ 21                                                                                                                               
+ 22 int main(int argc, char **argv)                                                                                               
+ 23 {                                                                                                                             
+ 24     const char *name = argc > 1 ? argv[1] : "demo";                                                                           
+ 25     return run_project(name);                                                                                                 
+ 26 }                                                                                                                             
+ 27                                                                                                                               
+~                                                                                                                                 
+~                                                                                                                                 
+ LikeEdit [EDIT] after/src/main.c [+]  c  10:3  4/4                                                                               
+ :history  :history clear  F6/F7: tabs  Ctrl+T: files  Ctrl+S: save  :help                                                        

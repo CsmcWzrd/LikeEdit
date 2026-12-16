@@ -1,0 +1,24 @@
+> LEFT                                              RIGHT                                           
+left/changed.txt                                  right/changed.txt                                 
+>1 |old [LF]                                     |>1 |new [LF]                                      
+                                                 |                                                  
+                                                 |                                                  
+                                                 |                                                  
+                                                 |                                                  
+                                                 |                                                  
+                                                 |                                                  
+                                                 |                                                  
+                                                 |                                                  
+                                                 |                                                  
+                                                 |                                                  
+                                                 |                                                  
+                                                 |                                                  
+                                                 |                                                  
+                                                 |                                                  
+                                                 |                                                  
+                                                 |                                                  
+                                                 |                                                  
+                                                 |                                                  
+                                                 |                                                  
+ LikeEdit DIFF | READ ONLY | DIFFERENT | row 1/1 | change 1/1                                       
+ n/p change  Tab pane  arrows scroll  r refresh  ? help  q/Esc directory                            

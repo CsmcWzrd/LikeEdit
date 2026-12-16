@@ -1,0 +1,24 @@
+   1 one.c                 2 two.py                                                                 
+ 1 print(2)                                                                                         
+ 2                                                                                                  
+~                                                                                                   
+~                                                                                                   
+~                                                                                                   
+~                                                                                                   
+~                                                                                                   
+~                                                                                                   
+~                                                                                                   
+~                                                                                                   
+~                                                                                                   
+ OPEN FILES  (Up/Down, Enter to edit, Esc to cancel)                                                
+     1  one.c                                                                                       
+ >   2  two.py                                                                                      
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+ LikeEdit [COMMAND] two.py  python  1:1  2/2                                                        
+Choose a file; Enter switches to it in EDIT mode                                                    

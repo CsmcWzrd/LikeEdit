@@ -1,0 +1,14 @@
+{
+  "package": "LikeEdit Diff",
+  "version": "1.2.0",
+  "date": "2026-12-12",
+  "timezone": "Asia/Kolkata",
+  "linux_host": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "compiler": "gcc (Debian 14.2.0-19) 14.2.0",
+  "python": "3.12.16",
+  "cmake": "cmake version 4.5.1",
+  "linux_binary_dependencies": "\tlinux-vdso.so.1 (0x00007faaadcdb000)\n\tlibc.so.6 => /lib/x86_64-linux-gnu/libc.so.6 (0x00007faaada9b000)\n\t/lib64/ld-linux-x86-64.so.2 (0x00007faaadcdd000)\n",
+  "linux_binary_symbol_versions": "\nVersion symbols section '.gnu.version' contains 72 entries:\n Addr: 0x0000000000000d2c  Offset: 0x00000d2c  Link: 5 (.dynsym)\n  000:   0 (*local*)       2 (GLIBC_2.2.5)   2 (GLIBC_2.2.5)   3 (GLIBC_2.34) \n  004:   2 (GLIBC_2.2.5)   2 (GLIBC_2.2.5)   2 (GLIBC_2.2.5)   1 (*global*)   \n  008:   2 (GLIBC_2.2.5)   2 (GLIBC_2.2.5)   2 (GLIBC_2.2.5)   2 (GLIBC_2.2.5)\n  00c:   2 (GLIBC_2.2.5)   2 (GLIBC_2.2.5)   2 (GLIBC_2.2.5)   2 (GLIBC_2.2.5)\n  010:   2 (GLIBC_2.2.5)   4 (GLIBC_2.33)    2 (GLIBC_2.2.5)   2 (GLIBC_2.2.5)\n  014:   4 (GLIBC_2.33)    2 (GLIBC_2.2.5)   2 (GLIBC_2.2.5)   2 (GLIBC_2.2.5)\n  018:   2 (GLIBC_2.2.5)   2 (GLIBC_2.2.5)   2 (GLIBC_2.2.5)   2 (GLIBC_2.2.5)\n  01c:   2 (GLIBC_2.2.5)   2 (GLIBC_2.2.5)   2 (GLIBC_2.2.5)   2 (GLIBC_2.2.5)\n  020:   2 (GLIBC_2.2.5)   2 (GLIBC_2.2.5)   4 (GLIBC_2.33)    2 (GLIBC_2.2.5)\n  024:   2 (GLIBC_2.2.5)   2 (GLIBC_2.2.5)   2 (GLIBC_2.2.5)   2 (GLIBC_2.2.5)\n  028:   2 (GLIBC_2.2.5)   1 (*global*)      2 (GLIBC_2.2.5)   5 (GLIBC_2.14) \n  02c:   2 (GLIBC_2.2.5)   2 (GLIBC_2.2.5)   2 (GLIBC_2.2.5)   6 (GLIBC_2.4)  \n  030:   2 (GLIBC_2.2.5)   2 (GLIBC_2.2.5)   2 (GLIBC_2.2.5)   2 (GLIBC_2.2.5)\n  034:   2 (GLIBC_2.2.5)   2 (GLIBC_2.2.5)   2 (GLIBC_2.2.5)   2 (GLIBC_2.2.5)\n  038:   2 (GLIBC_2.2.5)   2 (GLIBC_2.2.5)   2 (GLIBC_2.2.5)   2 (GLIBC_2.2.5)\n  03c:   2 (GLIBC_2.2.5)   2 (GLIBC_2.2.5)   6 (GLIBC_2.4)     2 (GLIBC_2.2.5)\n  040:   2 (GLIBC_2.2.5)   4 (GLIBC_2.33)    1 (*global*)      2 (GLIBC_2.2.5)\n  044:   7 (GLIBC_2.3)     2 (GLIBC_2.2.5)   2 (GLIBC_2.2.5)   2 (GLIBC_2.2.5)\n\nVersion needs section '.gnu.version_r' contains 1 entry:\n Addr: 0x0000000000000dc0  Offset: 0x00000dc0  Link: 6 (.dynstr)\n  000000: Version: 1  File: libc.so.6  Cnt: 6\n  0x0010:   Name: GLIBC_2.3  Flags: none  Version: 7\n  0x0020:   Name: GLIBC_2.4  Flags: none  Version: 6\n  0x0030:   Name: GLIBC_2.14  Flags: none  Version: 5\n  0x0040:   Name: GLIBC_2.33  Flags: none  Version: 4\n  0x0050:   Name: GLIBC_2.34  Flags: none  Version: 3\n  0x0060:   Name: GLIBC_2.2.5  Flags: none  Version: 2\n",
+  "linux_binary_sha256": "1c329e4eb2f6f93b30a3982985185fca785a1aa0ad4e088b74c966425bc42cc6",
+  "linux_binary_bytes": 109888
+}

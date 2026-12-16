@@ -1,0 +1,11 @@
+[ 23%] Built target LikeEditCore
+[ 38%] Built target LikeEditDiff
+[ 47%] Built target LikeEditCoreTests
+[ 57%] Built target LikeEditDiffDirTests
+[ 66%] Built target LikeEditDiffTests
+[ 71%] Building C object CMakeFiles/LikeEdit.dir/src/diff_ui.c.o
+[ 76%] Building C object CMakeFiles/LikeEdit.dir/src/main.c.o
+[ 85%] Built target LikeEditHistoryTests
+[ 90%] Linking C executable likeedit
+[100%] Built target LikeEdit
+[100%] Built target LikeEditHistoryHelper

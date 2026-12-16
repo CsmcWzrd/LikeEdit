@@ -1,0 +1,66 @@
+{
+  "release": "1.3.0",
+  "task_date": "2026-12-14",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "libc": [
+    "glibc",
+    "2.41"
+  ],
+  "compiler": "gcc (Debian 14.2.0-19) 14.2.0",
+  "binary_version": "LikeEdit 1.3.0",
+  "binary_sha256": "b621159df22dd45087805bf9fe847db6b4b5ca21989b52bf92e7b99456b07821",
+  "needed_libraries": [
+    "libc.so.6"
+  ],
+  "maximum_imported_glibc": "GLIBC_2.34",
+  "default_backend": "ANSI/termios",
+  "cmake_release": {
+    "passed_suites": 9,
+    "skipped_suites": [
+      "history_gui_interaction"
+    ],
+    "failed_suites": 0
+  },
+  "asan_ubsan": {
+    "passed_suites": 9,
+    "skipped_suites": [
+      "history_gui_interaction"
+    ],
+    "failed_suites": 0,
+    "leak_detection": false
+  },
+  "gnu_make_strict": "passed (tool session58424)",
+  "gui_runtime": "No display available; live Tk and Win32 interaction unexecuted",
+  "windows_native": "unexecuted",
+  "macos_native": "unexecuted",
+  "bsd_native": "unexecuted",
+  "visual_studio_xml_and_sources_checked": [
+    "src/main.c",
+    "src/diff_ui.c",
+    "src/history_window.c",
+    "src/history.c",
+    "src/editor.c",
+    "src/syntax.c",
+    "src/platform.c",
+    "src/diff.c",
+    "src/diff_dir.c",
+    "src/compat_win32.c",
+    "include/history.h",
+    "include/history_window.h",
+    "include/editor.h",
+    "include/platform.h",
+    "include/compat_conio.h",
+    "include/diff.h",
+    "include/diff_dir.h",
+    "include/diff_ui.h",
+    "ui/history_window.py"
+  ],
+  "windows_crossbuild": {
+    "status": "passed",
+    "architecture": "x86_64",
+    "application_sha256": "ee005cb15d7d00741466057bed44ae68419273f1e886828d02e2a3871b663e76",
+    "test_executables": 4,
+    "native_execution": false
+  },
+  "gnu_autotools_strict": "passed"
+}

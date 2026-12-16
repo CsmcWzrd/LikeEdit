@@ -1,0 +1,24 @@
+> LEFT                                              RIGHT                                           
+left.txt                                          right.txt                                         
+ 21 |unchanged 21                                | 21 |unchanged 21                                 
+ 22 |unchanged 22                                | 22 |unchanged 22                                 
+ 23 |unchanged 23                                | 23 |unchanged 23                                 
+ 24 |unchanged 24                                | 24 |unchanged 24                                 
+ 25 |unchanged 25                                | 25 |unchanged 25                                 
+ 26 |unchanged 26                                | 26 |unchanged 26                                 
+ 27 |unchanged 27                                | 27 |unchanged 27                                 
+ 28 |unchanged 28                                | 28 |unchanged 28                                 
+ 29 |unchanged 29                                | 29 |unchanged 29                                 
+ 30 |unchanged 30                                | 30 |unchanged 30                                 
+ 31 |unchanged 31                                | 31 |unchanged 31                                 
+ 32 |unchanged 32                                | 32 |unchanged 32                                 
+ 33 |unchanged 33                                | 33 |unchanged 33                                 
+ 34 |unchanged 34                                | 34 |unchanged 34                                 
+ 35 |unchanged 35                                | 35 |unchanged 35                                 
+ 36 |unchanged 36                                | 36 |unchanged 36                                 
+ 37 |unchanged 37                                | 37 |unchanged 37                                 
+ 38 |unchanged 38                                | 38 |unchanged 38                                 
+ 39 |unchanged 39                                | 39 |unchanged 39                                 
+>40 |unchanged 40 [LF]                           |>40 |changed 40 [LF]                              
+ LikeEdit DIFF | READ ONLY | DIFFERENT | row 40/90 | change 2/3                                     
+ n/p change  Tab pane  arrows scroll  r refresh  ? help  q/Esc quit                                 

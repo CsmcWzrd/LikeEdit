@@ -1,0 +1,34 @@
+name: C library build and PTY tests
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+jobs:
+  cmake:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, macos-latest]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install ncurses on Ubuntu
+        if: runner.os == 'Linux'
+        run: sudo apt-get update && sudo apt-get install -y libncurses-dev
+      - name: Install ncurses on macOS
+        if: runner.os == 'macOS'
+        run: |
+          brew install ncurses pkg-config
+          echo "PKG_CONFIG_PATH=$(brew --prefix ncurses)/lib/pkgconfig:$PKG_CONFIG_PATH" >> "$GITHUB_ENV"
+      - name: Configure
+        run: cmake -S . -B cmake-build -DCMAKE_BUILD_TYPE=Release
+      - name: Build
+        run: cmake --build cmake-build --parallel
+      - name: Run terminal integration tests
+        run: ctest --test-dir cmake-build --output-on-failure
+  autotools:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update && sudo apt-get install -y libncurses-dev autoconf automake libtool
+      - run: autoreconf -fi && ./configure && make -j2 && make check

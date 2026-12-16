@@ -1,0 +1,30 @@
+Test project /workspace/scratch/be6a607e15e3/build-release
+      Start  1: core
+ 1/11 Test  #1: core .............................   Passed    0.00 sec
+      Start  2: diff
+ 2/11 Test  #2: diff .............................   Passed    0.17 sec
+      Start  3: diff_dir
+ 3/11 Test  #3: diff_dir .........................   Passed    0.00 sec
+      Start  4: history
+ 4/11 Test  #4: history ..........................   Passed    1.04 sec
+      Start  5: history_python_compat
+ 5/11 Test  #5: history_python_compat ............   Passed    0.27 sec
+      Start  6: cli
+ 6/11 Test  #6: cli ..............................   Passed    0.73 sec
+      Start  7: history_gui_model
+ 7/11 Test  #7: history_gui_model ................   Passed    0.42 sec
+      Start  8: history_gui_interaction
+ 8/11 Test  #8: history_gui_interaction ..........***Skipped   0.17 sec
+      Start  9: terminal_editor
+ 9/11 Test  #9: terminal_editor ..................   Passed    5.55 sec
+      Start 10: terminal_diff
+10/11 Test #10: terminal_diff ....................   Passed    4.26 sec
+      Start 11: terminal_history
+11/11 Test #11: terminal_history .................   Passed    5.87 sec
+
+100% tests passed out of 11
+
+Total Test time (real) =  18.49 sec
+
+The following tests did not run:
+	  8 - history_gui_interaction (Skipped)

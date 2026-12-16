@@ -1,0 +1,11 @@
+prefix=@CMAKE_INSTALL_PREFIX@
+exec_prefix=${prefix}
+libdir=${prefix}/@CMAKE_INSTALL_LIBDIR@
+includedir=${prefix}/@CMAKE_INSTALL_INCLUDEDIR@
+
+Name: conio
+Description: Portable conio compatibility on ncurses
+Version: @PROJECT_VERSION@
+Libs: -L${libdir} -lconio
+Libs.private: @CONIO_PC_NCURSES_LIBS@
+Cflags: -I${includedir}

@@ -1,0 +1,55 @@
+name: LikeEdit cross-platform CI
+on: [push, pull_request, workflow_dispatch]
+jobs:
+  cmake:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, macos-latest, windows-latest]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+      - name: Install Linux GUI test dependencies
+        if: runner.os == 'Linux'
+        run: sudo apt-get update && sudo apt-get install -y python3-tk xvfb xauth
+      - name: Configure Linux
+        if: runner.os == 'Linux'
+        run: cmake -S . -B build -DCMAKE_BUILD_TYPE=Release -DBUILD_TESTING=ON -DPython3_EXECUTABLE=/usr/bin/python3
+      - name: Configure Windows and macOS
+        if: runner.os != 'Linux'
+        run: cmake -S . -B build -DCMAKE_BUILD_TYPE=Release -DBUILD_TESTING=ON
+      - name: Build
+        run: cmake --build build --config Release --parallel
+      - name: Test Linux with a virtual display
+        if: runner.os == 'Linux'
+        run: xvfb-run -a ctest --test-dir build -C Release --output-on-failure
+      - name: Test Windows and macOS
+        if: runner.os != 'Linux'
+        run: ctest --test-dir build -C Release --output-on-failure
+  visual-studio-solution:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: microsoft/setup-msbuild@v2
+      - run: msbuild windows/LikeEdit.sln /p:Configuration=Release /p:Platform=x64
+      - run: ./build/vs2022/x64/Release/likeedit.exe --version
+  posix-builds:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update && sudo apt-get install -y python3-tk xvfb xauth autoconf automake
+      - run: make -j2 && xvfb-run -a make check PYTHON=/usr/bin/python3
+      - run: make clean
+      - run: autoreconf -fi
+      - run: mkdir build-autotools && cd build-autotools && ../configure PYTHON=/usr/bin/python3 && make -j2 && xvfb-run -a make check
+  sanitizers:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update && sudo apt-get install -y python3-tk xvfb xauth
+      - run: cmake -S . -B build -DCMAKE_BUILD_TYPE=Debug -DLIKEEDIT_SANITIZERS=ON -DPython3_EXECUTABLE=/usr/bin/python3
+      - run: cmake --build build --parallel
+      - run: xvfb-run -a ctest --test-dir build --output-on-failure

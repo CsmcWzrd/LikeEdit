@@ -1,0 +1,28 @@
+.TH CONIO 3 "October 2026" "conio 1.0.0" "Library Functions"
+.SH NAME
+conio \- portable conio-style console API backed by ncurses
+.SH SYNOPSIS
+.nf
+#include <conio.h>
+
+int conio_init(void);
+void conio_end(void);
+int conio_clrscr(void);
+int conio_gotoxy(int x, int y);
+int conio_textcolor(int foreground);
+int conio_cprintf(const char *format, ...);
+int conio_getch(void);
+.fi
+.SH DESCRIPTION
+The conio library exposes portable text-mode terminal operations using
+ncurses. Coordinates are 1-based; active view coordinates are relative.
+Calling conio_init enters curses mode; always call conio_end before exiting.
+.SH RETURN VALUE
+Most functions return zero on success and negative one on failure. Character
+input returns the character value, or negative one for failure. Special keys
+from conio_getch are represented by 0 followed by a DOS-like scan code.
+.SH NOTES
+Legacy names are opt-in with CONIO_ENABLE_LEGACY_NAMES before including
+conio.h. UTF-8 terminals should use a UTF-8 locale and wide-character curses.
+.SH SEE ALSO
+curses(3), ncurses(3), printf(3)

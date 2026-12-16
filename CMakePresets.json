@@ -1,0 +1,16 @@
+{
+  "version": 3,
+  "cmakeMinimumRequired": {"major": 3, "minor": 21, "patch": 0},
+  "configurePresets": [
+    {"name": "posix-release", "displayName": "Linux, Unix, macOS release", "generator": "Unix Makefiles", "binaryDir": "${sourceDir}/build/release", "cacheVariables": {"CMAKE_BUILD_TYPE": "Release", "BUILD_TESTING": "ON"}},
+    {"name": "windows-vs2022", "displayName": "Visual Studio 2022 x64", "generator": "Visual Studio 17 2022", "architecture": "x64", "binaryDir": "${sourceDir}/build/vs2022-cmake", "cacheVariables": {"BUILD_TESTING": "ON"}}
+  ],
+  "buildPresets": [
+    {"name": "posix-release", "configurePreset": "posix-release"},
+    {"name": "windows-release", "configurePreset": "windows-vs2022", "configuration": "Release"}
+  ],
+  "testPresets": [
+    {"name": "posix-release", "configurePreset": "posix-release", "output": {"outputOnFailure": true}},
+    {"name": "windows-release", "configurePreset": "windows-vs2022", "configuration": "Release", "output": {"outputOnFailure": true}}
+  ]
+}

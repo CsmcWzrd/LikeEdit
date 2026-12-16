@@ -1,0 +1,24 @@
+   1 one.c                 2 two.py                                                                 
+ HISTORY | 2 / 8192 files | newest first | terminal window                                          
+ Double-click or Enter: open a new tab   Esc: close   PgUp/PgDn: scroll                             
+ >    1  /tmp/likeedit-ncurses-check-jvz0ot5k/one.c                                                 
+      2  /tmp/likeedit-ncurses-check-jvz0ot5k/two.py                                                
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+                                                                                                    
+ LikeEdit [COMMAND] one.c  c  1:4  1/2                                                              
+History: choose a file; Enter or double-click opens it in a new tab                                 

@@ -1,0 +1,198 @@
+{
+  "target": "ubuntu22.04-x86_64",
+  "intended_hosts": [
+    "Ubuntu 22.04 x86_64"
+  ],
+  "compiler": "Zig 0.17.1",
+  "triple": "x86_64-linux-gnu.2.35",
+  "cpu": "baseline",
+  "build_host": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "native_target_os_tested": false,
+  "timestamp_utc": "2026-12-15T09:56:39.038774+00:00",
+  "binaries": [
+    {
+      "filename": "likeedit",
+      "size": 452312,
+      "sha256": "0f29e81e937a078bc4dfb5801e6309bb39e6ee07db42da35b36909a286241c26",
+      "file": "/workspace/scratch/be6a607e15e3/platform/binaries/ubuntu22.04-x86_64/likeedit: ELF 64-bit LSB pie executable, x86-64, version 1 (SYSV), dynamically linked, interpreter /lib64/ld-linux-x86-64.so.2, for GNU/Linux 2.0.0, with debug_info, not stripped",
+      "needed": [
+        "libc.so.6"
+      ],
+      "glibc_versions": [
+        "2.2.5",
+        "2.3",
+        "2.4",
+        "2.14",
+        "2.17",
+        "2.28",
+        "2.33",
+        "2.34"
+      ],
+      "glibc_maximum_required": "2.34",
+      "interpreter": "/lib64/ld-linux-x86-64.so.2",
+      "baseline_cpu": "x86_64 baseline (Zig -mcpu=baseline)",
+      "pie": true,
+      "relro": "full"
+    },
+    {
+      "filename": "LikeEditCoreTests",
+      "size": 230848,
+      "sha256": "fe43f508596e9d1fbd2e301233d98df129fde25a6213dad742d4a782ed48eeb5",
+      "file": "/workspace/scratch/be6a607e15e3/platform/binaries/ubuntu22.04-x86_64/tests/LikeEditCoreTests: ELF 64-bit LSB pie executable, x86-64, version 1 (SYSV), dynamically linked, interpreter /lib64/ld-linux-x86-64.so.2, for GNU/Linux 2.0.0, with debug_info, not stripped",
+      "needed": [
+        "libc.so.6"
+      ],
+      "glibc_versions": [
+        "2.2.5",
+        "2.3",
+        "2.14",
+        "2.33",
+        "2.34"
+      ],
+      "glibc_maximum_required": "2.34",
+      "interpreter": "/lib64/ld-linux-x86-64.so.2",
+      "baseline_cpu": "x86_64 baseline (Zig -mcpu=baseline)",
+      "pie": true,
+      "relro": "full"
+    },
+    {
+      "filename": "LikeEditDiffTests",
+      "size": 253512,
+      "sha256": "16a7975173966891c095d8fafadb78a0133d5053c344b312fd7603248e046016",
+      "file": "/workspace/scratch/be6a607e15e3/platform/binaries/ubuntu22.04-x86_64/tests/LikeEditDiffTests: ELF 64-bit LSB pie executable, x86-64, version 1 (SYSV), dynamically linked, interpreter /lib64/ld-linux-x86-64.so.2, for GNU/Linux 2.0.0, with debug_info, not stripped",
+      "needed": [
+        "libc.so.6"
+      ],
+      "glibc_versions": [
+        "2.2.5",
+        "2.14",
+        "2.33",
+        "2.34"
+      ],
+      "glibc_maximum_required": "2.34",
+      "interpreter": "/lib64/ld-linux-x86-64.so.2",
+      "baseline_cpu": "x86_64 baseline (Zig -mcpu=baseline)",
+      "pie": true,
+      "relro": "full"
+    },
+    {
+      "filename": "LikeEditDiffDirTests",
+      "size": 257928,
+      "sha256": "699f91a5201f1857df5d5062caac9e7797c02b2f5d3b7aa891d4c2de545f3749",
+      "file": "/workspace/scratch/be6a607e15e3/platform/binaries/ubuntu22.04-x86_64/tests/LikeEditDiffDirTests: ELF 64-bit LSB pie executable, x86-64, version 1 (SYSV), dynamically linked, interpreter /lib64/ld-linux-x86-64.so.2, for GNU/Linux 2.0.0, with debug_info, not stripped",
+      "needed": [
+        "libc.so.6"
+      ],
+      "glibc_versions": [
+        "2.2.5",
+        "2.4",
+        "2.14",
+        "2.33",
+        "2.34"
+      ],
+      "glibc_maximum_required": "2.34",
+      "interpreter": "/lib64/ld-linux-x86-64.so.2",
+      "baseline_cpu": "x86_64 baseline (Zig -mcpu=baseline)",
+      "pie": true,
+      "relro": "full"
+    },
+    {
+      "filename": "LikeEditHistoryTests",
+      "size": 293200,
+      "sha256": "9400236a7afa12538a3aeed7ff38c74ad96effff78043f3136e30543e67aa622",
+      "file": "/workspace/scratch/be6a607e15e3/platform/binaries/ubuntu22.04-x86_64/tests/LikeEditHistoryTests: ELF 64-bit LSB pie executable, x86-64, version 1 (SYSV), dynamically linked, interpreter /lib64/ld-linux-x86-64.so.2, for GNU/Linux 2.0.0, with debug_info, not stripped",
+      "needed": [
+        "libc.so.6"
+      ],
+      "glibc_versions": [
+        "2.2.5",
+        "2.3",
+        "2.4",
+        "2.14",
+        "2.17",
+        "2.33",
+        "2.34"
+      ],
+      "glibc_maximum_required": "2.34",
+      "interpreter": "/lib64/ld-linux-x86-64.so.2",
+      "baseline_cpu": "x86_64 baseline (Zig -mcpu=baseline)",
+      "pie": true,
+      "relro": "full"
+    }
+  ],
+  "tests": [
+    {
+      "name": "core",
+      "result": "pass",
+      "output": "LikeEditCoreTests passed 79 checks\n",
+      "environment": "build host kernel and libc"
+    },
+    {
+      "name": "diff",
+      "result": "pass",
+      "output": "LikeEditDiffTests passed 1036791 checks (6,000 randomized LCS oracles)\n",
+      "environment": "build host kernel and libc"
+    },
+    {
+      "name": "diff_dir",
+      "result": "pass",
+      "output": "LikeEditDirectoryTests passed 850 checks\n",
+      "environment": "build host kernel and libc"
+    },
+    {
+      "name": "history",
+      "result": "pass",
+      "output": "LikeEditHistoryTests passed 17990 checks\n",
+      "environment": "build host kernel and libc"
+    },
+    {
+      "name": "test_cli.py",
+      "result": "pass",
+      "output": "test_bad_arguments (__main__.CLI.test_bad_arguments) ... ok\ntest_binary (__main__.CLI.test_binary) ... ok\ntest_bom_is_significant (__main__.CLI.test_bom_is_significant) ... ok\ntest_brief (__main__.CLI.test_brief) ... ok\ntest_context (__main__.CLI.test_context) ... ok\ntest_directory_equal_and_options (__main__.CLI.test_directory_equal_and_options) ... ok\ntest_directory_links_special_and_control_names (__main__.CLI.test_directory_links_special_and_control_names) ... ok\ntest_directory_tree (__main__.CLI.test_directory_tree) ... ok\ntest_empty_identical (__main__.CLI.test_empty_identical) ... ok\ntest_fifo_does_not_block (__main__.CLI.test_fifo_does_not_block) ... ok\ntest_help_version (__main__.CLI.test_help_version) ... ok\ntest_ignore_space_case (__main__.CLI.test_ignore_space_case) ... ok\ntest_insert_and_delete_empty (__main__.CLI.test_insert_and_delete_empty) ... ok\ntest_line_endings (__main__.CLI.test_line_endings) ... ok\ntest_missing_mixed_and_links (__main__.CLI.test_missing_mixed_and_links) ... ok\ntest_no_final_newline (__main__.CLI.test_no_final_newline) ... ok\ntest_output_failure (__main__.CLI.test_output_failure) ... ok\ntest_oversize_refused (__main__.CLI.test_oversize_refused) ... ok\ntest_patches_reconstruct_target_bytes (__main__.CLI.test_patches_reconstruct_target_bytes) ... ok\ntest_paths_and_option_terminator (__main__.CLI.test_paths_and_option_terminator) ... ok\ntest_text_replacement (__main__.CLI.test_text_replacement) ... ok\ntest_unicode (__main__.CLI.test_unicode) ... ok\ntest_unreadable_error (__main__.CLI.test_unreadable_error) ... ok\n\n----------------------------------------------------------------------\nRan 23 tests in 0.691s\n\nOK\n",
+      "environment": "build host kernel and libc"
+    },
+    {
+      "name": "pty_smoke.py",
+      "result": "pass",
+      "output": "LikeEdit PTY selector/save/quit smoke passed\n",
+      "environment": "build host kernel and libc"
+    },
+    {
+      "name": "pty_diff.py",
+      "result": "pass",
+      "output": "test_directory_open_return_filter_refresh (__main__.PTY.test_directory_open_return_filter_refresh) ... ok\ntest_empty_and_binary_view (__main__.PTY.test_empty_and_binary_view) ... ok\ntest_external_terminate_restores (__main__.PTY.test_external_terminate_restores) ... ok\ntest_file_keys_hunks_readonly_and_restore (__main__.PTY.test_file_keys_hunks_readonly_and_restore) ... ok\ntest_inaccessible_descendant_not_treated_as_empty (__main__.PTY.test_inaccessible_descendant_not_treated_as_empty) ... ok\ntest_nested_refresh_updates_directory_status (__main__.PTY.test_nested_refresh_updates_directory_status) ... ok\ntest_refresh_observes_equality (__main__.PTY.test_refresh_observes_equality) ... ok\ntest_resize_and_unicode_controls (__main__.PTY.test_resize_and_unicode_controls) ... ok\n\n----------------------------------------------------------------------\nRan 8 tests in 4.138s\n\nOK\n",
+      "environment": "build host kernel and libc"
+    },
+    {
+      "name": "pty_history.py",
+      "result": "pass",
+      "output": "test_clear_is_immediate_and_preserves_tabs (__main__.HistoryPTY.test_clear_is_immediate_and_preserves_tabs) ... ok\ntest_corrupt_history_can_be_explicitly_cleared (__main__.HistoryPTY.test_corrupt_history_can_be_explicitly_cleared) ... ok\ntest_double_click_full_path_with_identical_basenames (__main__.HistoryPTY.test_double_click_full_path_with_identical_basenames) ... ok\ntest_file_diff_remembers_inputs_directory_scan_does_not (__main__.HistoryPTY.test_file_diff_remembers_inputs_directory_scan_does_not) ... ok\ntest_gui_bridge_selection_opens_original_snapshot_index (__main__.HistoryPTY.test_gui_bridge_selection_opens_original_snapshot_index) ... ok\ntest_invalid_gui_response_falls_back_to_terminal (__main__.HistoryPTY.test_invalid_gui_response_falls_back_to_terminal) ... ok\ntest_missing_entry_does_not_create_empty_tab (__main__.HistoryPTY.test_missing_entry_does_not_create_empty_tab) ... ok\ntest_new_tab_keeps_existing_unsaved_buffer (__main__.HistoryPTY.test_new_tab_keeps_existing_unsaved_buffer) ... ok\ntest_persistence_across_processes_and_mru_dedup (__main__.HistoryPTY.test_persistence_across_processes_and_mru_dedup) ... ok\n\n----------------------------------------------------------------------\nRan 9 tests in 5.804s\n\nOK\n",
+      "environment": "build host kernel and libc"
+    }
+  ],
+  "backend": "built-in POSIX terminal (ncurses/LikeConio source options retained)",
+  "source_sha256": {
+    "src/editor.c": "17f55ad09b322200dd562f04df1e97d943e9b75af22ed7e2ca0d84b4b2a18b56",
+    "src/syntax.c": "d1a052a9ff20499cb1f7c8373fb4dbe063d7a5e5e72c43930803cf8e5b62ee4c",
+    "src/platform.c": "3e56415c831ce43bd67bc089e8c856b6c05b7ea4ef313f370c98bb3cfd7a7b1d",
+    "src/history.c": "ad0b87405637221e7e8cb01631a78434fa3d9b5252967f7f43e93bc14d913c70",
+    "src/diff.c": "a2dfa498cb6b14ea45e8551663172ba3df006084ed081b77992b5b58bea2a7c1",
+    "src/diff_dir.c": "fee95be13ac594efe92470b568bdb74a7e00dc73d1e786d51422e5f9aea7ee6f",
+    "src/main.c": "09195ffbc2b938813d873e946d3817bfb7a047a844e7ba05bb9e604626749b88",
+    "src/diff_ui.c": "f20f590a6225452948d20b7542ba92a5879d11f0d9369ff6f0721879adaa9412",
+    "src/history_window.c": "f26d443249fa3a650f35ab3ad36b1536fe29506bf600f269f47478cdedf939a5",
+    "src/compat_conio.c": "909a214f38e84214917838312a08af83c29b23eca7c2d4e5ea17094b5ffc5025"
+  },
+  "header_sha256": {
+    "include/compat_conio.h": "10c1f6cb69a561bcfe394b19a15b71c497b54ed34022b907e7f8ef5e153ef850",
+    "include/diff.h": "fbb49e6040aef10f39162cbb124f59aca7d39d342e28352401b33e102b167cd4",
+    "include/diff_dir.h": "5108b6444148afef385c0a964474deeede23b3b75e6eb3e709e66f36ff20725d",
+    "include/diff_ui.h": "b3cc7797c4fd568d4af99cf5ea49e68ef87ff65f7ca6c72b726a15a539d98203",
+    "include/editor.h": "e514eaa0387f66ea45b4e02d4ec5a79a192b7aaa9b31fb4413bec5d13d363397",
+    "include/history.h": "c78c0c0701246eb49b9016200d20f0d761a19454d67adb7f781f497ff5fd1bde",
+    "include/history_window.h": "eb979295fdf7a7b6a095e1020da665352c4b9705c3734acda08c1bec631c4128",
+    "include/platform.h": "f0ee97cb1a0a23b736a3e2dd14dc2f812440e981b46164907c93aaeb82f346e6"
+  },
+  "history_helper_sha256": "3f599cca57e947bf624ebed4fb5ab692982ae205316bd691219e8f4d870e5f0d",
+  "status": "target ABI audited and tests passed on build host; target OS qualification pending"
+}

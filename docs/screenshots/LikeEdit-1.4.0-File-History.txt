@@ -1,0 +1,32 @@
+<  11 config.c             12 format.c             13 report.py            14 project.h            15 main.c                      
+ HISTORY | 16 / 8192 files | newest first | terminal window                                                                       
+ Double-click or Enter: open a new tab   Esc: close   PgUp/PgDn: scroll                                                           
+      1  /workspace/scratch/be6a607e15e3/visuals/demo/after/src/main.c                                                            
+      2  /workspace/scratch/be6a607e15e3/visuals/demo/after/include/project.h                                                     
+ >    3  /workspace/scratch/be6a607e15e3/visuals/demo/after/tools/report.py                                                       
+      4  /workspace/scratch/be6a607e15e3/visuals/demo/after/src/format.c                                                          
+      5  /workspace/scratch/be6a607e15e3/visuals/demo/after/src/config.c                                                          
+      6  /workspace/scratch/be6a607e15e3/visuals/demo/after/tests/test_format.c                                                   
+      7  /workspace/scratch/be6a607e15e3/visuals/demo/after/tests/test_config.c                                                   
+      8  /workspace/scratch/be6a607e15e3/visuals/demo/after/docs/release-notes.md                                                 
+      9  /workspace/scratch/be6a607e15e3/visuals/demo/after/docs/usage.md                                                         
+     10  /workspace/scratch/be6a607e15e3/visuals/demo/after/docs/build.md                                                         
+     11  /workspace/scratch/be6a607e15e3/visuals/demo/after/config/defaults.json                                                  
+     12  /workspace/scratch/be6a607e15e3/visuals/demo/after/.editorconfig                                                         
+     13  /workspace/scratch/be6a607e15e3/visuals/demo/after/Makefile                                                              
+     14  /workspace/scratch/be6a607e15e3/visuals/demo/after/CMakeLists.txt                                                        
+     15  /workspace/scratch/be6a607e15e3/visuals/demo/after/README.md                                                             
+     16  /workspace/scratch/be6a607e15e3/visuals/demo/before/src/main.c                                                           
+                                                                                                                                  
+                                                                                                                                  
+                                                                                                                                  
+                                                                                                                                  
+                                                                                                                                  
+                                                                                                                                  
+                                                                                                                                  
+                                                                                                                                  
+                                                                                                                                  
+                                                                                                                                  
+                                                                                                                                  
+ LikeEdit [COMMAND] after/src/main.c  c  1:1  15/15                                                                               
+History: choose a file; Enter or double-click opens it in a new tab                                                               

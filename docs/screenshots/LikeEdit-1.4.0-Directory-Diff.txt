@@ -1,0 +1,32 @@
+ LikeEdit DIRECTORY DIFF | READ ONLY | recursive                                                                                  
+ before                                                          after                                                            
+  identical         .editorconfig                                                                                                 
+  identical         CMakeLists.txt                                                                                                
+  identical         Makefile                                                                                                      
+  identical         README.md                                                                                                     
+  identical         assets/                                                                                                       
+  binary-different  assets/palette.bin                                                                                            
+  identical         cache/                                                                                                        
+  identical         config/                                                                                                       
+  changed           config/defaults.json                                                                                          
+  identical         docs/                                                                                                         
+> changed           docs/build.md                                                                                                 
+  left-only         docs/legacy-notes.md                                                                                          
+  right-only        docs/release-notes.md                                                                                         
+  identical         docs/usage.md                                                                                                 
+  identical         include/                                                                                                      
+  identical         include/project.h                                                                                             
+  identical         src/                                                                                                          
+  identical         src/config.c                                                                                                  
+  identical         src/format.c                                                                                                  
+  changed           src/main.c                                                                                                    
+  type-mismatch     src/project-data/                                                                                             
+  identical         tests/                                                                                                        
+  identical         tests/test_config.c                                                                                           
+  right-only        tests/test_format.c                                                                                           
+  identical         tools/                                                                                                        
+  identical         tools/report.py                                                                                               
+                                                                                                                                  
+                                                                                                                                  
+ 26 entries | 8 differences | 0 errors | all entries | selected 11/26                                                             
+ Enter view  f filter  n/p difference  arrows scroll  r rescan  ? help  q quit                                                    

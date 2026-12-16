@@ -1,0 +1,124 @@
+{
+  "binary": "/workspace/scratch/be6a607e15e3/build-ncurses/likeedit",
+  "backend": "ncurses",
+  "passed": true,
+  "checks": [
+    {
+      "check": "editor tab bar remains on first row",
+      "passed": true
+    },
+    {
+      "check": "Ctrl+T opens file selector",
+      "passed": true
+    },
+    {
+      "check": "selector arrow selects first file and Unicode save is exact",
+      "passed": true
+    },
+    {
+      "check": "second buffer remains unchanged",
+      "passed": true
+    },
+    {
+      "check": "tab bar survives repeated redraws",
+      "passed": true
+    },
+    {
+      "check": "terminal history opens with persisted entries",
+      "passed": true
+    },
+    {
+      "check": "history Enter opens independent third tab",
+      "passed": true
+    },
+    {
+      "check": "editor exit status",
+      "passed": true
+    },
+    {
+      "check": "editor restores terminal modes",
+      "passed": true
+    },
+    {
+      "check": "file diff header retained on first row",
+      "passed": true
+    },
+    {
+      "check": "file diff status retained on penultimate row",
+      "passed": true
+    },
+    {
+      "check": "n selects next diff hunk",
+      "passed": true
+    },
+    {
+      "check": "p selects previous diff hunk",
+      "passed": true
+    },
+    {
+      "check": "Tab switches active pane",
+      "passed": true
+    },
+    {
+      "check": "application-mode Down arrow moves selected row",
+      "passed": true
+    },
+    {
+      "check": "file diff exit status",
+      "passed": true
+    },
+    {
+      "check": "file diff restores terminal modes",
+      "passed": true
+    },
+    {
+      "check": "diff viewer preserves both input files",
+      "passed": true
+    },
+    {
+      "check": "directory header retained on first row",
+      "passed": true
+    },
+    {
+      "check": "directory all-entries status",
+      "passed": true
+    },
+    {
+      "check": "f filters identical directory entries",
+      "passed": true
+    },
+    {
+      "check": "directory Enter opens selected file pair",
+      "passed": true
+    },
+    {
+      "check": "q from nested pair returns to directory",
+      "passed": true
+    },
+    {
+      "check": "directory diff exit status",
+      "passed": true
+    },
+    {
+      "check": "directory diff restores terminal modes",
+      "passed": true
+    }
+  ],
+  "session_exits": {
+    "editor": {
+      "exit_code": 0,
+      "forced_kill": false,
+      "termios_restored": true
+    },
+    "file diff": {
+      "exit_code": 1,
+      "forced_kill": false,
+      "termios_restored": true
+    },
+    "directory diff": {
+      "exit_code": 1,
+      "forced_kill": false,
+      "termios_restored": true
+    }
+  }
+}
