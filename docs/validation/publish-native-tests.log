@@ -1,0 +1,9 @@
+  Determining projects to restore...
+  Restored /workspace/scratch/659dbfe320ef/LikeEdit.Notepad/tests/LikeEdit.WinForms.Tests/LikeEdit.WinForms.Tests.csproj (in 202 ms).
+  4 of 5 projects are up-to-date for restore.
+  LikeEdit.Core -> /workspace/scratch/659dbfe320ef/LikeEdit.Notepad/src/LikeEdit.Core/bin/Release/net10.0/LikeEdit.Core.dll
+  LikeEdit.Syntax -> /workspace/scratch/659dbfe320ef/LikeEdit.Notepad/src/LikeEdit.Syntax/bin/Release/net10.0/LikeEdit.Syntax.dll
+  LikeEdit.WinForms -> /workspace/scratch/659dbfe320ef/LikeEdit.Notepad/src/LikeEdit.WinForms/bin/Release/net10.0-windows/LikeEdit.WinForms.dll
+  LikeEdit.Notepad -> /workspace/scratch/659dbfe320ef/LikeEdit.Notepad/src/LikeEdit.Notepad/bin/Release/net10.0-windows/win-x64/LikeEdit.Notepad.dll
+  LikeEdit.WinForms.Tests -> /workspace/scratch/659dbfe320ef/LikeEdit.Notepad/tests/LikeEdit.WinForms.Tests/bin/Release/net10.0-windows/win-x64/LikeEdit.WinForms.Tests.dll
+  LikeEdit.WinForms.Tests -> /workspace/scratch/659dbfe320ef/LikeEdit.Notepad/artifacts/net10.0/win-x64/native-tests/

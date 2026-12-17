@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "product": "LikeEdit Notepad",
+  "version": "1.0.0-rc.1",
+  "iterations": [
+    {
+      "iteration": 1,
+      "area": "Verified baseline and application layout",
+      "result": "Verified 1.1.0-rc.1 source archive/hash and 93 entries; isolated new solution and application."
+    },
+    {
+      "iteration": 2,
+      "area": "ASCII/Unicode file formats",
+      "result": "Eleven formats, strict validation, explicit BOMless decoding, safe conversions and versioned recovery."
+    },
+    {
+      "iteration": 3,
+      "area": "Notepad host and standard editing",
+      "result": "Native menus, tabs, ordinary typing, floating toolbar, files/history/settings/recovery and printing implemented."
+    },
+    {
+      "iteration": 4,
+      "area": "Review fixes",
+      "result": "Closed Find repetition, Delete focus routing, honest persistence result, nullability and print progress guards checked."
+    },
+    {
+      "iteration": 5,
+      "area": "Final qualification available on Linux",
+      "result": "Two clean builds; 241 portable and eight PTY passes on each; 27 gate-validator passes; Windows x64 publication. Native 52 and manual16 remain unexecuted."
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>$(LikeEditTargetFramework)</TargetFramework>
+    <OutputType>Exe</OutputType>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../../src/LikeEdit.Core/LikeEdit.Core.csproj" />
+    <ProjectReference Include="../../src/LikeEdit.Syntax/LikeEdit.Syntax.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="../../src/LikeEdit.WinForms/CellLayout.cs" Link="CellLayout.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="../TestEvidence.cs" Link="TestEvidence.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="../../samples/encodings/*" Link="EncodingSamples/%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="../../src/LikeEdit.Notepad/RecentFilesStore.cs" Link="RecentFilesStore.cs" />
+  </ItemGroup>
+</Project>

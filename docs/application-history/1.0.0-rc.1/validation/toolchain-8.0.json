@@ -1,0 +1,22 @@
+{
+  "sdk": "8.0.428",
+  "runtime": "8.0.34",
+  "desktopReferences": "8.0.34",
+  "sdkSha512": "33212bb99a2bf003973d41106c7e8fe94208a12958ff601d4a476be379403c85a7dc9183a6ec64dfb44ded7102965be09f35add1758e68e9251bae7891d7b7bf",
+  "sdkSha512Verified": true,
+  "desktopPackSha256": "f319405de380dd75c65d9506ff3cc3cbdaa7a98fcb6188fd28e0e72a5e6b6a4a",
+  "desktopPackOfficialUrl": "https://dotnetcli.blob.core.windows.net/dotnet/WindowsDesktop/8.0.34/windowsdesktop-targeting-pack-8.0.34-win-x64.zip",
+  "sdkPath": "/workspace/scratch/659dbfe320ef/toolchain/dotnet/dotnet",
+  "supportPhase": "eol",
+  "releaseMetadataLatestRuntime": "8.0.34",
+  "runtimeObservedFrom": "Final source-bound portable test execution and dotnet --list-runtimes",
+  "executionRuntimeDescription": ".NET 8.0.34",
+  "archiveRuntimeDirectory": "8.0.34",
+  "dotnetListRuntimesVersion": "8.0.34",
+  "sdkObserved": "8.0.428",
+  "runtimesObserved": [
+    "Microsoft.AspNetCore.App 8.0.34 [/workspace/scratch/659dbfe320ef/toolchain/dotnet/shared/Microsoft.AspNetCore.App]",
+    "Microsoft.NETCore.App 8.0.34 [/workspace/scratch/659dbfe320ef/toolchain/dotnet/shared/Microsoft.NETCore.App]"
+  ],
+  "observationTimestampUtc": "2026-12-11T07:07:11.152335+00:00"
+}

@@ -1,0 +1,7 @@
+  Determining projects to restore...
+  Restored /workspace/scratch/659dbfe320ef/LikeEdit.CSharp/src/LikeEdit.Console/LikeEdit.Console.csproj (in 345 ms).
+  2 of 3 projects are up-to-date for restore.
+  LikeEdit.Core -> /workspace/scratch/659dbfe320ef/LikeEdit.CSharp/src/LikeEdit.Core/bin/Release/net10.0/LikeEdit.Core.dll
+  LikeEdit.Syntax -> /workspace/scratch/659dbfe320ef/LikeEdit.CSharp/src/LikeEdit.Syntax/bin/Release/net10.0/LikeEdit.Syntax.dll
+  LikeEdit.Console -> /workspace/scratch/659dbfe320ef/LikeEdit.CSharp/src/LikeEdit.Console/bin/Release/net10.0/win-x64/LikeEdit.Console.dll
+  LikeEdit.Console -> /workspace/scratch/659dbfe320ef/publish/LikeEdit-CSharp-1.0.0-Windows-x64-net10/console/

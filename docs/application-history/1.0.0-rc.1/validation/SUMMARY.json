@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "product": "LikeEdit Notepad",
+  "applicationVersion": "1.0.0-rc.1",
+  "libraryVersion": "1.2.0-rc.1",
+  "timestampUtc": "2026-12-11T07:07:11.255973+00:00",
+  "status": "RELEASE_CANDIDATE_WINDOWS_ACCEPTANCE_PENDING",
+  "productionReady": false,
+  "sourceFingerprint": "b0f5da2210932eb56043ea23ca538c74b52edfef7be08283bb787113f66ec10c",
+  "sourceInputCount": 80,
+  "host": "Linux x64, Debian GNU/Linux 13",
+  "builds": {
+    "net10.0": {
+      "result": "PASS",
+      "warnings": 0,
+      "errors": 0,
+      "portablePassed": 241,
+      "portableTotal": 241,
+      "ptyPassed": 8,
+      "ptyTotal": 8,
+      "runtime": ".NET 10.0.16"
+    },
+    "net8.0": {
+      "result": "PASS",
+      "warnings": 0,
+      "errors": 0,
+      "portablePassed": 241,
+      "portableTotal": 241,
+      "ptyPassed": 8,
+      "ptyTotal": 8,
+      "runtime": ".NET 8.0.34"
+    }
+  },
+  "releaseGateValidator": {
+    "passed": 27,
+    "total": 27,
+    "note": "Synthetic validator fixtures, separate from application execution"
+  },
+  "windowsPublication": {
+    "runtimeIdentifier": "win-x64",
+    "framework": "net10.0",
+    "selfContained": false,
+    "nativeExecuted": false
+  },
+  "nativeWindowsTests": {
+    "registered": 52,
+    "crossCompiled": true,
+    "executed": false
+  },
+  "manualWindowsAcceptance": {
+    "required": 16,
+    "executed": 0
+  },
+  "remainingReleaseGates": [
+    "native-windows.json from an actual interactive Windows x64 desktop",
+    "windows-acceptance.json with all 16 actual observations"
+  ],
+  "knownLimits": [
+    "No editor soft word wrap",
+    "Strict ASCII and Unicode formats only; no legacy code page decoding",
+    "20 lexical modes including plain text; unsupported languages open as plain text",
+    "128 MiB encoded file limit; no guaranteed large-file responsiveness",
+    "16 MiB UTF-8 per recovery draft",
+    "Complex-script shaping, accessibility, IME, clipboard, DPI and printing require Windows acceptance"
+  ],
+  "evidenceDirectory": "docs/validation"
+}

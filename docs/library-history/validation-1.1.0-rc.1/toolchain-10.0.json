@@ -1,0 +1,11 @@
+{
+  "sdk": "10.0.405",
+  "runtime": "10.0.16",
+  "desktopReferences": "10.0.16",
+  "sdkSha512": "04194d97c08e371b9a91fa0617ad23dc6b228d3f7c776201c01af1433d569f95f3f30c88c6617c3bbc70f54eb8b4c4333a8b02bdb3ec80fb684dce54e2a37da5",
+  "sdkSha512Verified": true,
+  "desktopPackSha256": "49417cdafdfb85f30e2f56ee61153689aa2930faaa8c085e6b9af99075d8daf6",
+  "desktopPackOfficialUrl": "https://dotnetcli.blob.core.windows.net/dotnet/WindowsDesktop/10.0.16/windowsdesktop-targeting-pack-10.0.16-win-x64.zip",
+  "sdkPath": "/workspace/scratch/659dbfe320ef/toolchain/dotnet10/dotnet",
+  "supportPhase": "active"
+}

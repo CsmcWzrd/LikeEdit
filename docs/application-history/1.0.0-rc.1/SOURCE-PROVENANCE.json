@@ -1,0 +1,25 @@
+{
+  "product": "LikeEdit Notepad",
+  "version": "1.0.0-rc.1",
+  "libraryVersion": "1.2.0-rc.1",
+  "managedBaseline": {
+    "name": "LikeEdit-CSharp-1.1.0-rc.1-Source.zip",
+    "sha256": "da61b6a82f38b23551ef9d8116466ab3b3d041b69b310235c07a061640428d7e",
+    "manifestFilesVerified": 93,
+    "libraryFileId": "libfile_2e2b6c4b35188191ad1887cabdd1ac05"
+  },
+  "implementation": "Standalone Notepad-style WinForms host using the managed LikeEdit libraries; adds strict ASCII/UTF-8/16/32 file formats and an opt-in standard typing mode to the reusable library.",
+  "sourceArchives": [
+    {
+      "name": "LikeEdit-Unix-v1.1.0-source.zip",
+      "sha256": "22e756d20e8d7c4f0462b9d96b8b7d42aa03b5d49b67623a47f3b6142b6449d5",
+      "bytes": 126840
+    },
+    {
+      "name": "LikeEdit-v1.0.0-source.zip",
+      "sha256": "4be5f654921c9eb6cbf105b7061159d5085b7f8150810ee6c7b02129582ddffd",
+      "bytes": 30758
+    }
+  ],
+  "history": "library-history/SOURCE-PROVENANCE-1.1.0-rc.1.json"
+}

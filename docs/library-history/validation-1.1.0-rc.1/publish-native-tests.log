@@ -1,0 +1,10 @@
+  Determining projects to restore...
+  Restored /workspace/scratch/659dbfe320ef/LikeEdit.CSharp/src/LikeEdit.WinForms/LikeEdit.WinForms.csproj (in 373 ms).
+  Restored /workspace/scratch/659dbfe320ef/LikeEdit.CSharp/src/LikeEdit.Core/LikeEdit.Core.csproj (in 356 ms).
+  Restored /workspace/scratch/659dbfe320ef/LikeEdit.CSharp/src/LikeEdit.Syntax/LikeEdit.Syntax.csproj (in 373 ms).
+  Restored /workspace/scratch/659dbfe320ef/LikeEdit.CSharp/tests/LikeEdit.WinForms.Tests/LikeEdit.WinForms.Tests.csproj (in 373 ms).
+  LikeEdit.Core -> /workspace/scratch/659dbfe320ef/LikeEdit.CSharp/src/LikeEdit.Core/bin/Release/net10.0/LikeEdit.Core.dll
+  LikeEdit.Syntax -> /workspace/scratch/659dbfe320ef/LikeEdit.CSharp/src/LikeEdit.Syntax/bin/Release/net10.0/LikeEdit.Syntax.dll
+  LikeEdit.WinForms -> /workspace/scratch/659dbfe320ef/LikeEdit.CSharp/src/LikeEdit.WinForms/bin/Release/net10.0-windows/LikeEdit.WinForms.dll
+  LikeEdit.WinForms.Tests -> /workspace/scratch/659dbfe320ef/LikeEdit.CSharp/tests/LikeEdit.WinForms.Tests/bin/Release/net10.0-windows/win-x64/LikeEdit.WinForms.Tests.dll
+  LikeEdit.WinForms.Tests -> /workspace/scratch/659dbfe320ef/LikeEdit.CSharp/artifacts/net10.0/win-x64/native-tests/

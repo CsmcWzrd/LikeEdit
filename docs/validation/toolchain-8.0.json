@@ -1,0 +1,10 @@
+{
+  "sdk": "8.0.428",
+  "runtime": "8.0.34",
+  "sdkSha512": "33212bb99a2bf003973d41106c7e8fe94208a12958ff601d4a476be379403c85a7dc9183a6ec64dfb44ded7102965be09f35add1758e68e9251bae7891d7b7bf",
+  "sdkSha512Verified": true,
+  "desktopPackSha256": "f319405de380dd75c65d9506ff3cc3cbdaa7a98fcb6188fd28e0e72a5e6b6a4a",
+  "desktopReferences": "8.0.34",
+  "sdkPath": "/workspace/scratch/659dbfe320ef/toolchain/dotnet8/dotnet",
+  "supportPhase": "eol"
+}

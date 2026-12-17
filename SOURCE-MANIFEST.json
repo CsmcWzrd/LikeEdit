@@ -1,0 +1,1050 @@
+{
+  "schemaVersion": 1,
+  "product": "LikeEdit Notepad",
+  "applicationVersion": "1.1.0-rc.1",
+  "libraryVersion": "1.3.0-rc.1",
+  "timestampUtc": "2026-12-14T11:04:01.240231+00:00",
+  "sourceFingerprint": "fa814b8565c39ac80f2d2dfafa37f77304b76eb7368d80efb646058fcaae56bf",
+  "files": [
+    {
+      "path": ".editorconfig",
+      "bytes": 224,
+      "sha256": "b5aab58acc5fc4cdba1cd49416a2177e44d9f9da4dde9b395b59929eb02a1bbf"
+    },
+    {
+      "path": ".gitattributes",
+      "bytes": 125,
+      "sha256": "51af0f1626dabc10bf04ea7060ce6c63977d03763f67392a0fa258ce15d07be1"
+    },
+    {
+      "path": ".github/workflows/build.yml",
+      "bytes": 5249,
+      "sha256": "c83251d292e10df91f256baa28ea2d498aa196e9869ac4189f4e1b6faf290483"
+    },
+    {
+      "path": ".gitignore",
+      "bytes": 45,
+      "sha256": "3639788752ee8904fb360ec4c347cdca6b52f8f7d4edc6ff3601b1f83ea8d4fa"
+    },
+    {
+      "path": "Directory.Build.props",
+      "bytes": 483,
+      "sha256": "9c3d02998cdaa51ab8f8a10b9b7e11f39de91d4ab6e3f4c451ed4862a9a2b827"
+    },
+    {
+      "path": "Directory.Build.targets",
+      "bytes": 323,
+      "sha256": "7e9e376266cb28e488fd1c577894227cb72b10f3ba202fe0f4acc35bb7b78536"
+    },
+    {
+      "path": "LikeEdit.Notepad.sln",
+      "bytes": 4892,
+      "sha256": "3932293e3d7f48c790d8403d373c850a9e3c9cf753811da38b5099890149d086"
+    },
+    {
+      "path": "NOTICE.md",
+      "bytes": 978,
+      "sha256": "d0c0f4365e6fc8d533d5d298baab02633c1ccfede432fd81860fb00aa477599a"
+    },
+    {
+      "path": "README.md",
+      "bytes": 14257,
+      "sha256": "575ebc0dca01761f3f1829ed913f5b9567fafc34fef10c1d851863accc2df155"
+    },
+    {
+      "path": "assets/LikeEditNotepad.ico",
+      "bytes": 9785,
+      "sha256": "75ebadbf36c4923e74d9409eab599d9e7316b0a1e1d036221f6f924b310babc4"
+    },
+    {
+      "path": "docs/BUILD-SCRIPTS.md",
+      "bytes": 7517,
+      "sha256": "556c217f0c6c09cd724812c1438178ce3939001ada893f626f8684d44d8b87c4"
+    },
+    {
+      "path": "docs/COMPARISON.md",
+      "bytes": 13140,
+      "sha256": "5383bf18855b991e7d4246f2e72d0de58a9f817c2ad04e4a79b2893758e682cc"
+    },
+    {
+      "path": "docs/CONSOLE.md",
+      "bytes": 7778,
+      "sha256": "1d45361085672e7961f3711a2062c68d8b508562b324b8e279b76da0710c15b9"
+    },
+    {
+      "path": "docs/EMBEDDING.md",
+      "bytes": 14283,
+      "sha256": "b5e82d2495a22ce84a011eb27cb96b488e8537078c11e1968a45b8386e6cef7e"
+    },
+    {
+      "path": "docs/FloatingToolbar.md",
+      "bytes": 13634,
+      "sha256": "320e4c969f7a94f4eb484c3848c328277a5ebe82e9a8524c63567aa799576570"
+    },
+    {
+      "path": "docs/PERSISTENCE.md",
+      "bytes": 7884,
+      "sha256": "93c6888eb7d4e03d8febaae95187be3fd1a4e2e4d7d096106a3d0df1caa75bc3"
+    },
+    {
+      "path": "docs/PORTING.md",
+      "bytes": 2755,
+      "sha256": "656b6264ee75c7622f0176555dcc4bd61cbf828b06d9df6875345a9f69aa4ee2"
+    },
+    {
+      "path": "docs/RELEASE-NOTES.md",
+      "bytes": 4390,
+      "sha256": "be48f505c571507a924161f813b1259eefbb321783e9b3703a648ae18ac595d5"
+    },
+    {
+      "path": "docs/SOURCE-PROVENANCE.json",
+      "bytes": 1486,
+      "sha256": "0858d22094d18b0babaffa0fc843b07e022b6f3581079796347d545fd0a3b354"
+    },
+    {
+      "path": "docs/SYNTAX.md",
+      "bytes": 7657,
+      "sha256": "8fabf26f24e6b866dc28cc9d6b3e3cfca7c54d9eb67d54da1d35a618d2b93286"
+    },
+    {
+      "path": "docs/TEXT-ENCODINGS.md",
+      "bytes": 10101,
+      "sha256": "b9a8b66b40f7ce80e09ea84873eb4e19d3f5fbf09211b92c68a68628e09cffcc"
+    },
+    {
+      "path": "docs/USER-GUIDE.md",
+      "bytes": 19720,
+      "sha256": "77056bec34acba9cd46c6fe2da8925bb0da0dd6a89ee1414ba6dee328dec9f21"
+    },
+    {
+      "path": "docs/VALIDATION.md",
+      "bytes": 9040,
+      "sha256": "92f5624e9d30225e69ab59cf2d3cf9f68e485d3882a92742cac3152d7358b72e"
+    },
+    {
+      "path": "docs/WINDOWS_QA.md",
+      "bytes": 7867,
+      "sha256": "f1d978a04bbb0919127809580c2e3b2b493e89b4bf8a188529686bc9a9198822"
+    },
+    {
+      "path": "docs/application-history/1.0.0-rc.1/RELEASE-NOTES.md",
+      "bytes": 3066,
+      "sha256": "b9ab49aac525dd2fce1a8893eafb2fcd9dab51c4b94792262b14fdcdb5910405"
+    },
+    {
+      "path": "docs/application-history/1.0.0-rc.1/SOURCE-PROVENANCE.json",
+      "bytes": 982,
+      "sha256": "ab22678bcc1cf4b2f92dc847231659e39074cf3dc5a14b7ce0d4caf3d546c63a"
+    },
+    {
+      "path": "docs/application-history/1.0.0-rc.1/VALIDATION.md",
+      "bytes": 6550,
+      "sha256": "e899bc26237063ba85f5e5c38a5312998515776cc28a55f46f7abe94cc13fafb"
+    },
+    {
+      "path": "docs/application-history/1.0.0-rc.1/validation/ITERATIONS.json",
+      "bytes": 1196,
+      "sha256": "30fd6dbef5ac29e67f3122f6675ca82626c6f40a794cbd322a9d9978b4f313bd"
+    },
+    {
+      "path": "docs/application-history/1.0.0-rc.1/validation/SUMMARY.json",
+      "bytes": 2013,
+      "sha256": "8967c2823795b10cb9903c810b40c1ad049e57da712d4ce8d4b0405c9aa38065"
+    },
+    {
+      "path": "docs/application-history/1.0.0-rc.1/validation/net10.0/build-and-tests.log",
+      "bytes": 20549,
+      "sha256": "a58e6c175d9607afee63fbd110f2507a134e11abce411a34070837882420061b"
+    },
+    {
+      "path": "docs/application-history/1.0.0-rc.1/validation/net10.0/console-pty.json",
+      "bytes": 2303,
+      "sha256": "ea960810ab114c0903147b6e619f8e47bff8aa93b06b3572e132ac94f31722f9"
+    },
+    {
+      "path": "docs/application-history/1.0.0-rc.1/validation/net10.0/portable.json",
+      "bytes": 39298,
+      "sha256": "0d0be1aaa20172020b25c3aa2b98aca2bdfd4786f4021126f502457b6c1634c8"
+    },
+    {
+      "path": "docs/application-history/1.0.0-rc.1/validation/net10.0/release-gate.json",
+      "bytes": 1306,
+      "sha256": "9667f5d22173830bf929d76cfcccd733e7ce35edaf0af9b7df27252ba7c24639"
+    },
+    {
+      "path": "docs/application-history/1.0.0-rc.1/validation/net10.0/source-fingerprint.json",
+      "bytes": 12121,
+      "sha256": "9b4096f63add389344e470ea8ca803186ec2cc1734af978d4f665651908dc864"
+    },
+    {
+      "path": "docs/application-history/1.0.0-rc.1/validation/net8.0/build-and-tests.log",
+      "bytes": 19342,
+      "sha256": "b0321d9026198447f912485203cffbecfb55ff20f530072bae26765b674917c6"
+    },
+    {
+      "path": "docs/application-history/1.0.0-rc.1/validation/net8.0/console-pty.json",
+      "bytes": 2299,
+      "sha256": "35d7da268978a164772f0d5f14e43ba83a516cf975b0bc4cd032ebf211f94eb8"
+    },
+    {
+      "path": "docs/application-history/1.0.0-rc.1/validation/net8.0/portable.json",
+      "bytes": 39297,
+      "sha256": "b9dcf0363f2c85299820d61b63885b9ddc7d4472d52e56fa34a3879caa630d81"
+    },
+    {
+      "path": "docs/application-history/1.0.0-rc.1/validation/net8.0/source-fingerprint.json",
+      "bytes": 12121,
+      "sha256": "9b4096f63add389344e470ea8ca803186ec2cc1734af978d4f665651908dc864"
+    },
+    {
+      "path": "docs/application-history/1.0.0-rc.1/validation/publish-native-tests.log",
+      "bytes": 1054,
+      "sha256": "112ee969a0c4af2e87c4c7733f280523d057dd8ba8d9fab16032b7db4f0638bb"
+    },
+    {
+      "path": "docs/application-history/1.0.0-rc.1/validation/toolchain-10.0.json",
+      "bytes": 968,
+      "sha256": "28bc9874c08230fcb54f96613ca55de7105e4f8c788cdbcf44af43e4397acf53"
+    },
+    {
+      "path": "docs/application-history/1.0.0-rc.1/validation/toolchain-8.0.json",
+      "bytes": 1221,
+      "sha256": "e4cee3794c684b2f381beec79c0c72048da540201929be700b38d41f4cc2a8ed"
+    },
+    {
+      "path": "docs/application-history/1.0.0-rc.1/validation/windows-publication.json",
+      "bytes": 2001,
+      "sha256": "49a7d42c1433b6a8a3874ca11011fd490f67cf4dfb504924100b3d868ad3cb97"
+    },
+    {
+      "path": "docs/library-history/LikeEdit.Demo.WinForms-1.1.0-rc.1/EditorForm.Persistence.cs",
+      "bytes": 10901,
+      "sha256": "b47c90ec0c383ae0c227736aefbe1adb0579977c5626d2648720cf85096d9723"
+    },
+    {
+      "path": "docs/library-history/LikeEdit.Demo.WinForms-1.1.0-rc.1/EditorForm.cs",
+      "bytes": 15533,
+      "sha256": "8dab2f0c87339b509390491a1725e118e9a7acd3fdf0198194136a64def76e2b"
+    },
+    {
+      "path": "docs/library-history/LikeEdit.Demo.WinForms-1.1.0-rc.1/LikeEdit.Demo.WinForms.csproj",
+      "bytes": 404,
+      "sha256": "91a9d455512eaad4a3cbefc9e9127df311e325a7760dfb327c06892c20585fc8"
+    },
+    {
+      "path": "docs/library-history/LikeEdit.Demo.WinForms-1.1.0-rc.1/Program.cs",
+      "bytes": 235,
+      "sha256": "b4e4ef059ac0cd2afb48e2feb19ba03d6c0c946f37c672e72a69d02c316351d8"
+    },
+    {
+      "path": "docs/library-history/README-1.1.0-rc.1.md",
+      "bytes": 15434,
+      "sha256": "c8b8f6fd6d5479abdea7ce8b66fd07c83473b1f634b0aee62cb24f559fc74908"
+    },
+    {
+      "path": "docs/library-history/RELEASE-NOTES-1.1.0-rc.1.md",
+      "bytes": 6179,
+      "sha256": "a99d145f30d98381c9aeccd391248ac46c0450dd23742042a4400c0ece7f9c80"
+    },
+    {
+      "path": "docs/library-history/SOURCE-PROVENANCE-1.1.0-rc.1.json",
+      "bytes": 937,
+      "sha256": "c3b5fdf588570b324283376b56907b87972e3acaf80bdbe7e30a91f73bc341a6"
+    },
+    {
+      "path": "docs/library-history/VALIDATION-1.1.0-rc.1.md",
+      "bytes": 6952,
+      "sha256": "4ebe044aebec69600e68e81eed42295d283975582698d6e6ee402bfd1b673feb"
+    },
+    {
+      "path": "docs/library-history/WINDOWS_QA-1.1.0-rc.1.md",
+      "bytes": 6117,
+      "sha256": "acf4811f2981c283c846b21aeba5c12f0cc6ea275df09577c0dd6b67b96ac5c1"
+    },
+    {
+      "path": "docs/library-history/validation-1.1.0-rc.1/ITERATIONS.json",
+      "bytes": 1499,
+      "sha256": "6917cc09c6154f191cab53536d9d55d8322d5956e0e5b0eb84603e766a5521a2"
+    },
+    {
+      "path": "docs/library-history/validation-1.1.0-rc.1/SUMMARY.json",
+      "bytes": 2612,
+      "sha256": "34b9a21dc5ea096324326f75b58b5d808587a846f9b8664801328ecc1f0687af"
+    },
+    {
+      "path": "docs/library-history/validation-1.1.0-rc.1/history/1.0.0/SUMMARY.json",
+      "bytes": 1777,
+      "sha256": "5b1d2009ea80892703a393e2df75e7203b8852efb0b316d4450e9890275ab4a4"
+    },
+    {
+      "path": "docs/library-history/validation-1.1.0-rc.1/history/1.0.0/VALIDATION.md",
+      "bytes": 4123,
+      "sha256": "ad53273a663261e94a26e10a655a10e9f119fab0900e72333b547300a438f950"
+    },
+    {
+      "path": "docs/library-history/validation-1.1.0-rc.1/history/1.0.0/console-pty-net10.json",
+      "bytes": 610,
+      "sha256": "414d64f47f59bf7f4b7da21c46efc27110d792dab44a8f13524c6f2880a9da90"
+    },
+    {
+      "path": "docs/library-history/validation-1.1.0-rc.1/history/1.0.0/console-pty-net8.json",
+      "bytes": 610,
+      "sha256": "414d64f47f59bf7f4b7da21c46efc27110d792dab44a8f13524c6f2880a9da90"
+    },
+    {
+      "path": "docs/library-history/validation-1.1.0-rc.1/history/1.0.0/portable-net10.json",
+      "bytes": 19411,
+      "sha256": "f48b980575e3acc65d038c896fc9ba37cd2932c2d1f4c83647ae76b9622314da"
+    },
+    {
+      "path": "docs/library-history/validation-1.1.0-rc.1/history/1.0.0/portable-net8.json",
+      "bytes": 19399,
+      "sha256": "09b5872d95a652e4f29ef3bf961c8a34fc4cae619fd00dc62c18f7e0bad745d4"
+    },
+    {
+      "path": "docs/library-history/validation-1.1.0-rc.1/history/1.0.0/publish-console.log",
+      "bytes": 703,
+      "sha256": "ec2e71281123832527e8018637ebe6ef82dc435b47dc60a6c9ca3dff195f7589"
+    },
+    {
+      "path": "docs/library-history/validation-1.1.0-rc.1/history/1.0.0/publish-native-tests.log",
+      "bytes": 905,
+      "sha256": "42a83179baf485cac5881af0958091b541956f6f8e6d4699b765c4f98723828b"
+    },
+    {
+      "path": "docs/library-history/validation-1.1.0-rc.1/net10.0/build-and-tests.log",
+      "bytes": 15851,
+      "sha256": "1d2311463df22ba8006b27d01fdccdb45ad85b75a174e266acc3f2d39f424598"
+    },
+    {
+      "path": "docs/library-history/validation-1.1.0-rc.1/net10.0/console-pty.json",
+      "bytes": 2302,
+      "sha256": "618639b1ca35adcb8bb3cf6103a7bf5b851d6c959560642de9232f37e4a6193b"
+    },
+    {
+      "path": "docs/library-history/validation-1.1.0-rc.1/net10.0/portable.json",
+      "bytes": 27463,
+      "sha256": "621530abb40889d9b502a5d650dbb1b94f8a82fa33056f4f9236949c3555ee4f"
+    },
+    {
+      "path": "docs/library-history/validation-1.1.0-rc.1/net10.0/release-gate.json",
+      "bytes": 1301,
+      "sha256": "4c4e467db580280940806896ebe79227dbe570d31f3e86be0da64276d9c29d3f"
+    },
+    {
+      "path": "docs/library-history/validation-1.1.0-rc.1/net10.0/source-fingerprint.json",
+      "bytes": 8222,
+      "sha256": "401ea8ff670e7ba605e9603959494db8a75b8a1ebc2f9bd2ce28a2dba69896d1"
+    },
+    {
+      "path": "docs/library-history/validation-1.1.0-rc.1/net8.0/build-and-tests.log",
+      "bytes": 14624,
+      "sha256": "6e079e0a03165910bf84bb25bed251003d2e159d2d38d56777140f658fbc1090"
+    },
+    {
+      "path": "docs/library-history/validation-1.1.0-rc.1/net8.0/console-pty.json",
+      "bytes": 2303,
+      "sha256": "ff79ed83e9d18d269f1765b082d817937fa9fc9dedc6067cfb004074a923b153"
+    },
+    {
+      "path": "docs/library-history/validation-1.1.0-rc.1/net8.0/portable.json",
+      "bytes": 27462,
+      "sha256": "8ce8d41e5700ed587e9fefb5a4c8126caff05ce160391d46b9fb97675c3150a8"
+    },
+    {
+      "path": "docs/library-history/validation-1.1.0-rc.1/net8.0/source-fingerprint.json",
+      "bytes": 8222,
+      "sha256": "401ea8ff670e7ba605e9603959494db8a75b8a1ebc2f9bd2ce28a2dba69896d1"
+    },
+    {
+      "path": "docs/library-history/validation-1.1.0-rc.1/publish-native-tests.log",
+      "bytes": 1198,
+      "sha256": "d691fdc6679165a7c9e704523234bc0c6c78fd94432c980f93da621d433b90cc"
+    },
+    {
+      "path": "docs/library-history/validation-1.1.0-rc.1/toolchain-10.0.json",
+      "bytes": 602,
+      "sha256": "b4880141a366641f9db001fa32cd23f2a3bb653e1e4ba0c90ed5e886278dd46f"
+    },
+    {
+      "path": "docs/library-history/validation-1.1.0-rc.1/toolchain-8.0.json",
+      "bytes": 862,
+      "sha256": "5738a8aa2883c529f56a3ee625b262d8fa1f3a61478deb80f9e95f0d902204f5"
+    },
+    {
+      "path": "docs/library-history/validation-1.1.0-rc.1/windows-publication.json",
+      "bytes": 1725,
+      "sha256": "7a1fa892be172de93403a327c7164c59189de93a097ce310fcb08a9e6224cb81"
+    },
+    {
+      "path": "docs/validation/ITERATIONS.json",
+      "bytes": 1822,
+      "sha256": "cb04fe5ba12f6bb3f1c8095364e0971e3493725bc6b5e4f1709357cdb909660b"
+    },
+    {
+      "path": "docs/validation/SUMMARY.json",
+      "bytes": 3040,
+      "sha256": "2f6b685029573dc7dfdeda1276f5c38eb0f752abf7a3812ffb583783d2ce62ac"
+    },
+    {
+      "path": "docs/validation/net10.0/build-and-tests.log",
+      "bytes": 27883,
+      "sha256": "3838983b59aa79bdb267c12c0ac4f48301a82888f1e57a8db20a3486f3580827"
+    },
+    {
+      "path": "docs/validation/net10.0/comparison-cli.json",
+      "bytes": 4196,
+      "sha256": "b049194ad01baee5b9243c141b361389a63dce249e8e11521934329365d734a8"
+    },
+    {
+      "path": "docs/validation/net10.0/console-pty.json",
+      "bytes": 2305,
+      "sha256": "7996cdabfcf8b2001aff2914d157ca5aeafac11552e903d855b19aba4bb15145"
+    },
+    {
+      "path": "docs/validation/net10.0/portable.json",
+      "bytes": 51734,
+      "sha256": "bfa8897a1c9acc1038896acea22f8bcf6524d3d34555e7c8ee8a54d699710712"
+    },
+    {
+      "path": "docs/validation/net10.0/release-gate.json",
+      "bytes": 1474,
+      "sha256": "a7cddc34e7286e499002871d30ca9c0198803ce6e9cdb17dffaf3f5e1d7743db"
+    },
+    {
+      "path": "docs/validation/net10.0/source-fingerprint.json",
+      "bytes": 18028,
+      "sha256": "23505de0d88b6722e58716ca2e280656c20fab8cbe64111b56e496a4190f39c7"
+    },
+    {
+      "path": "docs/validation/net8.0/build-and-tests.log",
+      "bytes": 25893,
+      "sha256": "3d1ee3271ae7b2fe23490115dc6c8d36600331f605a7f069743221c1a5f31544"
+    },
+    {
+      "path": "docs/validation/net8.0/comparison-cli.json",
+      "bytes": 4192,
+      "sha256": "caa3c7c7bfce0ff4c23120f8a8cfb77c46528a5951b38867a8669fed7bbb206e"
+    },
+    {
+      "path": "docs/validation/net8.0/console-pty.json",
+      "bytes": 2304,
+      "sha256": "916eb8ab7c466b134ab2a256dd179bf2f3749a561c5b2474de8aa030070aa6a7"
+    },
+    {
+      "path": "docs/validation/net8.0/portable.json",
+      "bytes": 51733,
+      "sha256": "84a6ad31b40cef53ca832568586bbd72c249b9f67d33e791decec5b16eba97fd"
+    },
+    {
+      "path": "docs/validation/net8.0/source-fingerprint.json",
+      "bytes": 18028,
+      "sha256": "23505de0d88b6722e58716ca2e280656c20fab8cbe64111b56e496a4190f39c7"
+    },
+    {
+      "path": "docs/validation/publish-native-tests.log",
+      "bytes": 1054,
+      "sha256": "1e2358c7c44fc74d52fcb679ce0309e54747958ca2da3aed0d3dfa5dd8794d1e"
+    },
+    {
+      "path": "docs/validation/toolchain-10.0.json",
+      "bytes": 451,
+      "sha256": "6d300e21624b24828d717715f1238fa8d4c0dbd4d8ea82ca9421a4165290293e"
+    },
+    {
+      "path": "docs/validation/toolchain-8.0.json",
+      "bytes": 444,
+      "sha256": "c8f692198b14bf6bd00eedd8840978704ea27ac188a132bc8b7d21a150b5e9ae"
+    },
+    {
+      "path": "docs/validation/windows-publication.json",
+      "bytes": 2131,
+      "sha256": "074951c34047a0680c9b6a21a6fb07cea96d303a8767384fdb67d3dadb458ae5"
+    },
+    {
+      "path": "samples/comparison/README.md",
+      "bytes": 2027,
+      "sha256": "16d34a1befa4764cc3d977eb8de797a08d59415bd84b4cd94285909438f67e0b"
+    },
+    {
+      "path": "samples/comparison/after/Program.cs",
+      "bytes": 562,
+      "sha256": "943c88c1eda2061a68b8f027e41714a53c02a264061963d73ef34bc0c4993fe2"
+    },
+    {
+      "path": "samples/comparison/after/README.md",
+      "bytes": 73,
+      "sha256": "e29edfbf15e49cd57afb6e64ead7f2cebb41591af621d1c8445f2a3b0c24c8b6"
+    },
+    {
+      "path": "samples/comparison/after/assets/palette.bin",
+      "bytes": 9,
+      "sha256": "30444789887f9db1d012ea4776247a7b461d2f3380fc2dd009a6e8cb0a5c0f06"
+    },
+    {
+      "path": "samples/comparison/after/config.json",
+      "bytes": 113,
+      "sha256": "b2f32c0a0aee99e7ba1240dd96225ee8e5d65f6b36db217267da75bdbd1ea7fa"
+    },
+    {
+      "path": "samples/comparison/after/data/values.csv",
+      "bytes": 46,
+      "sha256": "0f1294d41edcf00bdaa35288e469c14f556516851948cdf0a3afa0b5100c5f2a"
+    },
+    {
+      "path": "samples/comparison/after/docs/README.md",
+      "bytes": 156,
+      "sha256": "cfde6bb2d78917fe6a19ab38859f13fafd8162b448801d73241eda97f6d487c6"
+    },
+    {
+      "path": "samples/comparison/after/docs/reference.txt",
+      "bytes": 51,
+      "sha256": "9853b284ab9e59491f4434fde74a6de21c2e00d06c14de1a53efe80a5e4076ff"
+    },
+    {
+      "path": "samples/comparison/after/notes.txt",
+      "bytes": 89,
+      "sha256": "d738eda9bf0dae1bf8d63b204c49f137e446a731b3a592bac880305b6bfcfb15"
+    },
+    {
+      "path": "samples/comparison/after/release-notes.md",
+      "bytes": 65,
+      "sha256": "c6c281bb5cd2f1d0ba60d201a47bf1b1db78f63f0e7b31aa3b8609030ce55662"
+    },
+    {
+      "path": "samples/comparison/before/Program.cs",
+      "bytes": 411,
+      "sha256": "a40bd27d1bf6412c6730bc00e08556e2f49470548b80ccafec3028a00f25a027"
+    },
+    {
+      "path": "samples/comparison/before/README.md",
+      "bytes": 73,
+      "sha256": "e29edfbf15e49cd57afb6e64ead7f2cebb41591af621d1c8445f2a3b0c24c8b6"
+    },
+    {
+      "path": "samples/comparison/before/assets/palette.bin",
+      "bytes": 9,
+      "sha256": "e84a78b113d48e89e2272aab77e5ccadd6dcc6e7739965d0ac3d8b6001b8b529"
+    },
+    {
+      "path": "samples/comparison/before/config.json",
+      "bytes": 113,
+      "sha256": "5fcf0e2ba7c25601d4c8078ddb44f46d3db3947154442c2c9878b3f06d799d78"
+    },
+    {
+      "path": "samples/comparison/before/data/values.csv",
+      "bytes": 37,
+      "sha256": "c8976d373730c08fbbbfc88301553eede93f5e282af9b4794bf3584573ae80e3"
+    },
+    {
+      "path": "samples/comparison/before/docs/README.md",
+      "bytes": 108,
+      "sha256": "ede8872804fde01f0345c6fd3583d102a84309bfce3e5df9cfbf22b0140580c6"
+    },
+    {
+      "path": "samples/comparison/before/docs/reference.txt",
+      "bytes": 51,
+      "sha256": "9853b284ab9e59491f4434fde74a6de21c2e00d06c14de1a53efe80a5e4076ff"
+    },
+    {
+      "path": "samples/comparison/before/legacy.txt",
+      "bytes": 47,
+      "sha256": "917bab4634a01fe9a6556164bef10ecd66f5973af07f57006ed361b1304d1593"
+    },
+    {
+      "path": "samples/comparison/before/notes.txt",
+      "bytes": 89,
+      "sha256": "d738eda9bf0dae1bf8d63b204c49f137e446a731b3a592bac880305b6bfcfb15"
+    },
+    {
+      "path": "samples/comparison/expected-outcomes.json",
+      "bytes": 3618,
+      "sha256": "7479b80761aea6a74d737e8950c4e43e21b90a9d3cad189bf7f19508ceee4c9e"
+    },
+    {
+      "path": "samples/encodings/README.md",
+      "bytes": 703,
+      "sha256": "914342eb12f10993a8adedb57dda2c895e601e75a0c18e02c36eff20135d6d20"
+    },
+    {
+      "path": "samples/encodings/ascii.txt",
+      "bytes": 93,
+      "sha256": "8d6d22b937d08bf406f14649eb5b0228bd1432deea0a6d1c3d21096b318ced47"
+    },
+    {
+      "path": "samples/encodings/catalog.json",
+      "bytes": 3854,
+      "sha256": "f2d33afafd3abbeea6c5d137223e1ee094081bd772b5d25a4c85798a5c9b72df"
+    },
+    {
+      "path": "samples/encodings/utf16-be-no-bom.txt",
+      "bytes": 180,
+      "sha256": "43ca385f74647c4bd223591bde20896d602fff9efbb4a280d04cc7295929e251"
+    },
+    {
+      "path": "samples/encodings/utf16-be.txt",
+      "bytes": 182,
+      "sha256": "b3013d5829e1f3a0d537c00d4adb82812cb2738db4c0e279e3309bdfbb129b43"
+    },
+    {
+      "path": "samples/encodings/utf16-le-no-bom.txt",
+      "bytes": 180,
+      "sha256": "6dd615667bcd9247880e82ae6c78a4ce2c861502a182eef589466d32067eb812"
+    },
+    {
+      "path": "samples/encodings/utf16-le.txt",
+      "bytes": 182,
+      "sha256": "e0d18d1dfc1b8ed783fa64df3646548013a9ef9733793559d8189af71d63105e"
+    },
+    {
+      "path": "samples/encodings/utf32-be-no-bom.txt",
+      "bytes": 356,
+      "sha256": "9c95260fbbfd291f10a8d49f4556b5f32c6bb6f526e73ca588e4841e0ce40973"
+    },
+    {
+      "path": "samples/encodings/utf32-be.txt",
+      "bytes": 360,
+      "sha256": "b891fb737905f090df27721d10d7102063dc7008796902dabeb5041321bfd9ed"
+    },
+    {
+      "path": "samples/encodings/utf32-le-no-bom.txt",
+      "bytes": 356,
+      "sha256": "3c2100764d85f148a42584a138eb9280520d386b2998c5dbb007880984db017d"
+    },
+    {
+      "path": "samples/encodings/utf32-le.txt",
+      "bytes": 360,
+      "sha256": "fb5d6962ab6ec4fe0cabcfa1f5023e0fa9bd010084c3c3fbd0bee4b6d00ec7cb"
+    },
+    {
+      "path": "samples/encodings/utf8-bom.txt",
+      "bytes": 123,
+      "sha256": "976f371b99625c82ad33e1ff7c4da0009fa957de37511375f457153cea931dec"
+    },
+    {
+      "path": "samples/encodings/utf8.txt",
+      "bytes": 120,
+      "sha256": "af0fc20071b95ccbc799e40f12540ff4d131bcce2294d74de15a501c400276a9"
+    },
+    {
+      "path": "samples/hello.cs",
+      "bytes": 246,
+      "sha256": "54813de595d57556e7487dbf397242da7963107ed7f8a3094775ad0a5a7eae5e"
+    },
+    {
+      "path": "samples/hello.py",
+      "bytes": 166,
+      "sha256": "e20b669585e647c5b3680343bd6146b07c4fca7b17a5eac669a1b1561e1eb701"
+    },
+    {
+      "path": "samples/markup.xml",
+      "bytes": 155,
+      "sha256": "008159eaf162f045ce6c39f8c81561243aeb062dfd2837528978da26e4916a24"
+    },
+    {
+      "path": "samples/settings.json",
+      "bytes": 86,
+      "sha256": "aca8d9d087ecba662682fa2f9704c0276b512971456e7593f685305003ccd5b9"
+    },
+    {
+      "path": "scripts/build.ps1",
+      "bytes": 6606,
+      "sha256": "4063a0c3d415ba02fcda432175c7c88e608f8632cc1b816b236609f200ef804f"
+    },
+    {
+      "path": "scripts/build.sh",
+      "bytes": 6045,
+      "sha256": "d1ed1c3e092e938fc8a02329a969a3e8b4b82bac15c3c0aab57179cf13764fee"
+    },
+    {
+      "path": "scripts/prepare_windows_acceptance.py",
+      "bytes": 4181,
+      "sha256": "0fbb9374a9107d79002c4119cec2c735ac7ec6f53f6c89147eafb0cde107be9b"
+    },
+    {
+      "path": "scripts/release_gate.py",
+      "bytes": 11345,
+      "sha256": "615011dd2ab299d330b34179ec348396c7e46afd71e3ba2a5cb3642157dd3cc7"
+    },
+    {
+      "path": "scripts/release_policy.json",
+      "bytes": 4700,
+      "sha256": "8c93c50e187fb852207fe65717ef338ff71d5bb0400796d6634863c6e6037d4d"
+    },
+    {
+      "path": "scripts/source_fingerprint.py",
+      "bytes": 2677,
+      "sha256": "3ac0da340ca5799d69ebd940fed8070fc697fcb43362cf8009e93e099e675492"
+    },
+    {
+      "path": "scripts/windows-acceptance.template.json",
+      "bytes": 5271,
+      "sha256": "8ded4066f072d5706d8c5f336bf067a428a8afbf686059017d87a6d79e1b2bb4"
+    },
+    {
+      "path": "src/LikeEdit.Console/ComparisonCommand.cs",
+      "bytes": 1789,
+      "sha256": "5f1c6d337ed3332fdfd65f7bb455ca8e37f94cc4776a4f13c73d0a2cdd9e8ddd"
+    },
+    {
+      "path": "src/LikeEdit.Console/LikeEdit.Console.csproj",
+      "bytes": 410,
+      "sha256": "46bf878d7dc4eb838a7c01a0a6b87a16b05b51daac265b70fb12801daaf685d8"
+    },
+    {
+      "path": "src/LikeEdit.Console/Program.cs",
+      "bytes": 28792,
+      "sha256": "3dd410b070e577d3ac8e7bd98c1272b3fa88a3d591df582a65ebd2c32e1aeb3f"
+    },
+    {
+      "path": "src/LikeEdit.Core/Comparison/ComparisonModels.cs",
+      "bytes": 3256,
+      "sha256": "2494ee73c7367ac843605994d53d4ccfbeac15dd7548da1dda3bdf853e265024"
+    },
+    {
+      "path": "src/LikeEdit.Core/Comparison/ComparisonService.cs",
+      "bytes": 10151,
+      "sha256": "ac56c413a3bc3139d80f6d72795ff5ad40d45bbab4d021c4474158756432cea4"
+    },
+    {
+      "path": "src/LikeEdit.Core/Comparison/DirectoryComparisonService.cs",
+      "bytes": 13513,
+      "sha256": "d34f2518297aad5c4f8bd37e445cd991655ad8b1c5b8b18e82e47e57ef0f591c"
+    },
+    {
+      "path": "src/LikeEdit.Core/Comparison/FileKindGuard.cs",
+      "bytes": 2363,
+      "sha256": "e802b33d87de4c9a5a7dafddb4de7c035d56071177425f908b0e54712a64137d"
+    },
+    {
+      "path": "src/LikeEdit.Core/Comparison/LineDiffer.cs",
+      "bytes": 7400,
+      "sha256": "9b2ad06b4f99352ab7cea90a7ce91f6705248736aa066676a00f9c2fddfb8a67"
+    },
+    {
+      "path": "src/LikeEdit.Core/ComparisonReportWriter.cs",
+      "bytes": 5644,
+      "sha256": "4ab288b390ca8ee217e980f9d1ea07f203cbe2b09633e9f640057ba2682c8f59"
+    },
+    {
+      "path": "src/LikeEdit.Core/EditorPreferences.cs",
+      "bytes": 6650,
+      "sha256": "b958c1c4092c1551703777fac6b773b6300eb78e3a185eb482db9ba536df5291"
+    },
+    {
+      "path": "src/LikeEdit.Core/EditorSession.cs",
+      "bytes": 32749,
+      "sha256": "efa36105c840847d9b3f2b2786f522ef7a6954970120323be336a3f6ce439240"
+    },
+    {
+      "path": "src/LikeEdit.Core/EditorTypes.cs",
+      "bytes": 3332,
+      "sha256": "5057cd92cca2e812463c67a788d6901d9e2c4fff6c55fc1061686a13dcee65a9"
+    },
+    {
+      "path": "src/LikeEdit.Core/LaunchArguments.cs",
+      "bytes": 3626,
+      "sha256": "869eb85f308e9e27fbd3edeb98dfc3e27bc2f7a68d11dc777042bca5f5262f9a"
+    },
+    {
+      "path": "src/LikeEdit.Core/LikeEdit.Core.csproj",
+      "bytes": 148,
+      "sha256": "610c6a9009ac9da6036030d1324f27d72bba6196c03d5d445c2998a6d694be66"
+    },
+    {
+      "path": "src/LikeEdit.Core/RecoveryJournal.cs",
+      "bytes": 11967,
+      "sha256": "822cb947ade31c4c8061fff2782ea489ba5a34ab01e853fe9a37d3b1c5e11f46"
+    },
+    {
+      "path": "src/LikeEdit.Core/TextDocument.cs",
+      "bytes": 15821,
+      "sha256": "a5ac47ce2c88ead9b5bdcd0db33768a2bb0cf4c06edccf34731c69ba4ebfccd3"
+    },
+    {
+      "path": "src/LikeEdit.Core/TextFileFormat.cs",
+      "bytes": 5503,
+      "sha256": "ec3d653326a64f26661edba8698893220e79bace3b0f5564d47d64c735f7b462"
+    },
+    {
+      "path": "src/LikeEdit.Notepad/ComparisonAppearanceBar.cs",
+      "bytes": 10624,
+      "sha256": "5a85a1815dd84644d9b61cb44cdb91bfeeb4a41926ca0cb89eb02acd326552ef"
+    },
+    {
+      "path": "src/LikeEdit.Notepad/ComparisonDirectoryView.cs",
+      "bytes": 7459,
+      "sha256": "7c88499af72c18d7834d1cdca780ac176f07debe814ecf87276028c0801948a0"
+    },
+    {
+      "path": "src/LikeEdit.Notepad/ComparisonFileView.cs",
+      "bytes": 16147,
+      "sha256": "14b978a7faa7e269f2ebd5e33e9a870a18a9a253eb91834e89539e74b711d52e"
+    },
+    {
+      "path": "src/LikeEdit.Notepad/ComparisonForm.cs",
+      "bytes": 25284,
+      "sha256": "2afa8191f591c5ffdd3a4f5f05f3dde840e448097f897ae6976c9ce40629dda8"
+    },
+    {
+      "path": "src/LikeEdit.Notepad/Dialogs.cs",
+      "bytes": 3902,
+      "sha256": "c20eae07454bebfc055d7e651cca78011a03f4375fa2dd3014501bd8b3207334"
+    },
+    {
+      "path": "src/LikeEdit.Notepad/HistoryDialog.cs",
+      "bytes": 8994,
+      "sha256": "441530b8188a90ad32a954370ef6e573b990c69f2e762a582b04f522a37a3bdd"
+    },
+    {
+      "path": "src/LikeEdit.Notepad/LikeEdit.Notepad.csproj",
+      "bytes": 954,
+      "sha256": "7d9be57aa7ecff3f7ea6edccd2e01e5c5a6d277634ea5c32c6fed895dc026e1e"
+    },
+    {
+      "path": "src/LikeEdit.Notepad/NotepadForm.Comparison.cs",
+      "bytes": 2011,
+      "sha256": "014e2db140bb943708335094e9026e99a4b78f09cbe0415e80cacf5fbde3ffc0"
+    },
+    {
+      "path": "src/LikeEdit.Notepad/NotepadForm.History.cs",
+      "bytes": 2614,
+      "sha256": "f7335f4170dfe2fe79e41198ebdffed534d6a7742f7d1761ca13935eaf677525"
+    },
+    {
+      "path": "src/LikeEdit.Notepad/NotepadForm.Menus.cs",
+      "bytes": 14041,
+      "sha256": "2bbdd5df103b5b02eab9bd851fe69e52a91a4c8a1804c51becb979a9621b3f5d"
+    },
+    {
+      "path": "src/LikeEdit.Notepad/NotepadForm.Persistence.cs",
+      "bytes": 13213,
+      "sha256": "7a0f5dbca2741b0aefefa98d5ff2f28283909162d0c40647272364a2c7174912"
+    },
+    {
+      "path": "src/LikeEdit.Notepad/NotepadForm.Printing.cs",
+      "bytes": 6671,
+      "sha256": "c7cc2a534d1583bc271d8012fe48737f3425e46bd4b727819224913f1bdbbd65"
+    },
+    {
+      "path": "src/LikeEdit.Notepad/NotepadForm.cs",
+      "bytes": 15949,
+      "sha256": "5e9472b03cc83a10ea056df1539f2cd2ffc784ebfef4426319e34139d2e30022"
+    },
+    {
+      "path": "src/LikeEdit.Notepad/Program.cs",
+      "bytes": 1730,
+      "sha256": "8f5212e495f3d34491890d9ac5ad5d7b3632587eae87738cd718e195ceffafe5"
+    },
+    {
+      "path": "src/LikeEdit.Notepad/RecentFilesStore.cs",
+      "bytes": 6203,
+      "sha256": "af2ba16c7ada8772cf80a2f1daac7aef4d44baaba093ccc70ee742851bd69178"
+    },
+    {
+      "path": "src/LikeEdit.Syntax/LikeEdit.Syntax.csproj",
+      "bytes": 250,
+      "sha256": "6b6060865ee927e9f9d5c43afc1528ca7de8237768690e86e72d519c6ea02dc1"
+    },
+    {
+      "path": "src/LikeEdit.Syntax/SyntaxCache.cs",
+      "bytes": 2906,
+      "sha256": "631a7663f4cf4f59d87598925b7429f8383f97dcc857e18efff01b1c2c1d7d1b"
+    },
+    {
+      "path": "src/LikeEdit.Syntax/SyntaxHighlighter.cs",
+      "bytes": 34150,
+      "sha256": "c66a1b6687b92795c54832cc10b750db180a1b0a09e38a1afd930f7a7820ea8a"
+    },
+    {
+      "path": "src/LikeEdit.Syntax/SyntaxModel.cs",
+      "bytes": 4773,
+      "sha256": "c00a11f8384a1efa8ddec772bd17e5e0b3934919d0c692cad8083d852164bf86"
+    },
+    {
+      "path": "src/LikeEdit.Syntax/Words.cs",
+      "bytes": 6958,
+      "sha256": "fa8cc421217246d07cb502ab97d975eec893958be1c6ff5920ef917f56c76a99"
+    },
+    {
+      "path": "src/LikeEdit.WinForms/CellLayout.cs",
+      "bytes": 2743,
+      "sha256": "3e17ada1e58f6e1f145e8850966e03f769373023389562abef210f5e993102ed"
+    },
+    {
+      "path": "src/LikeEdit.WinForms/EditorEventArgs.cs",
+      "bytes": 1215,
+      "sha256": "3eeba1276d5e81cb56d80cd4cd3313367164032f208e87ae90b3ec318755c428"
+    },
+    {
+      "path": "src/LikeEdit.WinForms/EditorPalette.cs",
+      "bytes": 4565,
+      "sha256": "225db64a97e3262df4f9068f39136b568236f49882979ac6f8e8c9636f5d528e"
+    },
+    {
+      "path": "src/LikeEdit.WinForms/FindReplaceWindow.cs",
+      "bytes": 5539,
+      "sha256": "e54ef42aaf88de821c9d8dbcf08eebe91ed6139ae29f1b56502256f94aa09f97"
+    },
+    {
+      "path": "src/LikeEdit.WinForms/FloatingEditorToolbar.cs",
+      "bytes": 15581,
+      "sha256": "2929a7cb7343f8b1f3f3cf9e8a00aeae65258c443fb1779acaacc58533b2d0b4"
+    },
+    {
+      "path": "src/LikeEdit.WinForms/LikeEdit.WinForms.csproj",
+      "bytes": 437,
+      "sha256": "65a2f82073f3d7c7b2433f9daeb75c7952334c2b0e4bb17a441ec642aecc94f3"
+    },
+    {
+      "path": "src/LikeEdit.WinForms/LikeEditControl.Appearance.cs",
+      "bytes": 11609,
+      "sha256": "0cf6b192de1c10da5312904125957d5fa3bfb49c7d1d4a7e2103229ac8d622d9"
+    },
+    {
+      "path": "src/LikeEdit.WinForms/LikeEditControl.cs",
+      "bytes": 34213,
+      "sha256": "95b22e3d824d3faf995cf76767e3ad54bd7b639a8a2fb075e418e5778700df1a"
+    },
+    {
+      "path": "src/LikeEdit.WinForms/LikeEditTabControl.cs",
+      "bytes": 17268,
+      "sha256": "9b84d12da51af24cd54d19e6842e66d7c10d93a23ea244b975f286b1dcf1d5e6"
+    },
+    {
+      "path": "tests/LikeEdit.Tests/AssertEx.cs",
+      "bytes": 707,
+      "sha256": "8f137d16c8f064f5d4abab2e6ca08844c0868659a276c3b80ad7701f18de9a44"
+    },
+    {
+      "path": "tests/LikeEdit.Tests/ComparisonCommandTests.cs",
+      "bytes": 8108,
+      "sha256": "ee84a9acd0d95a0e48e6b44d517f12d1e5297af17b2210c217d30c98a9dcc912"
+    },
+    {
+      "path": "tests/LikeEdit.Tests/ComparisonCoreTests.cs",
+      "bytes": 25159,
+      "sha256": "25b379e1c9c26f97bb0ec8c0811039038b356305ea171755a30669eff0e84628"
+    },
+    {
+      "path": "tests/LikeEdit.Tests/CoreTests.cs",
+      "bytes": 37202,
+      "sha256": "f815eda7121fba271fa7477d0042bc3037807456ecb64c2a67cea1d09def15b5"
+    },
+    {
+      "path": "tests/LikeEdit.Tests/DocumentFingerprintTests.cs",
+      "bytes": 3834,
+      "sha256": "436db3ce839468caaaa39cdae1c000b7f941f3db6da23ee7248c217704f47bc1"
+    },
+    {
+      "path": "tests/LikeEdit.Tests/EncodingSampleTests.cs",
+      "bytes": 2648,
+      "sha256": "8cfb678e9a14f40228c464244aefddce426384c406621fa78ac3996170b3c466"
+    },
+    {
+      "path": "tests/LikeEdit.Tests/EncodingTests.cs",
+      "bytes": 20836,
+      "sha256": "7425eaefb65e059363b6f6debb7489e65fa1872cced1d4aa5b82ba6d483160fd"
+    },
+    {
+      "path": "tests/LikeEdit.Tests/HistoryStorageTests.cs",
+      "bytes": 8695,
+      "sha256": "99be11f7807de7ffbad3fd235985263ef5c1936786b4787c300ff07363c9fdb4"
+    },
+    {
+      "path": "tests/LikeEdit.Tests/LayoutTests.cs",
+      "bytes": 2212,
+      "sha256": "ee87caa70fab054ac0129b313136ec9a1ee75c45f9fd35aba195c7a6b1d1fd14"
+    },
+    {
+      "path": "tests/LikeEdit.Tests/LikeEdit.Tests.csproj",
+      "bytes": 885,
+      "sha256": "7f4e25e2b3722b698ac7e34a846cffb8345d262af0446229fdd1bcf40ac1a9b6"
+    },
+    {
+      "path": "tests/LikeEdit.Tests/PersistenceTests.cs",
+      "bytes": 11617,
+      "sha256": "5936d8908fa60b5eba677da202b8bb700c1c61e1cad40d76314fd7dc24e0b29a"
+    },
+    {
+      "path": "tests/LikeEdit.Tests/Program.cs",
+      "bytes": 1876,
+      "sha256": "b74c301815fbbb13e31e39ed948fbf9f7e8f2cd512706a9e4b08d96fd9819e76"
+    },
+    {
+      "path": "tests/LikeEdit.Tests/RecentFilesTests.cs",
+      "bytes": 5336,
+      "sha256": "37da7ae90b1b84c6589ea74c9346d54e0db5287caa9ccd865d24da0882ef859b"
+    },
+    {
+      "path": "tests/LikeEdit.Tests/StandardEditingTests.cs",
+      "bytes": 9105,
+      "sha256": "b938ea295d5f2c8b08950246af21b954390abd1b8bee24d30a634a633a822d62"
+    },
+    {
+      "path": "tests/LikeEdit.Tests/SyntaxTests.cs",
+      "bytes": 23175,
+      "sha256": "b3f90c88f37af545aae1df22959c1782b60fd671b9205a2f742304e96d81cb6b"
+    },
+    {
+      "path": "tests/LikeEdit.WinForms.Tests/ComparisonUiTests.cs",
+      "bytes": 21368,
+      "sha256": "182db46ea9d7be675ca4a60d5ec3b215bda7c94fab87f9b3032a46d546877e39"
+    },
+    {
+      "path": "tests/LikeEdit.WinForms.Tests/HistoryUiTests.cs",
+      "bytes": 16898,
+      "sha256": "e2dce53b9035f2147e7f8c0b36533b32750463fbdda9cd4f372338c576d714b5"
+    },
+    {
+      "path": "tests/LikeEdit.WinForms.Tests/IntegrationTests.cs",
+      "bytes": 6225,
+      "sha256": "c81cb0445010f422044af00d3f2ecbc0ad8e395d01b79cc6fbf9729bf3fe6b2f"
+    },
+    {
+      "path": "tests/LikeEdit.WinForms.Tests/LikeEdit.WinForms.Tests.csproj",
+      "bytes": 591,
+      "sha256": "90b6fc1282f50fe50758ed22a1c056297b6cd5e4e0a23b5a6c8c0db58d72a637"
+    },
+    {
+      "path": "tests/LikeEdit.WinForms.Tests/NotepadApplicationTests.cs",
+      "bytes": 12685,
+      "sha256": "23aabec1d4aec5ab16d1321662a50007328c8ba90340ed38b3b441c1cb6c4bfd"
+    },
+    {
+      "path": "tests/LikeEdit.WinForms.Tests/NotepadHostingTests.cs",
+      "bytes": 10050,
+      "sha256": "81f0970ed02b3e694e7907b666766e6e680b03f9450869a67dc040938e76b3ee"
+    },
+    {
+      "path": "tests/LikeEdit.WinForms.Tests/Program.cs",
+      "bytes": 11710,
+      "sha256": "1e0f327506d6fef059da045e436bd1c531daf5475845949aa407d86d10f64648"
+    },
+    {
+      "path": "tests/LikeEdit.WinForms.Tests/ToolbarTests.cs",
+      "bytes": 12872,
+      "sha256": "6bc5804d548b1aba92fcaa9ce9ec5e7fabde3eb5deeca4a0982606a877f1b41e"
+    },
+    {
+      "path": "tests/TestEvidence.cs",
+      "bytes": 3224,
+      "sha256": "84dd340cdce4a34626068f8688ed22df99beb1e463c3989bcb2c7f736958a715"
+    },
+    {
+      "path": "tests/comparison_cli_smoke.py",
+      "bytes": 13299,
+      "sha256": "07e4f29bed711a1cae7b6c4594ef2a8a8e89893cfd2cb86b5b7ddb16d099b753"
+    },
+    {
+      "path": "tests/console_pty_smoke.py",
+      "bytes": 11332,
+      "sha256": "4d8f48c370030005a67ac4d8079ab92ed45bde952a87d2d148f6d25ff6922df6"
+    },
+    {
+      "path": "tests/test_release_gate.py",
+      "bytes": 11954,
+      "sha256": "d8a6ae4a3d89abb1e17c44e84e25c7437b5b5174aa394c0c1ed5d0bcc8676987"
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "suite": "LikeEdit.Console.Pty",
+  "sourceFingerprint": "b0f5da2210932eb56043ea23ca538c74b52edfef7be08283bb787113f66ec10c",
+  "assemblyFingerprints": {
+    "LikeEdit.Console": "b0f5da2210932eb56043ea23ca538c74b52edfef7be08283bb787113f66ec10c",
+    "LikeEdit.Core": "b0f5da2210932eb56043ea23ca538c74b52edfef7be08283bb787113f66ec10c",
+    "LikeEdit.Syntax": "b0f5da2210932eb56043ea23ca538c74b52edfef7be08283bb787113f66ec10c"
+  },
+  "assemblyFingerprintsMatch": true,
+  "framework": "net10.0",
+  "timestampUtc": "2026-12-11T07:05:38.258403+00:00",
+  "environment": {
+    "osPlatform": "Linux",
+    "osDescription": "Debian GNU/Linux 13 (trixie)",
+    "frameworkDescription": ".NET 10.0.16",
+    "architecture": "X64",
+    "userInteractive": true
+  },
+  "total": 8,
+  "passed": 8,
+  "failed": 0,
+  "skipped": 0,
+  "results": [
+    {
+      "name": "Redirected --help exits successfully",
+      "passed": true,
+      "elapsedMilliseconds": 55.96220600000379,
+      "error": null
+    },
+    {
+      "name": "Redirected editing is rejected clearly",
+      "passed": true,
+      "elapsedMilliseconds": 43.63181899952906,
+      "error": null
+    },
+    {
+      "name": "Insert, :w, keyword colors, four-Escape exit, terminal restoration",
+      "passed": true,
+      "elapsedMilliseconds": 1346.6635519998817,
+      "error": null
+    },
+    {
+      "name": "Dirty four-Escape quit guard preserves data until Ctrl+S",
+      "passed": true,
+      "elapsedMilliseconds": 1849.682763000601,
+      "error": null
+    },
+    {
+      "name": "Multiple buffers, bottom-half picker, automatic insert, isolated saved text",
+      "passed": true,
+      "elapsedMilliseconds": 2011.418238999795,
+      "error": null
+    },
+    {
+      "name": "UTF-8 typing preserves accented, supplementary and combining characters",
+      "passed": true,
+      "elapsedMilliseconds": 1578.2199810000748,
+      "error": null
+    },
+    {
+      "name": "Source terminal-control sequences are rendered safely and bytes remain unchanged",
+      "passed": true,
+      "elapsedMilliseconds": 731.3483279995125,
+      "error": null
+    },
+    {
+      "name": "Failed :wq keeps unsaved buffer alive; explicit :q! exits",
+      "passed": true,
+      "elapsedMilliseconds": 885.5994430005012,
+      "error": null
+    }
+  ]
+}

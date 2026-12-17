@@ -1,0 +1,176 @@
+{
+  "schemaVersion": 1,
+  "suite": "LikeEdit.Windows.Acceptance",
+  "sourceFingerprint": null,
+  "assemblyFingerprintsMatch": false,
+  "assemblyFingerprints": {},
+  "framework": "net10.0",
+  "timestampUtc": null,
+  "environment": {
+    "osPlatform": "UNKNOWN",
+    "osDescription": "NOT CAPTURED",
+    "frameworkDescription": "UNKNOWN",
+    "architecture": "UNKNOWN",
+    "userInteractive": false,
+    "compatibilityLayerDetected": null
+  },
+  "metadataSource": {
+    "kind": "NOT CAPTURED",
+    "assemblySha256": null,
+    "buildInfoSha256": null,
+    "capturedUtc": null
+  },
+  "buildInfo": null,
+  "acceptance": {
+    "completedBy": "",
+    "windowsVersion": "",
+    "imeName": "",
+    "notes": "NOT RUN. Use prepare_windows_acceptance.py on the actual Windows test computer. Only record results after executing the described checks."
+  },
+  "total": 20,
+  "passed": 0,
+  "failed": 0,
+  "skipped": 20,
+  "results": [
+    {
+      "name": "Windows DPI 100%: text, caret, selection and floating toolbar remain aligned",
+      "passed": false,
+      "elapsedMilliseconds": null,
+      "error": "NOT RUN",
+      "observations": ""
+    },
+    {
+      "name": "Windows DPI 150%: text, caret, selection and floating toolbar remain aligned",
+      "passed": false,
+      "elapsedMilliseconds": null,
+      "error": "NOT RUN",
+      "observations": ""
+    },
+    {
+      "name": "Windows DPI 200%: text, caret, selection and floating toolbar remain aligned",
+      "passed": false,
+      "elapsedMilliseconds": null,
+      "error": "NOT RUN",
+      "observations": ""
+    },
+    {
+      "name": "Windows IME: committed Unicode input roundtrips without corruption",
+      "passed": false,
+      "elapsedMilliseconds": null,
+      "error": "NOT RUN",
+      "observations": ""
+    },
+    {
+      "name": "Windows clipboard: Unicode copy, cut and paste roundtrip",
+      "passed": false,
+      "elapsedMilliseconds": null,
+      "error": "NOT RUN",
+      "observations": ""
+    },
+    {
+      "name": "Windows Escape: four physical presses return focus without closing tabs",
+      "passed": false,
+      "elapsedMilliseconds": null,
+      "error": "NOT RUN",
+      "observations": ""
+    },
+    {
+      "name": "Windows Escape: held-key autorepeat does not trigger exit",
+      "passed": false,
+      "elapsedMilliseconds": null,
+      "error": "NOT RUN",
+      "observations": ""
+    },
+    {
+      "name": "Windows tabs: Escape sequence and editing state remain isolated",
+      "passed": false,
+      "elapsedMilliseconds": null,
+      "error": "NOT RUN",
+      "observations": ""
+    },
+    {
+      "name": "Windows toolbar: keyboard access, focus return and settings changes",
+      "passed": false,
+      "elapsedMilliseconds": null,
+      "error": "NOT RUN",
+      "observations": ""
+    },
+    {
+      "name": "Windows toolbar: vertical drag stays inside editor bounds",
+      "passed": false,
+      "elapsedMilliseconds": null,
+      "error": "NOT RUN",
+      "observations": ""
+    },
+    {
+      "name": "Windows toolbar: narrow host remains usable and controls stay visible",
+      "passed": false,
+      "elapsedMilliseconds": null,
+      "error": "NOT RUN",
+      "observations": ""
+    },
+    {
+      "name": "Notepad: opening and saving ASCII and UTF-8/16/32 files preserves chosen encoding and BOM",
+      "passed": false,
+      "elapsedMilliseconds": null,
+      "error": "NOT RUN",
+      "observations": ""
+    },
+    {
+      "name": "Notepad: Save As conversion errors and cancellation preserve the document and source file",
+      "passed": false,
+      "elapsedMilliseconds": null,
+      "error": "NOT RUN",
+      "observations": ""
+    },
+    {
+      "name": "Notepad: close buttons and normal typing remain safe across several tabs",
+      "passed": false,
+      "elapsedMilliseconds": null,
+      "error": "NOT RUN",
+      "observations": ""
+    },
+    {
+      "name": "Notepad: settings and recovery restore Unicode drafts without overwriting originals",
+      "passed": false,
+      "elapsedMilliseconds": null,
+      "error": "NOT RUN",
+      "observations": ""
+    },
+    {
+      "name": "Notepad: print preview and page setup paginate text without clipping or changing the document",
+      "passed": false,
+      "elapsedMilliseconds": null,
+      "error": "NOT RUN",
+      "observations": ""
+    },
+    {
+      "name": "Notepad comparison: file diff navigation, refresh and appearance preserve both input files",
+      "passed": false,
+      "elapsedMilliseconds": null,
+      "error": "NOT RUN",
+      "observations": ""
+    },
+    {
+      "name": "Notepad comparison: recursive directory results, drilldown and cancellation remain responsive",
+      "passed": false,
+      "elapsedMilliseconds": null,
+      "error": "NOT RUN",
+      "observations": ""
+    },
+    {
+      "name": "Notepad history: double-click and Enter reopen the selected file in a tab without losing existing edits",
+      "passed": false,
+      "elapsedMilliseconds": null,
+      "error": "NOT RUN",
+      "observations": ""
+    },
+    {
+      "name": "Notepad history: 8192-entry capacity and Clear persist without closing tabs or deleting source files",
+      "passed": false,
+      "elapsedMilliseconds": null,
+      "error": "NOT RUN",
+      "observations": ""
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "timestampUtc": "2026-12-11T07:07:11.255071+00:00",
+  "sourceFingerprint": "b0f5da2210932eb56043ea23ca538c74b52edfef7be08283bb787113f66ec10c",
+  "publication": "framework-dependent win-x64",
+  "nativeWindowsExecuted": false,
+  "executables": [
+    {
+      "path": "console/LikeEdit.Console.exe",
+      "bytes": 162304,
+      "sha256": "061bb0c28e668f9760fb14f940820c685c26773473276e8f58d4ce1f677cc8c1",
+      "peMachine": "0x8664",
+      "format": "Windows PE x64"
+    },
+    {
+      "path": "gui/LikeEdit.Notepad.exe",
+      "bytes": 173056,
+      "sha256": "e05269f6897e7658940483f3b49f89f384357f390d49d073fc28831b8709dbaf",
+      "peMachine": "0x8664",
+      "format": "Windows PE x64"
+    },
+    {
+      "path": "native-tests/LikeEdit.Notepad.exe",
+      "bytes": 173056,
+      "sha256": "e05269f6897e7658940483f3b49f89f384357f390d49d073fc28831b8709dbaf",
+      "peMachine": "0x8664",
+      "format": "Windows PE x64"
+    },
+    {
+      "path": "native-tests/LikeEdit.WinForms.Tests.exe",
+      "bytes": 162304,
+      "sha256": "3100531a2522cc640784043e6175d06b6666fabb3132ac65e104b36099a354a0",
+      "peMachine": "0x8664",
+      "format": "Windows PE x64"
+    }
+  ],
+  "publishedConsoleBuildInfo": {
+    "schemaVersion": 1,
+    "sourceFingerprint": "b0f5da2210932eb56043ea23ca538c74b52edfef7be08283bb787113f66ec10c",
+    "assemblyFingerprints": {
+      "LikeEdit.Console": "b0f5da2210932eb56043ea23ca538c74b52edfef7be08283bb787113f66ec10c",
+      "LikeEdit.Core": "b0f5da2210932eb56043ea23ca538c74b52edfef7be08283bb787113f66ec10c",
+      "LikeEdit.Syntax": "b0f5da2210932eb56043ea23ca538c74b52edfef7be08283bb787113f66ec10c"
+    },
+    "assemblyFingerprintsMatch": true,
+    "framework": "net10.0",
+    "environment": {
+      "osPlatform": "Linux",
+      "osDescription": "Debian GNU/Linux 13 (trixie)",
+      "frameworkDescription": ".NET 10.0.16",
+      "architecture": "X64",
+      "userInteractive": true
+    }
+  },
+  "nativeTestAppAndLibraryCopiesMatchGui": true
+}

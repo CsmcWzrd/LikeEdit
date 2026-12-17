@@ -1,0 +1,128 @@
+{
+  "schemaVersion": 1,
+  "description": "Expected leaf-file outcomes; the UI may also show directory rows. All paired comparisons use exact file bytes.",
+  "leftRoot": "before",
+  "rightRoot": "after",
+  "expectedLeafEntries": [
+    {
+      "relativePath": "Program.cs",
+      "status": "Different",
+      "left": {
+        "bytes": 411,
+        "sha256": "a40bd27d1bf6412c6730bc00e08556e2f49470548b80ccafec3028a00f25a027"
+      },
+      "right": {
+        "bytes": 562,
+        "sha256": "943c88c1eda2061a68b8f027e41714a53c02a264061963d73ef34bc0c4993fe2"
+      }
+    },
+    {
+      "relativePath": "README.md",
+      "status": "Equal",
+      "left": {
+        "bytes": 73,
+        "sha256": "e29edfbf15e49cd57afb6e64ead7f2cebb41591af621d1c8445f2a3b0c24c8b6"
+      },
+      "right": {
+        "bytes": 73,
+        "sha256": "e29edfbf15e49cd57afb6e64ead7f2cebb41591af621d1c8445f2a3b0c24c8b6"
+      }
+    },
+    {
+      "relativePath": "assets/palette.bin",
+      "status": "Different",
+      "left": {
+        "bytes": 9,
+        "sha256": "e84a78b113d48e89e2272aab77e5ccadd6dcc6e7739965d0ac3d8b6001b8b529"
+      },
+      "right": {
+        "bytes": 9,
+        "sha256": "30444789887f9db1d012ea4776247a7b461d2f3380fc2dd009a6e8cb0a5c0f06"
+      }
+    },
+    {
+      "relativePath": "config.json",
+      "status": "Different",
+      "left": {
+        "bytes": 113,
+        "sha256": "5fcf0e2ba7c25601d4c8078ddb44f46d3db3947154442c2c9878b3f06d799d78"
+      },
+      "right": {
+        "bytes": 113,
+        "sha256": "b2f32c0a0aee99e7ba1240dd96225ee8e5d65f6b36db217267da75bdbd1ea7fa"
+      }
+    },
+    {
+      "relativePath": "data/values.csv",
+      "status": "Different",
+      "left": {
+        "bytes": 37,
+        "sha256": "c8976d373730c08fbbbfc88301553eede93f5e282af9b4794bf3584573ae80e3"
+      },
+      "right": {
+        "bytes": 46,
+        "sha256": "0f1294d41edcf00bdaa35288e469c14f556516851948cdf0a3afa0b5100c5f2a"
+      }
+    },
+    {
+      "relativePath": "docs/README.md",
+      "status": "Different",
+      "left": {
+        "bytes": 108,
+        "sha256": "ede8872804fde01f0345c6fd3583d102a84309bfce3e5df9cfbf22b0140580c6"
+      },
+      "right": {
+        "bytes": 156,
+        "sha256": "cfde6bb2d78917fe6a19ab38859f13fafd8162b448801d73241eda97f6d487c6"
+      }
+    },
+    {
+      "relativePath": "docs/reference.txt",
+      "status": "Equal",
+      "left": {
+        "bytes": 51,
+        "sha256": "9853b284ab9e59491f4434fde74a6de21c2e00d06c14de1a53efe80a5e4076ff"
+      },
+      "right": {
+        "bytes": 51,
+        "sha256": "9853b284ab9e59491f4434fde74a6de21c2e00d06c14de1a53efe80a5e4076ff"
+      }
+    },
+    {
+      "relativePath": "legacy.txt",
+      "status": "LeftOnly",
+      "left": {
+        "bytes": 47,
+        "sha256": "917bab4634a01fe9a6556164bef10ecd66f5973af07f57006ed361b1304d1593"
+      }
+    },
+    {
+      "relativePath": "notes.txt",
+      "status": "Equal",
+      "left": {
+        "bytes": 89,
+        "sha256": "d738eda9bf0dae1bf8d63b204c49f137e446a731b3a592bac880305b6bfcfb15"
+      },
+      "right": {
+        "bytes": 89,
+        "sha256": "d738eda9bf0dae1bf8d63b204c49f137e446a731b3a592bac880305b6bfcfb15"
+      }
+    },
+    {
+      "relativePath": "release-notes.md",
+      "status": "RightOnly",
+      "right": {
+        "bytes": 65,
+        "sha256": "c6c281bb5cd2f1d0ba60d201a47bf1b1db78f63f0e7b31aa3b8609030ce55662"
+      }
+    }
+  ],
+  "expectedLeafCounts": {
+    "Equal": 3,
+    "Different": 5,
+    "LeftOnly": 1,
+    "RightOnly": 1
+  },
+  "textEncoding": "UTF-8 without BOM, LF; binary fixture explicitly excluded",
+  "binaryFixture": "assets/palette.bin"
+}

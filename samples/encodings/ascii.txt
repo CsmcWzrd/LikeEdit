@@ -1,0 +1,3 @@
+ASCII text: letters, numbers 123, symbols !@#$%^&*()
+Second line
+Final line without newline

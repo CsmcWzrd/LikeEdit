@@ -1,0 +1,11 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>$(LikeEditTargetFramework)</TargetFramework>
+    <OutputType>Exe</OutputType>
+    <AssemblyName>LikeEdit.Console</AssemblyName>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../LikeEdit.Core/LikeEdit.Core.csproj" />
+    <ProjectReference Include="../LikeEdit.Syntax/LikeEdit.Syntax.csproj" />
+  </ItemGroup>
+</Project>

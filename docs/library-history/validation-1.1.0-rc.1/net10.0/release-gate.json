@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "product": "LikeEdit C#",
+  "productionReady": false,
+  "status": "BLOCKED",
+  "productionFramework": "net10.0",
+  "timestampUtc": "2026-12-11T06:21:43.714341+00:00",
+  "sourceFingerprint": "e75807a762563b37785f865fdf99cea2baaf38a506f12a83d1a85e28d273dd3c",
+  "sourceInputCount": 54,
+  "checks": [
+    {
+      "name": "LikeEdit.Tests",
+      "evidence": "portable.json",
+      "passed": true,
+      "requiredNamedCases": 0,
+      "issues": []
+    },
+    {
+      "name": "LikeEdit.Console.Pty",
+      "evidence": "console-pty.json",
+      "passed": true,
+      "requiredNamedCases": 0,
+      "issues": []
+    },
+    {
+      "name": "LikeEdit.WinForms.Tests",
+      "evidence": "native-windows.json",
+      "passed": false,
+      "requiredNamedCases": 31,
+      "issues": [
+        "Missing evidence: native-windows.json."
+      ]
+    },
+    {
+      "name": "LikeEdit.Windows.Acceptance",
+      "evidence": "windows-acceptance.json",
+      "passed": false,
+      "requiredNamedCases": 11,
+      "issues": [
+        "Missing evidence: windows-acceptance.json."
+      ]
+    }
+  ],
+  "interpretation": "Recorded test evidence only. Cross-compilation never substitutes for native Windows execution. This checker validates consistency; it is not an attestation/signature system."
+}

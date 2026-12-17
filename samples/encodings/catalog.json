@@ -1,0 +1,90 @@
+[
+  {
+    "fileName": "ascii.txt",
+    "encoding": "Ascii",
+    "bom": false,
+    "explicitOpenRequired": false,
+    "expectedText": "ASCII text: letters, numbers 123, symbols !@#$%^&*()\nSecond line\nFinal line without newline",
+    "sha256": "8d6d22b937d08bf406f14649eb5b0228bd1432deea0a6d1c3d21096b318ced47"
+  },
+  {
+    "fileName": "utf8.txt",
+    "encoding": "Utf8",
+    "bom": false,
+    "explicitOpenRequired": false,
+    "expectedText": "Unicode text: café, Ελληνικά, हिन्दी, 日本語, 😀, é\nSecond line\nFinal line without newline",
+    "sha256": "af0fc20071b95ccbc799e40f12540ff4d131bcce2294d74de15a501c400276a9"
+  },
+  {
+    "fileName": "utf8-bom.txt",
+    "encoding": "Utf8",
+    "bom": true,
+    "explicitOpenRequired": false,
+    "expectedText": "Unicode text: café, Ελληνικά, हिन्दी, 日本語, 😀, é\nSecond line\nFinal line without newline",
+    "sha256": "976f371b99625c82ad33e1ff7c4da0009fa957de37511375f457153cea931dec"
+  },
+  {
+    "fileName": "utf16-le.txt",
+    "encoding": "Utf16LittleEndian",
+    "bom": true,
+    "explicitOpenRequired": false,
+    "expectedText": "Unicode text: café, Ελληνικά, हिन्दी, 日本語, 😀, é\nSecond line\nFinal line without newline",
+    "sha256": "e0d18d1dfc1b8ed783fa64df3646548013a9ef9733793559d8189af71d63105e"
+  },
+  {
+    "fileName": "utf16-le-no-bom.txt",
+    "encoding": "Utf16LittleEndian",
+    "bom": false,
+    "explicitOpenRequired": true,
+    "expectedText": "Unicode text: café, Ελληνικά, हिन्दी, 日本語, 😀, é\nSecond line\nFinal line without newline",
+    "sha256": "6dd615667bcd9247880e82ae6c78a4ce2c861502a182eef589466d32067eb812"
+  },
+  {
+    "fileName": "utf16-be.txt",
+    "encoding": "Utf16BigEndian",
+    "bom": true,
+    "explicitOpenRequired": false,
+    "expectedText": "Unicode text: café, Ελληνικά, हिन्दी, 日本語, 😀, é\nSecond line\nFinal line without newline",
+    "sha256": "b3013d5829e1f3a0d537c00d4adb82812cb2738db4c0e279e3309bdfbb129b43"
+  },
+  {
+    "fileName": "utf16-be-no-bom.txt",
+    "encoding": "Utf16BigEndian",
+    "bom": false,
+    "explicitOpenRequired": true,
+    "expectedText": "Unicode text: café, Ελληνικά, हिन्दी, 日本語, 😀, é\nSecond line\nFinal line without newline",
+    "sha256": "43ca385f74647c4bd223591bde20896d602fff9efbb4a280d04cc7295929e251"
+  },
+  {
+    "fileName": "utf32-le.txt",
+    "encoding": "Utf32LittleEndian",
+    "bom": true,
+    "explicitOpenRequired": false,
+    "expectedText": "Unicode text: café, Ελληνικά, हिन्दी, 日本語, 😀, é\nSecond line\nFinal line without newline",
+    "sha256": "fb5d6962ab6ec4fe0cabcfa1f5023e0fa9bd010084c3c3fbd0bee4b6d00ec7cb"
+  },
+  {
+    "fileName": "utf32-le-no-bom.txt",
+    "encoding": "Utf32LittleEndian",
+    "bom": false,
+    "explicitOpenRequired": true,
+    "expectedText": "Unicode text: café, Ελληνικά, हिन्दी, 日本語, 😀, é\nSecond line\nFinal line without newline",
+    "sha256": "3c2100764d85f148a42584a138eb9280520d386b2998c5dbb007880984db017d"
+  },
+  {
+    "fileName": "utf32-be.txt",
+    "encoding": "Utf32BigEndian",
+    "bom": true,
+    "explicitOpenRequired": false,
+    "expectedText": "Unicode text: café, Ελληνικά, हिन्दी, 日本語, 😀, é\nSecond line\nFinal line without newline",
+    "sha256": "b891fb737905f090df27721d10d7102063dc7008796902dabeb5041321bfd9ed"
+  },
+  {
+    "fileName": "utf32-be-no-bom.txt",
+    "encoding": "Utf32BigEndian",
+    "bom": false,
+    "explicitOpenRequired": true,
+    "expectedText": "Unicode text: café, Ελληνικά, हिन्दी, 日本語, 😀, é\nSecond line\nFinal line without newline",
+    "sha256": "9c95260fbbfd291f10a8d49f4556b5f32c6bb6f526e73ca588e4841e0ce40973"
+  }
+]

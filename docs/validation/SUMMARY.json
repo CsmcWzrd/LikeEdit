@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "product": "LikeEdit Notepad",
+  "applicationVersion": "1.1.0-rc.1",
+  "libraryVersion": "1.3.0-rc.1",
+  "timestampUtc": "2026-12-14T11:02:38.864049+00:00",
+  "status": "RELEASE_CANDIDATE_WINDOWS_ACCEPTANCE_PENDING",
+  "productionReady": false,
+  "sourceFingerprint": "fa814b8565c39ac80f2d2dfafa37f77304b76eb7368d80efb646058fcaae56bf",
+  "sourceInputCount": 118,
+  "host": "Linux x64",
+  "builds": {
+    "net10.0": {
+      "result": "PASS",
+      "warnings": 0,
+      "errors": 0,
+      "sdk": "10.0.405",
+      "runtime": ".NET 10.0.16",
+      "portablePassed": 312,
+      "portableTotal": 312,
+      "comparisonCliPassed": 18,
+      "comparisonCliTotal": 18,
+      "ptyPassed": 8,
+      "ptyTotal": 8
+    },
+    "net8.0": {
+      "result": "PASS",
+      "warnings": 0,
+      "errors": 0,
+      "sdk": "8.0.428",
+      "runtime": ".NET 8.0.34",
+      "portablePassed": 312,
+      "portableTotal": 312,
+      "comparisonCliPassed": 18,
+      "comparisonCliTotal": 18,
+      "ptyPassed": 8,
+      "ptyTotal": 8
+    }
+  },
+  "releaseGateValidator": {
+    "passed": 29,
+    "total": 29,
+    "note": "Synthetic validator fixtures, separate from application execution"
+  },
+  "windowsPublication": {
+    "runtimeIdentifier": "win-x64",
+    "framework": "net10.0",
+    "selfContained": false,
+    "nativeExecuted": false
+  },
+  "nativeWindowsTests": {
+    "registered": 86,
+    "crossCompiled": true,
+    "executed": false
+  },
+  "manualWindowsAcceptance": {
+    "required": 20,
+    "executed": 0
+  },
+  "remainingReleaseGates": [
+    "native-windows.json from an actual interactive Windows x64 desktop",
+    "windows-acceptance.json with all 20 actual observations"
+  ],
+  "newFeatures": [
+    "-d file and recursive directory comparison in GUI and Console",
+    "Read-only syntax-colored aligned file views, per-result settings, navigation, cancel and refresh",
+    "File History: 8192 unique paths, search, double-click/Enter opening, persisted Clear",
+    "BOMless history decoding bound to saved raw-byte SHA256"
+  ],
+  "knownLimits": [
+    "No editor soft word wrap or legacy code-page decoding",
+    "20 lexical modes including plain text; unsupported languages open as plain text",
+    "128 MiB editor file limit; 16 MiB UTF-8 recovery text per draft",
+    "Comparison preview16MiB and100000 lines per file; bounded coarse-alignment fallback",
+    "Comparison display8192 UTF-16 units /32000 pixels per line; full preview row copy remains available",
+    "Directory scan100000 entries /256 levels; links/reparse points skipped; incomplete results explicit",
+    "History8192 entries and16MiB stored JSON; Recent menu20; no cross-process history merge",
+    "Linux FIFO tested; Unix socket fixture unavailable; macOS not executed",
+    "Native Windows DPI/IME/clipboard/focus/printing and full interactive comparison/history acceptance pending"
+  ],
+  "illustrations": {
+    "count": 4,
+    "kind": "generated illustrative previews",
+    "nativeScreenshots": false
+  },
+  "evidenceDirectory": "docs/validation"
+}

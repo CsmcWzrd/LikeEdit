@@ -1,0 +1,33 @@
+{
+  "product": "LikeEdit Notepad",
+  "version": "1.1.0-rc.1",
+  "libraryVersion": "1.3.0-rc.1",
+  "managedBaseline": {
+    "name": "LikeEdit-CSharp-1.1.0-rc.1-Source.zip",
+    "sha256": "da61b6a82f38b23551ef9d8116466ab3b3d041b69b310235c07a061640428d7e",
+    "manifestFilesVerified": 93,
+    "libraryFileId": "libfile_2e2b6c4b35188191ad1887cabdd1ac05"
+  },
+  "implementation": "Extends the verified LikeEdit Notepad application with -d file/directory comparison in GUI and console frontends, a reusable managed comparison service, and File History with up to 8192 entries, filtering, double-click opening, and persisted Clear.",
+  "sourceArchives": [
+    {
+      "name": "LikeEdit-Unix-v1.1.0-source.zip",
+      "sha256": "22e756d20e8d7c4f0462b9d96b8b7d42aa03b5d49b67623a47f3b6142b6449d5",
+      "bytes": 126840
+    },
+    {
+      "name": "LikeEdit-v1.0.0-source.zip",
+      "sha256": "4be5f654921c9eb6cbf105b7061159d5085b7f8150810ee6c7b02129582ddffd",
+      "bytes": 30758
+    }
+  ],
+  "history": "application-history/1.0.0-rc.1/SOURCE-PROVENANCE.json; library-history/SOURCE-PROVENANCE-1.1.0-rc.1.json",
+  "applicationBaseline": {
+    "name": "LikeEdit-Notepad-1.0.0-rc.1-Source.zip",
+    "sha256": "9c854fa1e0785391e5408193d9d2c3bf0cda3548a5c64bb99f5cf2c8931fb1d6",
+    "bytes": 337686,
+    "manifestFilesVerified": 145,
+    "libraryFileId": "libfile_5a8b45903da88191af85a487d074d4ea",
+    "sourceFingerprint": "b0f5da2210932eb56043ea23ca538c74b52edfef7be08283bb787113f66ec10c"
+  }
+}

@@ -1,0 +1,223 @@
+{
+  "schemaVersion": 1,
+  "sourceFingerprint": "e75807a762563b37785f865fdf99cea2baaf38a506f12a83d1a85e28d273dd3c",
+  "normalization": "CRLF source text normalized to LF",
+  "files": [
+    {
+      "path": ".github/workflows/build.yml",
+      "sha256": "d049775a73c5168ff1d9996461d5c4013a8c52f4545ed06087e02b0f973d2674"
+    },
+    {
+      "path": "Directory.Build.props",
+      "sha256": "01221c5665a7abca95e25bfba10e69041357471e9d1f1da8210353682fda7afb"
+    },
+    {
+      "path": "Directory.Build.targets",
+      "sha256": "7e9e376266cb28e488fd1c577894227cb72b10f3ba202fe0f4acc35bb7b78536"
+    },
+    {
+      "path": "LikeEdit.CSharp.sln",
+      "sha256": "5c50b6dbe3d92dcb2a35c7c0449021f8e906f8226073dea5a1a50b999f2ab265"
+    },
+    {
+      "path": "samples/hello.cs",
+      "sha256": "54813de595d57556e7487dbf397242da7963107ed7f8a3094775ad0a5a7eae5e"
+    },
+    {
+      "path": "samples/hello.py",
+      "sha256": "e20b669585e647c5b3680343bd6146b07c4fca7b17a5eac669a1b1561e1eb701"
+    },
+    {
+      "path": "samples/settings.json",
+      "sha256": "aca8d9d087ecba662682fa2f9704c0276b512971456e7593f685305003ccd5b9"
+    },
+    {
+      "path": "scripts/build.ps1",
+      "sha256": "2d07475193f99c1b136111d9bbab1bb3e8d31393360e2c9148ee9edb94a73dde"
+    },
+    {
+      "path": "scripts/build.sh",
+      "sha256": "5b6f47d56b91e1de5e7c0b7f9419d18df3f68e43130070cc2cc8bbd26b3db57f"
+    },
+    {
+      "path": "scripts/prepare_windows_acceptance.py",
+      "sha256": "a87c25adf7646ebd083af9bb3f344937e9c3b1ca5f3e830d1bde0bf0f3ac48a5"
+    },
+    {
+      "path": "scripts/release_gate.py",
+      "sha256": "93ea70a798ada0c3132005f50ac7c730d78498cf50a1bab55ba51f87a7bd6d9a"
+    },
+    {
+      "path": "scripts/release_policy.json",
+      "sha256": "d96721e5359c0ae78110719d17ba4dd5ecd958a320ec30720806f003caaec0a5"
+    },
+    {
+      "path": "scripts/source_fingerprint.py",
+      "sha256": "237c9b5ed6ca3a48765ca3050633edc9a5558aa6afa87a37aa6f81d499e14f7c"
+    },
+    {
+      "path": "scripts/windows-acceptance.template.json",
+      "sha256": "16eb03875e05c88fb3482bc0b75746d087db659035c665c5241eb209e0524e8a"
+    },
+    {
+      "path": "src/LikeEdit.Console/LikeEdit.Console.csproj",
+      "sha256": "46bf878d7dc4eb838a7c01a0a6b87a16b05b51daac265b70fb12801daaf685d8"
+    },
+    {
+      "path": "src/LikeEdit.Console/Program.cs",
+      "sha256": "60bf25607f2f3b8074ec11a75b66114dcd3b9d756514a925958a639ef1cefccf"
+    },
+    {
+      "path": "src/LikeEdit.Core/EditorPreferences.cs",
+      "sha256": "b958c1c4092c1551703777fac6b773b6300eb78e3a185eb482db9ba536df5291"
+    },
+    {
+      "path": "src/LikeEdit.Core/EditorSession.cs",
+      "sha256": "6ca1ae0b6a3c4ed687fe34698a4f123440df0eecc3a56456bcdd881b0c2e9e0f"
+    },
+    {
+      "path": "src/LikeEdit.Core/EditorTypes.cs",
+      "sha256": "5057cd92cca2e812463c67a788d6901d9e2c4fff6c55fc1061686a13dcee65a9"
+    },
+    {
+      "path": "src/LikeEdit.Core/LikeEdit.Core.csproj",
+      "sha256": "610c6a9009ac9da6036030d1324f27d72bba6196c03d5d445c2998a6d694be66"
+    },
+    {
+      "path": "src/LikeEdit.Core/RecoveryJournal.cs",
+      "sha256": "c9e6f13427ddea7790ee86af6aeff869f75b756decd5a17285b99daea2577d3a"
+    },
+    {
+      "path": "src/LikeEdit.Core/TextDocument.cs",
+      "sha256": "8d7a2b570e6b116067e3d313dd489bca9f2c0391815e063bbb802fd49883b2f6"
+    },
+    {
+      "path": "src/LikeEdit.Demo.WinForms/EditorForm.Persistence.cs",
+      "sha256": "b47c90ec0c383ae0c227736aefbe1adb0579977c5626d2648720cf85096d9723"
+    },
+    {
+      "path": "src/LikeEdit.Demo.WinForms/EditorForm.cs",
+      "sha256": "8dab2f0c87339b509390491a1725e118e9a7acd3fdf0198194136a64def76e2b"
+    },
+    {
+      "path": "src/LikeEdit.Demo.WinForms/LikeEdit.Demo.WinForms.csproj",
+      "sha256": "91a9d455512eaad4a3cbefc9e9127df311e325a7760dfb327c06892c20585fc8"
+    },
+    {
+      "path": "src/LikeEdit.Demo.WinForms/Program.cs",
+      "sha256": "b4e4ef059ac0cd2afb48e2feb19ba03d6c0c946f37c672e72a69d02c316351d8"
+    },
+    {
+      "path": "src/LikeEdit.Syntax/LikeEdit.Syntax.csproj",
+      "sha256": "6b6060865ee927e9f9d5c43afc1528ca7de8237768690e86e72d519c6ea02dc1"
+    },
+    {
+      "path": "src/LikeEdit.Syntax/SyntaxCache.cs",
+      "sha256": "631a7663f4cf4f59d87598925b7429f8383f97dcc857e18efff01b1c2c1d7d1b"
+    },
+    {
+      "path": "src/LikeEdit.Syntax/SyntaxHighlighter.cs",
+      "sha256": "c66a1b6687b92795c54832cc10b750db180a1b0a09e38a1afd930f7a7820ea8a"
+    },
+    {
+      "path": "src/LikeEdit.Syntax/SyntaxModel.cs",
+      "sha256": "c00a11f8384a1efa8ddec772bd17e5e0b3934919d0c692cad8083d852164bf86"
+    },
+    {
+      "path": "src/LikeEdit.Syntax/Words.cs",
+      "sha256": "fa8cc421217246d07cb502ab97d975eec893958be1c6ff5920ef917f56c76a99"
+    },
+    {
+      "path": "src/LikeEdit.WinForms/CellLayout.cs",
+      "sha256": "3e17ada1e58f6e1f145e8850966e03f769373023389562abef210f5e993102ed"
+    },
+    {
+      "path": "src/LikeEdit.WinForms/EditorEventArgs.cs",
+      "sha256": "3eeba1276d5e81cb56d80cd4cd3313367164032f208e87ae90b3ec318755c428"
+    },
+    {
+      "path": "src/LikeEdit.WinForms/EditorPalette.cs",
+      "sha256": "225db64a97e3262df4f9068f39136b568236f49882979ac6f8e8c9636f5d528e"
+    },
+    {
+      "path": "src/LikeEdit.WinForms/FindReplaceWindow.cs",
+      "sha256": "e54ef42aaf88de821c9d8dbcf08eebe91ed6139ae29f1b56502256f94aa09f97"
+    },
+    {
+      "path": "src/LikeEdit.WinForms/FloatingEditorToolbar.cs",
+      "sha256": "2929a7cb7343f8b1f3f3cf9e8a00aeae65258c443fb1779acaacc58533b2d0b4"
+    },
+    {
+      "path": "src/LikeEdit.WinForms/LikeEdit.WinForms.csproj",
+      "sha256": "65a2f82073f3d7c7b2433f9daeb75c7952334c2b0e4bb17a441ec642aecc94f3"
+    },
+    {
+      "path": "src/LikeEdit.WinForms/LikeEditControl.Appearance.cs",
+      "sha256": "0cf6b192de1c10da5312904125957d5fa3bfb49c7d1d4a7e2103229ac8d622d9"
+    },
+    {
+      "path": "src/LikeEdit.WinForms/LikeEditControl.cs",
+      "sha256": "162708b2bfa563c90e722c4180f036d2a72ce49acb2b1124826614f51356f6ee"
+    },
+    {
+      "path": "src/LikeEdit.WinForms/LikeEditTabControl.cs",
+      "sha256": "e00ede28d59e202e3f7d6f84745a2852742f33482ad82a884430544282b0b29f"
+    },
+    {
+      "path": "tests/LikeEdit.Tests/AssertEx.cs",
+      "sha256": "8f137d16c8f064f5d4abab2e6ca08844c0868659a276c3b80ad7701f18de9a44"
+    },
+    {
+      "path": "tests/LikeEdit.Tests/CoreTests.cs",
+      "sha256": "f815eda7121fba271fa7477d0042bc3037807456ecb64c2a67cea1d09def15b5"
+    },
+    {
+      "path": "tests/LikeEdit.Tests/LayoutTests.cs",
+      "sha256": "ee87caa70fab054ac0129b313136ec9a1ee75c45f9fd35aba195c7a6b1d1fd14"
+    },
+    {
+      "path": "tests/LikeEdit.Tests/LikeEdit.Tests.csproj",
+      "sha256": "abe6bac1cde3d71f21e55b68bf2bc74b0d757313abaf3d404a160797c3812f7a"
+    },
+    {
+      "path": "tests/LikeEdit.Tests/PersistenceTests.cs",
+      "sha256": "5936d8908fa60b5eba677da202b8bb700c1c61e1cad40d76314fd7dc24e0b29a"
+    },
+    {
+      "path": "tests/LikeEdit.Tests/Program.cs",
+      "sha256": "99a210a20ee368fe70238c5605504290b256437be1d3b7f4223927ffbd3dcecc"
+    },
+    {
+      "path": "tests/LikeEdit.Tests/SyntaxTests.cs",
+      "sha256": "b3f90c88f37af545aae1df22959c1782b60fd671b9205a2f742304e96d81cb6b"
+    },
+    {
+      "path": "tests/LikeEdit.WinForms.Tests/IntegrationTests.cs",
+      "sha256": "c81cb0445010f422044af00d3f2ecbc0ad8e395d01b79cc6fbf9729bf3fe6b2f"
+    },
+    {
+      "path": "tests/LikeEdit.WinForms.Tests/LikeEdit.WinForms.Tests.csproj",
+      "sha256": "e054666ec7c577e124cff314b74bca3d38c71fd832d72f8b2a7823900073cf08"
+    },
+    {
+      "path": "tests/LikeEdit.WinForms.Tests/Program.cs",
+      "sha256": "fbad708881cd2ff4e17b854c9c8b7dc65a5ad83c527554a930f8c1fde17f1725"
+    },
+    {
+      "path": "tests/LikeEdit.WinForms.Tests/ToolbarTests.cs",
+      "sha256": "6bc5804d548b1aba92fcaa9ce9ec5e7fabde3eb5deeca4a0982606a877f1b41e"
+    },
+    {
+      "path": "tests/TestEvidence.cs",
+      "sha256": "84dd340cdce4a34626068f8688ed22df99beb1e463c3989bcb2c7f736958a715"
+    },
+    {
+      "path": "tests/console_pty_smoke.py",
+      "sha256": "4d8f48c370030005a67ac4d8079ab92ed45bde952a87d2d148f6d25ff6922df6"
+    },
+    {
+      "path": "tests/test_release_gate.py",
+      "sha256": "7e6d3037ce4fb6ced4af1d2807e0aab7aca1252677bb1f289b392684594a8041"
+    }
+  ]
+}

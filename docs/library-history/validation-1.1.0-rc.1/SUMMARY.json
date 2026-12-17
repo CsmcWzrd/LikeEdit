@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "product": "LikeEdit C#",
+  "version": "1.1.0-rc.1",
+  "timestampUtc": "2026-12-11T06:23:11.789522+00:00",
+  "productionReady": false,
+  "status": "BLOCKED_NATIVE_WINDOWS",
+  "sourceFingerprint": "e75807a762563b37785f865fdf99cea2baaf38a506f12a83d1a85e28d273dd3c",
+  "buildHost": "Linux x64, Debian GNU/Linux13",
+  "frameworks": {
+    "net8.0": {
+      "solutionBuild": "passed",
+      "solutionProjects": 7,
+      "warnings": 0,
+      "errors": 0,
+      "portable": {
+        "total": 170,
+        "passed": 170,
+        "failed": 0
+      },
+      "terminal": {
+        "total": 8,
+        "passed": 8,
+        "failed": 0
+      },
+      "observedEnvironment": {
+        "osPlatform": "Linux",
+        "osDescription": "Debian GNU/Linux 13 (trixie)",
+        "frameworkDescription": ".NET 8.0.34",
+        "architecture": "X64",
+        "userInteractive": true,
+        "compatibilityLayerDetected": false
+      },
+      "sourceFingerprint": "e75807a762563b37785f865fdf99cea2baaf38a506f12a83d1a85e28d273dd3c"
+    },
+    "net10.0": {
+      "solutionBuild": "passed",
+      "solutionProjects": 7,
+      "warnings": 0,
+      "errors": 0,
+      "portable": {
+        "total": 170,
+        "passed": 170,
+        "failed": 0
+      },
+      "terminal": {
+        "total": 8,
+        "passed": 8,
+        "failed": 0
+      },
+      "observedEnvironment": {
+        "osPlatform": "Linux",
+        "osDescription": "Debian GNU/Linux 13 (trixie)",
+        "frameworkDescription": ".NET 10.0.16",
+        "architecture": "X64",
+        "userInteractive": true,
+        "compatibilityLayerDetected": false
+      },
+      "sourceFingerprint": "e75807a762563b37785f865fdf99cea2baaf38a506f12a83d1a85e28d273dd3c"
+    }
+  },
+  "gateValidator": {
+    "total": 25,
+    "passed": 25,
+    "purpose": "Consistency validator unit tests using synthetic temporary fixtures, not native product evidence"
+  },
+  "nativeWindows": {
+    "registeredCases": 31,
+    "compiled": true,
+    "executed": false
+  },
+  "windowsDesktopAcceptance": {
+    "requiredCases": 11,
+    "executed": false
+  },
+  "windowsPublication": {
+    "runtimeIdentifier": "win-x64",
+    "selfContained": false,
+    "peX64Verified": 3,
+    "executedOnWindows": false
+  },
+  "blockers": [
+    "Missing native-windows.json from actual interactive Windows X64 execution.",
+    "Missing completed windows-acceptance.json from actual Windows DPI/IME/clipboard/physical-input/toolbar acceptance."
+  ],
+  "powerShellExecuted": false,
+  "gitHubWorkflowExecuted": false,
+  "historicalEvidence": "history/1.0.0 is excluded from current qualification."
+}

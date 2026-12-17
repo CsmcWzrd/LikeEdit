@@ -1,0 +1,7 @@
+{
+  "theme": "Light",
+  "font": "Consolas",
+  "fontSize": 12,
+  "timeoutSeconds": 30,
+  "enableRecovery": true
+}

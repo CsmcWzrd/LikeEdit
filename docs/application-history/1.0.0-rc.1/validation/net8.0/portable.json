@@ -1,0 +1,1473 @@
+{
+  "schemaVersion": 1,
+  "suite": "LikeEdit.Tests",
+  "sourceFingerprint": "b0f5da2210932eb56043ea23ca538c74b52edfef7be08283bb787113f66ec10c",
+  "assemblyFingerprintsMatch": true,
+  "assemblyFingerprints": {
+    "LikeEdit.Core": "b0f5da2210932eb56043ea23ca538c74b52edfef7be08283bb787113f66ec10c",
+    "LikeEdit.Syntax": "b0f5da2210932eb56043ea23ca538c74b52edfef7be08283bb787113f66ec10c",
+    "LikeEdit.Tests": "b0f5da2210932eb56043ea23ca538c74b52edfef7be08283bb787113f66ec10c"
+  },
+  "framework": "net8.0",
+  "timestampUtc": "2026-12-11T07:06:35.5463198+00:00",
+  "environment": {
+    "osPlatform": "Linux",
+    "osDescription": "Debian GNU/Linux 13 (trixie)",
+    "frameworkDescription": ".NET 8.0.34",
+    "architecture": "X64",
+    "userInteractive": true,
+    "compatibilityLayerDetected": false
+  },
+  "total": 241,
+  "passed": 241,
+  "failed": 0,
+  "skipped": 0,
+  "results": [
+    {
+      "name": "Document: empty document has one line",
+      "passed": true,
+      "elapsedMilliseconds": 6.6965,
+      "error": null
+    },
+    {
+      "name": "Document: mixed endings normalize and preserve final newline",
+      "passed": true,
+      "elapsedMilliseconds": 0.1697,
+      "error": null
+    },
+    {
+      "name": "Document: invalid UTF-16 and NUL rejected",
+      "passed": true,
+      "elapsedMilliseconds": 4.4042,
+      "error": null
+    },
+    {
+      "name": "Document: position order and range normalization",
+      "passed": true,
+      "elapsedMilliseconds": 1.2585,
+      "error": null
+    },
+    {
+      "name": "Document: offsets roundtrip across newline",
+      "passed": true,
+      "elapsedMilliseconds": 1.1882,
+      "error": null
+    },
+    {
+      "name": "Document: multiline selected text",
+      "passed": true,
+      "elapsedMilliseconds": 0.6443,
+      "error": null
+    },
+    {
+      "name": "Editing: insert split and join",
+      "passed": true,
+      "elapsedMilliseconds": 4.5335,
+      "error": null
+    },
+    {
+      "name": "Editing: delete forward joins lines",
+      "passed": true,
+      "elapsedMilliseconds": 0.8796,
+      "error": null
+    },
+    {
+      "name": "Editing: multiline paste one undo unit",
+      "passed": true,
+      "elapsedMilliseconds": 0.4984,
+      "error": null
+    },
+    {
+      "name": "Editing: reversed selection replacement",
+      "passed": true,
+      "elapsedMilliseconds": 0.2704,
+      "error": null
+    },
+    {
+      "name": "Editing: select all delete leaves one empty line",
+      "passed": true,
+      "elapsedMilliseconds": 0.1554,
+      "error": null
+    },
+    {
+      "name": "Editing: empty operations do not create undo entries",
+      "passed": true,
+      "elapsedMilliseconds": 0.0756,
+      "error": null
+    },
+    {
+      "name": "Editing: invalid insertion leaves document and journal intact",
+      "passed": true,
+      "elapsedMilliseconds": 0.2592,
+      "error": null
+    },
+    {
+      "name": "Undo: savepoint survives undo and redo",
+      "passed": true,
+      "elapsedMilliseconds": 0.1504,
+      "error": null
+    },
+    {
+      "name": "Undo: branch invalidates redo without reusing savepoint",
+      "passed": true,
+      "elapsedMilliseconds": 0.1365,
+      "error": null
+    },
+    {
+      "name": "Undo: direct document edit invalidates stale session journal",
+      "passed": true,
+      "elapsedMilliseconds": 0.1129,
+      "error": null
+    },
+    {
+      "name": "Undo: saving does not erase undo history",
+      "passed": true,
+      "elapsedMilliseconds": 0.0563,
+      "error": null
+    },
+    {
+      "name": "Read only: insertion deletion undo redo replace cannot modify",
+      "passed": true,
+      "elapsedMilliseconds": 0.5704,
+      "error": null
+    },
+    {
+      "name": "Unicode: surrogate pair navigates and deletes as one unit",
+      "passed": true,
+      "elapsedMilliseconds": 0.3768,
+      "error": null
+    },
+    {
+      "name": "Unicode: combining sequence navigates and deletes together",
+      "passed": true,
+      "elapsedMilliseconds": 0.1035,
+      "error": null
+    },
+    {
+      "name": "Unicode: adding combining mark is exactly reversible",
+      "passed": true,
+      "elapsedMilliseconds": 0.0705,
+      "error": null
+    },
+    {
+      "name": "Unicode: insertion before combining mark places caret after resulting grapheme",
+      "passed": true,
+      "elapsedMilliseconds": 0.0652,
+      "error": null
+    },
+    {
+      "name": "Unicode: line join with combining mark keeps caret at valid following boundary",
+      "passed": true,
+      "elapsedMilliseconds": 0.0718,
+      "error": null
+    },
+    {
+      "name": "Unicode: emoji family is one text element",
+      "passed": true,
+      "elapsedMilliseconds": 0.1196,
+      "error": null
+    },
+    {
+      "name": "Navigation: vertical desired column preserved through short line",
+      "passed": true,
+      "elapsedMilliseconds": 0.1468,
+      "error": null
+    },
+    {
+      "name": "Navigation: shift arrows select and ordinary arrow collapses",
+      "passed": true,
+      "elapsedMilliseconds": 0.2162,
+      "error": null
+    },
+    {
+      "name": "Navigation: document home/end and page clamps",
+      "passed": true,
+      "elapsedMilliseconds": 0.1146,
+      "error": null
+    },
+    {
+      "name": "Escape: four presses emit once and preserve document",
+      "passed": true,
+      "elapsedMilliseconds": 0.8479,
+      "error": null
+    },
+    {
+      "name": "Escape: held-key repeats do not count",
+      "passed": true,
+      "elapsedMilliseconds": 0.295,
+      "error": null
+    },
+    {
+      "name": "Escape: intervening ignored key and text reset sequence",
+      "passed": true,
+      "elapsedMilliseconds": 1.0923,
+      "error": null
+    },
+    {
+      "name": "Escape: independent editors cannot combine counters",
+      "passed": true,
+      "elapsedMilliseconds": 0.3305,
+      "error": null
+    },
+    {
+      "name": "Escape: prompt cancels on first press and still counts",
+      "passed": true,
+      "elapsedMilliseconds": 0.1198,
+      "error": null
+    },
+    {
+      "name": "Vi: insert append home end",
+      "passed": true,
+      "elapsedMilliseconds": 0.1125,
+      "error": null
+    },
+    {
+      "name": "Vi: text chunk switching into Insert preserves surrogate pairs",
+      "passed": true,
+      "elapsedMilliseconds": 0.0424,
+      "error": null
+    },
+    {
+      "name": "Vi: counted moves and gg G",
+      "passed": true,
+      "elapsedMilliseconds": 0.1327,
+      "error": null
+    },
+    {
+      "name": "Vi: dd at beginning middle and final line",
+      "passed": true,
+      "elapsedMilliseconds": 0.428,
+      "error": null
+    },
+    {
+      "name": "Vi: counted dd one undo unit",
+      "passed": true,
+      "elapsedMilliseconds": 0.145,
+      "error": null
+    },
+    {
+      "name": "Vi: yy p register isolated between instances",
+      "passed": true,
+      "elapsedMilliseconds": 0.2411,
+      "error": null
+    },
+    {
+      "name": "Vi: open line above and below",
+      "passed": true,
+      "elapsedMilliseconds": 0.2888,
+      "error": null
+    },
+    {
+      "name": "Vi: word movement crosses punctuation and lines",
+      "passed": true,
+      "elapsedMilliseconds": 0.5916,
+      "error": null
+    },
+    {
+      "name": "Navigation: word motions cannot stall inside joined emoji",
+      "passed": true,
+      "elapsedMilliseconds": 0.1509,
+      "error": null
+    },
+    {
+      "name": "Navigation: backward words skip blank lines and retain combining text",
+      "passed": true,
+      "elapsedMilliseconds": 0.0912,
+      "error": null
+    },
+    {
+      "name": "Ex: commands delegate exact arguments and force flags",
+      "passed": true,
+      "elapsedMilliseconds": 1.4409,
+      "error": null
+    },
+    {
+      "name": "Ex: Enter dispatches prompt once",
+      "passed": true,
+      "elapsedMilliseconds": 0.2152,
+      "error": null
+    },
+    {
+      "name": "Ex: prompt backspace handles grapheme and exits empty prompt",
+      "passed": true,
+      "elapsedMilliseconds": 0.072,
+      "error": null
+    },
+    {
+      "name": "Search: forward wraps and backward finds previous",
+      "passed": true,
+      "elapsedMilliseconds": 0.9527,
+      "error": null
+    },
+    {
+      "name": "Search: case setting and multiline match",
+      "passed": true,
+      "elapsedMilliseconds": 0.0973,
+      "error": null
+    },
+    {
+      "name": "Search: command prompt and n repeat",
+      "passed": true,
+      "elapsedMilliseconds": 0.0863,
+      "error": null
+    },
+    {
+      "name": "Replace all: nonoverlapping literal replacement and atomic undo",
+      "passed": true,
+      "elapsedMilliseconds": 0.0848,
+      "error": null
+    },
+    {
+      "name": "Replace all: empty pattern is a no-op",
+      "passed": true,
+      "elapsedMilliseconds": 0.0425,
+      "error": null
+    },
+    {
+      "name": "Events: first changed line tracks mutation and undo",
+      "passed": true,
+      "elapsedMilliseconds": 1.4682,
+      "error": null
+    },
+    {
+      "name": "Independent editors: document undo modes and selections isolated",
+      "passed": true,
+      "elapsedMilliseconds": 0.2184,
+      "error": null
+    },
+    {
+      "name": "Disposal: unsubscribes and rejects further interaction",
+      "passed": true,
+      "elapsedMilliseconds": 0.4033,
+      "error": null
+    },
+    {
+      "name": "Files: BOM CRLF Unicode and final newline roundtrip",
+      "passed": true,
+      "elapsedMilliseconds": 14.0719,
+      "error": null
+    },
+    {
+      "name": "Files: no BOM and no trailing newline preserved",
+      "passed": true,
+      "elapsedMilliseconds": 0.8467,
+      "error": null
+    },
+    {
+      "name": "Files: new save creates path and clean savepoint",
+      "passed": true,
+      "elapsedMilliseconds": 0.3565,
+      "error": null
+    },
+    {
+      "name": "Files: invalid UTF-8 rejected",
+      "passed": true,
+      "elapsedMilliseconds": 1.2151,
+      "error": null
+    },
+    {
+      "name": "Files: binary NUL rejected",
+      "passed": true,
+      "elapsedMilliseconds": 0.3494,
+      "error": null
+    },
+    {
+      "name": "Files: oversized sparse file rejected before reading",
+      "passed": true,
+      "elapsedMilliseconds": 0.3487,
+      "error": null
+    },
+    {
+      "name": "Files: external modifications protected",
+      "passed": true,
+      "elapsedMilliseconds": 0.6275,
+      "error": null
+    },
+    {
+      "name": "Files: failed save preserves buffer and leaves no temp file",
+      "passed": true,
+      "elapsedMilliseconds": 1.057,
+      "error": null
+    },
+    {
+      "name": "Files: atomic replacement leaves no temporary files",
+      "passed": true,
+      "elapsedMilliseconds": 0.4723,
+      "error": null
+    },
+    {
+      "name": "Files: save through symbolic link is rejected safely",
+      "passed": true,
+      "elapsedMilliseconds": 0.6015,
+      "error": null
+    },
+    {
+      "name": "Properties: newline and BOM changes mark document dirty",
+      "passed": true,
+      "elapsedMilliseconds": 1.1546,
+      "error": null
+    },
+    {
+      "name": "Formatting: reverted BOM and newline return to the saved state",
+      "passed": true,
+      "elapsedMilliseconds": 0.0686,
+      "error": null
+    },
+    {
+      "name": "Formatting: file format changes preserve text undo and redo",
+      "passed": true,
+      "elapsedMilliseconds": 0.3602,
+      "error": null
+    },
+    {
+      "name": "Formatting: changed events distinguish content format and savepoint",
+      "passed": true,
+      "elapsedMilliseconds": 1.5175,
+      "error": null
+    },
+    {
+      "name": "Recovery marker: empty draft stays dirty until explicitly saved",
+      "passed": true,
+      "elapsedMilliseconds": 0.1724,
+      "error": null
+    },
+    {
+      "name": "Search: literal partial graphemes never select unrelated characters",
+      "passed": true,
+      "elapsedMilliseconds": 0.2529,
+      "error": null
+    },
+    {
+      "name": "Replace all: partial graphemes are preserved",
+      "passed": true,
+      "elapsedMilliseconds": 0.1297,
+      "error": null
+    },
+    {
+      "name": "Search: emoji subcomponents are not individual matches",
+      "passed": true,
+      "elapsedMilliseconds": 0.0993,
+      "error": null
+    },
+    {
+      "name": "Search: invalid UTF16 query and replacement do not mutate text",
+      "passed": true,
+      "elapsedMilliseconds": 0.3495,
+      "error": null
+    },
+    {
+      "name": "Search: backward search handles overlapping boundary matches",
+      "passed": true,
+      "elapsedMilliseconds": 0.158,
+      "error": null
+    },
+    {
+      "name": "Search: command repeats preserve case sensitivity",
+      "passed": true,
+      "elapsedMilliseconds": 0.0701,
+      "error": null
+    },
+    {
+      "name": "Escape: modified Escape resets and does not count",
+      "passed": true,
+      "elapsedMilliseconds": 0.0691,
+      "error": null
+    },
+    {
+      "name": "Prompt: batched input cannot embed line breaks in command text",
+      "passed": true,
+      "elapsedMilliseconds": 0.0382,
+      "error": null
+    },
+    {
+      "name": "Editing settings: tabs default literal and optional spaces align stops",
+      "passed": true,
+      "elapsedMilliseconds": 0.8012,
+      "error": null
+    },
+    {
+      "name": "Editing settings: autoindent Enter is one reversible operation",
+      "passed": true,
+      "elapsedMilliseconds": 0.3277,
+      "error": null
+    },
+    {
+      "name": "Editing settings: autoindent preserves selection prefix and pasted newlines",
+      "passed": true,
+      "elapsedMilliseconds": 0.1368,
+      "error": null
+    },
+    {
+      "name": "Editing settings: o and O copy indentation only when enabled",
+      "passed": true,
+      "elapsedMilliseconds": 0.15,
+      "error": null
+    },
+    {
+      "name": "Editing settings: each session retains independent options",
+      "passed": true,
+      "elapsedMilliseconds": 0.0709,
+      "error": null
+    },
+    {
+      "name": "Vi: uppercase P pastes yanked lines before the caret line",
+      "passed": true,
+      "elapsedMilliseconds": 0.4223,
+      "error": null
+    },
+    {
+      "name": "Undo budget: oldest edits are evicted without changing current text",
+      "passed": true,
+      "elapsedMilliseconds": 0.2872,
+      "error": null
+    },
+    {
+      "name": "Undo budget: reducing history keeps reachable redo order",
+      "passed": true,
+      "elapsedMilliseconds": 0.0811,
+      "error": null
+    },
+    {
+      "name": "Undo budget: oversized edits clear incompatible history but retain data",
+      "passed": true,
+      "elapsedMilliseconds": 0.1756,
+      "error": null
+    },
+    {
+      "name": "Undo budget: redo branching updates retained byte count",
+      "passed": true,
+      "elapsedMilliseconds": 1.2252,
+      "error": null
+    },
+    {
+      "name": "Files: deleted original is an external conflict and is not recreated",
+      "passed": true,
+      "elapsedMilliseconds": 0.8825,
+      "error": null
+    },
+    {
+      "name": "Files: changed output after save is detected on the next save",
+      "passed": true,
+      "elapsedMilliseconds": 0.8722,
+      "error": null
+    },
+    {
+      "name": "Randomized edit journal: 400 mixed edits undo and redo exactly",
+      "passed": true,
+      "elapsedMilliseconds": 3.7458,
+      "error": null
+    },
+    {
+      "name": "Syntax / extension mapping",
+      "passed": true,
+      "elapsedMilliseconds": 3.1409,
+      "error": null
+    },
+    {
+      "name": "Syntax / C keyword",
+      "passed": true,
+      "elapsedMilliseconds": 7.6805,
+      "error": null
+    },
+    {
+      "name": "Syntax / Cpp keyword",
+      "passed": true,
+      "elapsedMilliseconds": 0.4042,
+      "error": null
+    },
+    {
+      "name": "Syntax / CSharp keyword",
+      "passed": true,
+      "elapsedMilliseconds": 0.0266,
+      "error": null
+    },
+    {
+      "name": "Syntax / Python keyword",
+      "passed": true,
+      "elapsedMilliseconds": 0.016,
+      "error": null
+    },
+    {
+      "name": "Syntax / JavaScript keyword",
+      "passed": true,
+      "elapsedMilliseconds": 0.0065,
+      "error": null
+    },
+    {
+      "name": "Syntax / TypeScript keyword",
+      "passed": true,
+      "elapsedMilliseconds": 0.0108,
+      "error": null
+    },
+    {
+      "name": "Syntax / Json keyword",
+      "passed": true,
+      "elapsedMilliseconds": 0.0419,
+      "error": null
+    },
+    {
+      "name": "Syntax / Shell keyword",
+      "passed": true,
+      "elapsedMilliseconds": 0.5672,
+      "error": null
+    },
+    {
+      "name": "Syntax / Css keyword",
+      "passed": true,
+      "elapsedMilliseconds": 0.1362,
+      "error": null
+    },
+    {
+      "name": "Syntax / Rust keyword",
+      "passed": true,
+      "elapsedMilliseconds": 0.0186,
+      "error": null
+    },
+    {
+      "name": "Syntax / Go keyword",
+      "passed": true,
+      "elapsedMilliseconds": 0.0058,
+      "error": null
+    },
+    {
+      "name": "Syntax / Java keyword",
+      "passed": true,
+      "elapsedMilliseconds": 0.0117,
+      "error": null
+    },
+    {
+      "name": "Syntax / Sql keyword",
+      "passed": true,
+      "elapsedMilliseconds": 0.0177,
+      "error": null
+    },
+    {
+      "name": "Syntax / PowerShell keyword",
+      "passed": true,
+      "elapsedMilliseconds": 0.008,
+      "error": null
+    },
+    {
+      "name": "Syntax / Yaml keyword",
+      "passed": true,
+      "elapsedMilliseconds": 0.0186,
+      "error": null
+    },
+    {
+      "name": "Syntax / Ini keyword",
+      "passed": true,
+      "elapsedMilliseconds": 0.0027,
+      "error": null
+    },
+    {
+      "name": "Syntax / C\u002B\u002B includes inherited C keywords",
+      "passed": true,
+      "elapsedMilliseconds": 0.0567,
+      "error": null
+    },
+    {
+      "name": "Syntax / plain text stays plain",
+      "passed": true,
+      "elapsedMilliseconds": 0.2243,
+      "error": null
+    },
+    {
+      "name": "Syntax / identifiers are not substring keywords",
+      "passed": true,
+      "elapsedMilliseconds": 0.0397,
+      "error": null
+    },
+    {
+      "name": "Syntax / escaped C# keyword identifier",
+      "passed": true,
+      "elapsedMilliseconds": 0.0342,
+      "error": null
+    },
+    {
+      "name": "Syntax / C# built-in types",
+      "passed": true,
+      "elapsedMilliseconds": 0.0254,
+      "error": null
+    },
+    {
+      "name": "Syntax / normal string escaped quotes",
+      "passed": true,
+      "elapsedMilliseconds": 2.1027,
+      "error": null
+    },
+    {
+      "name": "Syntax / multiline block comment closes before code",
+      "passed": true,
+      "elapsedMilliseconds": 0.5506,
+      "error": null
+    },
+    {
+      "name": "Syntax / comment markers inside strings",
+      "passed": true,
+      "elapsedMilliseconds": 0.12,
+      "error": null
+    },
+    {
+      "name": "Syntax / nested Rust comments",
+      "passed": true,
+      "elapsedMilliseconds": 0.0765,
+      "error": null
+    },
+    {
+      "name": "Syntax / C comments do not nest",
+      "passed": true,
+      "elapsedMilliseconds": 0.042,
+      "error": null
+    },
+    {
+      "name": "Syntax / C# multiline verbatim strings and doubled quotes",
+      "passed": true,
+      "elapsedMilliseconds": 0.0858,
+      "error": null
+    },
+    {
+      "name": "Syntax / C# interpolated inner expression quotes",
+      "passed": true,
+      "elapsedMilliseconds": 0.4282,
+      "error": null
+    },
+    {
+      "name": "Syntax / C# raw delimiter width",
+      "passed": true,
+      "elapsedMilliseconds": 0.1812,
+      "error": null
+    },
+    {
+      "name": "Syntax / C# multiple-dollar raw string prefix",
+      "passed": true,
+      "elapsedMilliseconds": 0.2248,
+      "error": null
+    },
+    {
+      "name": "Syntax / C# broken normal string recovers next line",
+      "passed": true,
+      "elapsedMilliseconds": 0.1806,
+      "error": null
+    },
+    {
+      "name": "Syntax / Python triple quotes",
+      "passed": true,
+      "elapsedMilliseconds": 0.1742,
+      "error": null
+    },
+    {
+      "name": "Syntax / Python decorators",
+      "passed": true,
+      "elapsedMilliseconds": 0.0374,
+      "error": null
+    },
+    {
+      "name": "Syntax / C\u002B\u002B custom raw delimiter",
+      "passed": true,
+      "elapsedMilliseconds": 0.0829,
+      "error": null
+    },
+    {
+      "name": "Syntax / Rust raw strings and lifetimes",
+      "passed": true,
+      "elapsedMilliseconds": 0.2968,
+      "error": null
+    },
+    {
+      "name": "Syntax / Java text blocks",
+      "passed": true,
+      "elapsedMilliseconds": 0.0877,
+      "error": null
+    },
+    {
+      "name": "Syntax / Go raw string",
+      "passed": true,
+      "elapsedMilliseconds": 0.229,
+      "error": null
+    },
+    {
+      "name": "Syntax / JavaScript template literal multiline",
+      "passed": true,
+      "elapsedMilliseconds": 0.1781,
+      "error": null
+    },
+    {
+      "name": "Syntax / JavaScript regex character class and division",
+      "passed": true,
+      "elapsedMilliseconds": 0.38,
+      "error": null
+    },
+    {
+      "name": "Syntax / JSON property names and literals",
+      "passed": true,
+      "elapsedMilliseconds": 0.0513,
+      "error": null
+    },
+    {
+      "name": "Syntax / SQL escaped quotes and dollar strings",
+      "passed": true,
+      "elapsedMilliseconds": 0.0727,
+      "error": null
+    },
+    {
+      "name": "Syntax / HTML multiline comments",
+      "passed": true,
+      "elapsedMilliseconds": 1.0222,
+      "error": null
+    },
+    {
+      "name": "Syntax / XML multiline tag attribute",
+      "passed": true,
+      "elapsedMilliseconds": 0.1876,
+      "error": null
+    },
+    {
+      "name": "Syntax / XML CDATA excludes tags",
+      "passed": true,
+      "elapsedMilliseconds": 0.0806,
+      "error": null
+    },
+    {
+      "name": "Syntax / shell quoted hash and heredoc",
+      "passed": true,
+      "elapsedMilliseconds": 0.1332,
+      "error": null
+    },
+    {
+      "name": "Syntax / PowerShell here string and block comment",
+      "passed": true,
+      "elapsedMilliseconds": 0.094,
+      "error": null
+    },
+    {
+      "name": "Syntax / YAML block scalar dedent",
+      "passed": true,
+      "elapsedMilliseconds": 0.2397,
+      "error": null
+    },
+    {
+      "name": "Syntax / Markdown fences require matching marker width",
+      "passed": true,
+      "elapsedMilliseconds": 0.5409,
+      "error": null
+    },
+    {
+      "name": "Syntax / numeric exponents and operators remain separate",
+      "passed": true,
+      "elapsedMilliseconds": 0.0603,
+      "error": null
+    },
+    {
+      "name": "Syntax / preprocessor begins after whitespace only",
+      "passed": true,
+      "elapsedMilliseconds": 0.1545,
+      "error": null
+    },
+    {
+      "name": "Syntax / cache reuses unedited lines and invalidates multiline state",
+      "passed": true,
+      "elapsedMilliseconds": 1.1364,
+      "error": null
+    },
+    {
+      "name": "Syntax / cache preserves prefix on later-line change",
+      "passed": true,
+      "elapsedMilliseconds": 0.206,
+      "error": null
+    },
+    {
+      "name": "Syntax / independent cache and highlighter replacement",
+      "passed": true,
+      "elapsedMilliseconds": 0.2345,
+      "error": null
+    },
+    {
+      "name": "Syntax / empty lines carry multiline comment state",
+      "passed": true,
+      "elapsedMilliseconds": 0.2744,
+      "error": null
+    },
+    {
+      "name": "Syntax / disposed cache detaches and rejects reads",
+      "passed": true,
+      "elapsedMilliseconds": 0.2245,
+      "error": null
+    },
+    {
+      "name": "Syntax / invalid custom token offsets rejected",
+      "passed": true,
+      "elapsedMilliseconds": 0.3241,
+      "error": null
+    },
+    {
+      "name": "Syntax / randomized coverage and state progress",
+      "passed": true,
+      "elapsedMilliseconds": 160.5775,
+      "error": null
+    },
+    {
+      "name": "layout.tab-columns-and-hit-test",
+      "passed": true,
+      "elapsedMilliseconds": 3.3729,
+      "error": null
+    },
+    {
+      "name": "layout.unicode-graphemes-and-wide-cells",
+      "passed": true,
+      "elapsedMilliseconds": 0.1007,
+      "error": null
+    },
+    {
+      "name": "layout.flag-keycap-and-emoji-presentation-width",
+      "passed": true,
+      "elapsedMilliseconds": 0.1167,
+      "error": null
+    },
+    {
+      "name": "layout.control-characters-displayed-safely",
+      "passed": true,
+      "elapsedMilliseconds": 0.4715,
+      "error": null
+    },
+    {
+      "name": "layout.empty-and-clamped-columns",
+      "passed": true,
+      "elapsedMilliseconds": 0.0323,
+      "error": null
+    },
+    {
+      "name": "Preferences: bounded normalization and theme names",
+      "passed": true,
+      "elapsedMilliseconds": 3.0518,
+      "error": null
+    },
+    {
+      "name": "Preferences: roundtrip defaults and per-document isolation",
+      "passed": true,
+      "elapsedMilliseconds": 51.4519,
+      "error": null
+    },
+    {
+      "name": "Preferences: corrupt file preserved without enabling overwrite",
+      "passed": true,
+      "elapsedMilliseconds": 1.261,
+      "error": null
+    },
+    {
+      "name": "Preferences: newer format preserved",
+      "passed": true,
+      "elapsedMilliseconds": 0.4164,
+      "error": null
+    },
+    {
+      "name": "Preferences: oversized input rejected before deserialization",
+      "passed": true,
+      "elapsedMilliseconds": 0.2144,
+      "error": null
+    },
+    {
+      "name": "Preferences: document history bounded to most recent 200 entries",
+      "passed": true,
+      "elapsedMilliseconds": 0.3154,
+      "error": null
+    },
+    {
+      "name": "Recovery: active session not offered as abandoned",
+      "passed": true,
+      "elapsedMilliseconds": 24.3545,
+      "error": null
+    },
+    {
+      "name": "Recovery: complete Unicode draft restores unnamed and dirty",
+      "passed": true,
+      "elapsedMilliseconds": 8.7811,
+      "error": null
+    },
+    {
+      "name": "Recovery: empty draft is still unsaved",
+      "passed": true,
+      "elapsedMilliseconds": 0.926,
+      "error": null
+    },
+    {
+      "name": "Recovery: restoration cannot silently overwrite original file",
+      "passed": true,
+      "elapsedMilliseconds": 0.8686,
+      "error": null
+    },
+    {
+      "name": "Recovery: two processes\u0027 journals remain isolated",
+      "passed": true,
+      "elapsedMilliseconds": 1.7428,
+      "error": null
+    },
+    {
+      "name": "Recovery: corrupt and future snapshots retained for inspection",
+      "passed": true,
+      "elapsedMilliseconds": 1.1349,
+      "error": null
+    },
+    {
+      "name": "Recovery: checksum corruption detected",
+      "passed": true,
+      "elapsedMilliseconds": 1.2694,
+      "error": null
+    },
+    {
+      "name": "Recovery: acknowledge only after transfer and remove saved drafts",
+      "passed": true,
+      "elapsedMilliseconds": 1.555,
+      "error": null
+    },
+    {
+      "name": "Recovery: oversized revision preserves previous checkpoint",
+      "passed": true,
+      "elapsedMilliseconds": 47.5076,
+      "error": null
+    },
+    {
+      "name": "Recovery: scan bounds retained drafts without deleting excess",
+      "passed": true,
+      "elapsedMilliseconds": 1.3493,
+      "error": null
+    },
+    {
+      "name": "Syntax cache: formatting and saved state do not invalidate text tokens",
+      "passed": true,
+      "elapsedMilliseconds": 0.1953,
+      "error": null
+    },
+    {
+      "name": "Recovery: disposed journal refuses further writes",
+      "passed": true,
+      "elapsedMilliseconds": 0.5213,
+      "error": null
+    },
+    {
+      "name": "Encoding roundtrip: ASCII",
+      "passed": true,
+      "elapsedMilliseconds": 1.4257,
+      "error": null
+    },
+    {
+      "name": "Encoding roundtrip: UTF-8",
+      "passed": true,
+      "elapsedMilliseconds": 2.1593,
+      "error": null
+    },
+    {
+      "name": "Encoding roundtrip: UTF-8 with BOM",
+      "passed": true,
+      "elapsedMilliseconds": 0.2638,
+      "error": null
+    },
+    {
+      "name": "Encoding roundtrip: UTF-16 LE with BOM",
+      "passed": true,
+      "elapsedMilliseconds": 0.2482,
+      "error": null
+    },
+    {
+      "name": "Encoding roundtrip: UTF-16 LE without BOM",
+      "passed": true,
+      "elapsedMilliseconds": 0.1685,
+      "error": null
+    },
+    {
+      "name": "Encoding roundtrip: UTF-16 BE with BOM",
+      "passed": true,
+      "elapsedMilliseconds": 0.107,
+      "error": null
+    },
+    {
+      "name": "Encoding roundtrip: UTF-16 BE without BOM",
+      "passed": true,
+      "elapsedMilliseconds": 0.0948,
+      "error": null
+    },
+    {
+      "name": "Encoding roundtrip: UTF-32 LE with BOM",
+      "passed": true,
+      "elapsedMilliseconds": 0.2652,
+      "error": null
+    },
+    {
+      "name": "Encoding roundtrip: UTF-32 LE without BOM",
+      "passed": true,
+      "elapsedMilliseconds": 0.1522,
+      "error": null
+    },
+    {
+      "name": "Encoding roundtrip: UTF-32 BE with BOM",
+      "passed": true,
+      "elapsedMilliseconds": 0.0929,
+      "error": null
+    },
+    {
+      "name": "Encoding roundtrip: UTF-32 BE without BOM",
+      "passed": true,
+      "elapsedMilliseconds": 0.0949,
+      "error": null
+    },
+    {
+      "name": "Encoding: unmarked ASCII is safely detected as UTF-8",
+      "passed": true,
+      "elapsedMilliseconds": 0.3712,
+      "error": null
+    },
+    {
+      "name": "Encoding: explicit choice preserves actual BOM presence",
+      "passed": true,
+      "elapsedMilliseconds": 1.4296,
+      "error": null
+    },
+    {
+      "name": "Encoding: UTF-32 LE BOM takes precedence over UTF-16 LE prefix",
+      "passed": true,
+      "elapsedMilliseconds": 0.512,
+      "error": null
+    },
+    {
+      "name": "Encoding: conflicting BOM and explicit encoding are rejected",
+      "passed": true,
+      "elapsedMilliseconds": 0.5229,
+      "error": null
+    },
+    {
+      "name": "Encoding: no heuristic guessing of unmarked wide files",
+      "passed": true,
+      "elapsedMilliseconds": 0.8065,
+      "error": null
+    },
+    {
+      "name": "Encoding rejects malformed UTF-8 overlong sequence",
+      "passed": true,
+      "elapsedMilliseconds": 0.3127,
+      "error": null
+    },
+    {
+      "name": "Encoding rejects malformed UTF-16 LE lone surrogate",
+      "passed": true,
+      "elapsedMilliseconds": 0.08,
+      "error": null
+    },
+    {
+      "name": "Encoding rejects malformed UTF-16 BE lone surrogate",
+      "passed": true,
+      "elapsedMilliseconds": 0.1548,
+      "error": null
+    },
+    {
+      "name": "Encoding rejects malformed UTF-32 LE invalid scalar",
+      "passed": true,
+      "elapsedMilliseconds": 0.06,
+      "error": null
+    },
+    {
+      "name": "Encoding rejects malformed UTF-32 BE invalid scalar",
+      "passed": true,
+      "elapsedMilliseconds": 0.086,
+      "error": null
+    },
+    {
+      "name": "Encoding: incomplete UTF-16 and UTF-32 code units are rejected",
+      "passed": true,
+      "elapsedMilliseconds": 0.6126,
+      "error": null
+    },
+    {
+      "name": "Encoding: decoded NUL is rejected for every supported format",
+      "passed": true,
+      "elapsedMilliseconds": 0.8765,
+      "error": null
+    },
+    {
+      "name": "Encoding: high ASCII bytes and implicit legacy fallback are rejected",
+      "passed": true,
+      "elapsedMilliseconds": 0.4805,
+      "error": null
+    },
+    {
+      "name": "Encoding: ASCII conversion cannot overwrite nonrepresentable content",
+      "passed": true,
+      "elapsedMilliseconds": 0.6296,
+      "error": null
+    },
+    {
+      "name": "Encoding: failed conversion retains original savepoint and source bytes",
+      "passed": true,
+      "elapsedMilliseconds": 0.5774,
+      "error": null
+    },
+    {
+      "name": "Encoding: changing format preserves text undo and saved-state identity",
+      "passed": true,
+      "elapsedMilliseconds": 0.1751,
+      "error": null
+    },
+    {
+      "name": "Encoding: real conversion preserves Unicode and CRLF line endings",
+      "passed": true,
+      "elapsedMilliseconds": 0.3783,
+      "error": null
+    },
+    {
+      "name": "Encoding: Unicode conversion to representable ASCII stays exact",
+      "passed": true,
+      "elapsedMilliseconds": 0.2995,
+      "error": null
+    },
+    {
+      "name": "Encoding: empty files and BOM-only files preserve their byte format",
+      "passed": true,
+      "elapsedMilliseconds": 1.1773,
+      "error": null
+    },
+    {
+      "name": "Encoding: one leading BOM is consumed and an interior BOM stays text",
+      "passed": true,
+      "elapsedMilliseconds": 0.88,
+      "error": null
+    },
+    {
+      "name": "Encoding: no final newline is invented during wide-encoding save",
+      "passed": true,
+      "elapsedMilliseconds": 0.4449,
+      "error": null
+    },
+    {
+      "name": "Encoding: external changes and deletion still protect wide-encoded files",
+      "passed": true,
+      "elapsedMilliseconds": 0.7642,
+      "error": null
+    },
+    {
+      "name": "Encoding: file-size cap uses encoded bytes including BOM",
+      "passed": true,
+      "elapsedMilliseconds": 215.4839,
+      "error": null
+    },
+    {
+      "name": "Encoding: invalid format metadata cannot change a document",
+      "passed": true,
+      "elapsedMilliseconds": 1.1025,
+      "error": null
+    },
+    {
+      "name": "Encoding: legacy UTF-8 BOM shorthand leaves other formats intact when false",
+      "passed": true,
+      "elapsedMilliseconds": 0.0766,
+      "error": null
+    },
+    {
+      "name": "Encoding recovery: every selected format survives a draft checkpoint",
+      "passed": true,
+      "elapsedMilliseconds": 2.9811,
+      "error": null
+    },
+    {
+      "name": "Encoding recovery: old UTF-8 snapshots remain readable without format metadata",
+      "passed": true,
+      "elapsedMilliseconds": 2.6843,
+      "error": null
+    },
+    {
+      "name": "Encoding recovery: newer snapshots cannot omit their format metadata",
+      "passed": true,
+      "elapsedMilliseconds": 1.0436,
+      "error": null
+    },
+    {
+      "name": "Encoding recovery: unsupported encoding metadata is preserved as unreadable",
+      "passed": true,
+      "elapsedMilliseconds": 0.8323,
+      "error": null
+    },
+    {
+      "name": "Independent encoding fixture: ascii.txt",
+      "passed": true,
+      "elapsedMilliseconds": 0.6557,
+      "error": null
+    },
+    {
+      "name": "Independent encoding fixture: utf8.txt",
+      "passed": true,
+      "elapsedMilliseconds": 0.0642,
+      "error": null
+    },
+    {
+      "name": "Independent encoding fixture: utf8-bom.txt",
+      "passed": true,
+      "elapsedMilliseconds": 0.0508,
+      "error": null
+    },
+    {
+      "name": "Independent encoding fixture: utf16-le.txt",
+      "passed": true,
+      "elapsedMilliseconds": 0.0533,
+      "error": null
+    },
+    {
+      "name": "Independent encoding fixture: utf16-le-no-bom.txt",
+      "passed": true,
+      "elapsedMilliseconds": 0.0486,
+      "error": null
+    },
+    {
+      "name": "Independent encoding fixture: utf16-be.txt",
+      "passed": true,
+      "elapsedMilliseconds": 0.1301,
+      "error": null
+    },
+    {
+      "name": "Independent encoding fixture: utf16-be-no-bom.txt",
+      "passed": true,
+      "elapsedMilliseconds": 0.0871,
+      "error": null
+    },
+    {
+      "name": "Independent encoding fixture: utf32-le.txt",
+      "passed": true,
+      "elapsedMilliseconds": 0.062,
+      "error": null
+    },
+    {
+      "name": "Independent encoding fixture: utf32-le-no-bom.txt",
+      "passed": true,
+      "elapsedMilliseconds": 0.051,
+      "error": null
+    },
+    {
+      "name": "Independent encoding fixture: utf32-be.txt",
+      "passed": true,
+      "elapsedMilliseconds": 0.1077,
+      "error": null
+    },
+    {
+      "name": "Independent encoding fixture: utf32-be-no-bom.txt",
+      "passed": true,
+      "elapsedMilliseconds": 0.0544,
+      "error": null
+    },
+    {
+      "name": "Standard editing: vi prefixes are ordinary text",
+      "passed": true,
+      "elapsedMilliseconds": 0.3766,
+      "error": null
+    },
+    {
+      "name": "Standard editing: one to three Escape presses retain insertion",
+      "passed": true,
+      "elapsedMilliseconds": 0.1772,
+      "error": null
+    },
+    {
+      "name": "Standard editing: fourth Escape emits once and preserves text",
+      "passed": true,
+      "elapsedMilliseconds": 0.2057,
+      "error": null
+    },
+    {
+      "name": "Standard editing: repeats and modified Escape cannot complete a gesture",
+      "passed": true,
+      "elapsedMilliseconds": 0.2387,
+      "error": null
+    },
+    {
+      "name": "Standard editing: opting out cancels an unfinished vi prompt",
+      "passed": true,
+      "elapsedMilliseconds": 0.2173,
+      "error": null
+    },
+    {
+      "name": "Standard editing: navigation selection deletion and undo remain ordinary editing",
+      "passed": true,
+      "elapsedMilliseconds": 0.1355,
+      "error": null
+    },
+    {
+      "name": "Standard editing: Enter and Tab insert after Escape",
+      "passed": true,
+      "elapsedMilliseconds": 0.0865,
+      "error": null
+    },
+    {
+      "name": "Standard editing: explicit host command leaves insertion active",
+      "passed": true,
+      "elapsedMilliseconds": 0.8398,
+      "error": null
+    },
+    {
+      "name": "Standard editing: command-mode policy remains isolated per session",
+      "passed": true,
+      "elapsedMilliseconds": 0.1914,
+      "error": null
+    },
+    {
+      "name": "Standard editing: read-only still permits navigation and four-Escape return",
+      "passed": true,
+      "elapsedMilliseconds": 0.2394,
+      "error": null
+    },
+    {
+      "name": "Standard editing: repeat search retains query and case mode without a dialog",
+      "passed": true,
+      "elapsedMilliseconds": 0.4777,
+      "error": null
+    },
+    {
+      "name": "Notepad recent files: absent history is empty without creating a file",
+      "passed": true,
+      "elapsedMilliseconds": 0.8392,
+      "error": null
+    },
+    {
+      "name": "Notepad recent files: atomic Unicode roundtrip preserves order and twenty-entry limit",
+      "passed": true,
+      "elapsedMilliseconds": 9.5345,
+      "error": null
+    },
+    {
+      "name": "Notepad recent files: loader normalizes and deduplicates paths",
+      "passed": true,
+      "elapsedMilliseconds": 1.3363,
+      "error": null
+    },
+    {
+      "name": "Notepad recent files: corrupt JSON is preserved",
+      "passed": true,
+      "elapsedMilliseconds": 0.4392,
+      "error": null
+    },
+    {
+      "name": "Notepad recent files: unsupported format is preserved",
+      "passed": true,
+      "elapsedMilliseconds": 0.6739,
+      "error": null
+    },
+    {
+      "name": "Notepad recent files: oversized history is rejected before parsing",
+      "passed": true,
+      "elapsedMilliseconds": 0.4917,
+      "error": null
+    },
+    {
+      "name": "Notepad recent files: oversized replacement preserves the previous valid history",
+      "passed": true,
+      "elapsedMilliseconds": 7.3585,
+      "error": null
+    },
+    {
+      "name": "Notepad recent files: commit failure preserves destination directory and removes temporary file",
+      "passed": true,
+      "elapsedMilliseconds": 0.6745,
+      "error": null
+    },
+    {
+      "name": "Notepad recent files: missing file array is rejected without rewriting",
+      "passed": true,
+      "elapsedMilliseconds": 0.4189,
+      "error": null
+    }
+  ]
+}

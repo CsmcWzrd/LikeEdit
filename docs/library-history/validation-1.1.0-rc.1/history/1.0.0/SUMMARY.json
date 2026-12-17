@@ -1,0 +1,76 @@
+{
+  "product": "LikeEdit C#",
+  "version": "1.0.0",
+  "validationDate": "2026-12-10",
+  "buildHost": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "builds": [
+    {
+      "target": "net8.0 / net8.0-windows",
+      "sdk": "8.0.408",
+      "configuration": "Release",
+      "projects": 7,
+      "result": "pass",
+      "warnings": 0,
+      "errors": 0
+    },
+    {
+      "target": "net10.0 / net10.0-windows",
+      "sdk": "10.0.405",
+      "configuration": "Release",
+      "projects": 7,
+      "result": "pass",
+      "warnings": 0,
+      "errors": 0
+    }
+  ],
+  "portableTests": [
+    {
+      "target": "net8.0",
+      "runtime": ".NET 8.0.15",
+      "passed": 126,
+      "failed": 0,
+      "report": "portable-net8.json"
+    },
+    {
+      "target": "net10.0",
+      "runtime": ".NET 10.0.16",
+      "passed": 126,
+      "failed": 0,
+      "report": "portable-net10.json"
+    }
+  ],
+  "terminalTests": [
+    {
+      "target": "net8.0",
+      "passed": 8,
+      "failed": 0
+    },
+    {
+      "target": "net10.0",
+      "passed": 8,
+      "failed": 0
+    }
+  ],
+  "windowsPublish": {
+    "target": "net10.0",
+    "runtime": "win-x64",
+    "selfContained": false,
+    "applications": [
+      "LikeEdit.Demo.WinForms.exe",
+      "LikeEdit.Console.exe",
+      "LikeEdit.WinForms.Tests.exe"
+    ],
+    "peHeadersVerified": true,
+    "nativeWindowsExecution": false
+  },
+  "nativeWindowsTests": {
+    "cases": 13,
+    "compiled": true,
+    "executed": false
+  },
+  "limitations": [
+    "Native Windows GUI, clipboard, IME, DPI, accessibility and WPF-host behavior remain unexecuted in this Linux environment.",
+    "PowerShell build script and supplied hosted CI workflow were not executed.",
+    "Syntax highlighting is lexical; semantic/compiler services are not implemented."
+  ]
+}

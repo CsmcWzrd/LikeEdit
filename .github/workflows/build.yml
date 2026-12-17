@@ -1,0 +1,146 @@
+name: Build and verify LikeEdit Notepad
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+    inputs:
+      run_windows_gui_tests:
+        description: 'Run native WinForms tests (requires an interactive Windows desktop)'
+        type: boolean
+        required: false
+        default: false
+      verify_production_gate:
+        description: 'Require matching-source production evidence; also runs native Windows GUI tests'
+        type: boolean
+        required: false
+        default: false
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    name: ${{ matrix.os }} / ${{ matrix.framework }}
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 20
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - os: ubuntu-latest
+            framework: net8.0
+            sdk: 8.0.x
+          - os: windows-latest
+            framework: net8.0
+            sdk: 8.0.x
+          - os: ubuntu-latest
+            framework: net10.0
+            sdk: 10.0.x
+          - os: windows-latest
+            framework: net10.0
+            sdk: 10.0.x
+    env:
+      DOTNET_CLI_TELEMETRY_OPTOUT: '1'
+      DOTNET_NOLOGO: '1'
+      LIKEEDIT_FRAMEWORK: ${{ matrix.framework }}
+    steps:
+      - name: Check out source
+        uses: actions/checkout@v7
+
+      - name: Set up Python for qualification evidence
+        uses: actions/setup-python@v6
+        with:
+          python-version: '3.13'
+
+      - name: Set up .NET SDK
+        id: sdk
+        uses: actions/setup-dotnet@v6
+        with:
+          dotnet-version: ${{ matrix.sdk }}
+          dotnet-quality: ga
+
+      - name: Select the installed matrix SDK exactly
+        shell: pwsh
+        env:
+          LIKEEDIT_SDK_VERSION: ${{ steps.sdk.outputs.dotnet-version }}
+        run: |
+          if ($env:LIKEEDIT_SDK_VERSION -notmatch '^\d+\.\d+\.\d+$') {
+            throw 'setup-dotnet did not report a stable SDK version.'
+          }
+          @{ sdk = @{ version = $env:LIKEEDIT_SDK_VERSION; rollForward = 'disable'; allowPrerelease = $false } } |
+            ConvertTo-Json | Set-Content -Path (Join-Path (Split-Path -Parent $env:GITHUB_WORKSPACE) 'global.json') -Encoding utf8
+
+      - name: Build and test on Linux, including real terminal input
+        if: runner.os == 'Linux'
+        shell: bash
+        run: bash scripts/build.sh --framework "$LIKEEDIT_FRAMEWORK" --console-tests
+
+      - name: Build and test on Windows
+        if: runner.os == 'Windows'
+        shell: pwsh
+        env:
+          LIKEEDIT_RUN_GUI_TESTS: ${{ github.event_name == 'workflow_dispatch' && (inputs.run_windows_gui_tests || inputs.verify_production_gate) }}
+        run: |
+          $buildArguments = @{ Framework = $env:LIKEEDIT_FRAMEWORK }
+          if ($env:LIKEEDIT_RUN_GUI_TESTS -eq 'true') {
+            $buildArguments.RunGuiTests = $true
+          }
+          & ./scripts/build.ps1 @buildArguments
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+
+      - name: Upload available regression reports
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: tests-${{ matrix.os }}-${{ matrix.framework }}
+          path: artifacts/tests/${{ matrix.framework }}/*.json
+          if-no-files-found: warn
+
+  production-evidence:
+    if: always() && github.event_name == 'workflow_dispatch' && inputs.verify_production_gate
+    needs: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.13'
+      - uses: actions/download-artifact@v8
+        continue-on-error: true
+        with:
+          name: tests-ubuntu-latest-net10.0
+          path: artifacts/qualification-inputs/linux
+      - uses: actions/download-artifact@v8
+        continue-on-error: true
+        with:
+          name: tests-windows-latest-net10.0
+          path: artifacts/qualification-inputs/windows
+      - name: Combine actual reports and evaluate production evidence
+        if: always()
+        shell: bash
+        run: |
+          mkdir -p artifacts/qualification
+          for name in portable.json console-pty.json comparison-cli.json; do
+            if test -f "artifacts/qualification-inputs/linux/$name"; then
+              cp "artifacts/qualification-inputs/linux/$name" "artifacts/qualification/$name"
+            fi
+          done
+          for name in native-windows.json windows-acceptance.json; do
+            if test -f "artifacts/qualification-inputs/windows/$name"; then
+              cp "artifacts/qualification-inputs/windows/$name" "artifacts/qualification/$name"
+            fi
+          done
+          # A separately performed, matching-source manual record can accompany the source.
+          if test -f docs/validation/windows-acceptance.json; then
+            cp docs/validation/windows-acceptance.json artifacts/qualification/windows-acceptance.json
+          fi
+          python3 scripts/release_gate.py --root . --reports artifacts/qualification --output artifacts/qualification/release-gate.json
+      - name: Upload release-gate report
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: production-evidence
+          path: artifacts/qualification/*.json
+          if-no-files-found: warn

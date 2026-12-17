@@ -1,0 +1,2 @@
+Shared notes
+Unicode is preserved: café, résumé, नमस्ते, こんにちは.

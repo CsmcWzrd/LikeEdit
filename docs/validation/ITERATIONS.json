@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "product": "LikeEdit Notepad",
+  "version": "1.1.0-rc.1",
+  "iterations": [
+    {
+      "iteration": 1,
+      "area": "Recover verified application baseline",
+      "result": "Verified the 1.0.0-rc.1 ZIP SHA256 and145 exact manifest entries before editing."
+    },
+    {
+      "iteration": 2,
+      "area": "Comparison engine and command line",
+      "result": "Exact byte comparison, Unicode text alignment, bounded fallback, recursive statuses, cancellation and -d argument/report handling."
+    },
+    {
+      "iteration": 3,
+      "area": "Windows comparison UI",
+      "result": "Independent result tabs, read-only syntax grids, change navigation, directory drilldown, refresh/cancel and floating appearance toolbar."
+    },
+    {
+      "iteration": 4,
+      "area": "File History",
+      "result": "8192-entry virtual list, full-path filtering, double-click/Enter opening, atomic persisted Clear and compatibility with existing history."
+    },
+    {
+      "iteration": 5,
+      "area": "Review and integrity fixes",
+      "result": "Fixed duplicate traversal diagnostics, Linux FIFO handling, stale encoding reuse, worker cancellation races, path normalization, font/long-line rendering and net8 nullable style warnings."
+    },
+    {
+      "iteration": 6,
+      "area": "Final available qualification",
+      "result": "Both seven-project builds pass with0warnings/errors;312portable,18comparisonCLI,8PTY per framework and29validator tests pass. Windows x64 apphosts and86-case native runner published;20manual observations pending."
+    },
+    {
+      "iteration": 7,
+      "area": "Showcase",
+      "result": "Four generated illustrative previews show file comparison, recursive directory results, ten editor tabs and History/Clear. They are not native execution evidence."
+    }
+  ]
+}

@@ -1,0 +1,233 @@
+test_automated_native_report_cannot_replace_manual_acceptance (__main__.ReleaseGateTests.test_automated_native_report_cannot_replace_manual_acceptance) ... ok
+test_compatibility_layer_blocks (__main__.ReleaseGateTests.test_compatibility_layer_blocks) ... ok
+test_disagreeing_assembly_fingerprints_block (__main__.ReleaseGateTests.test_disagreeing_assembly_fingerprints_block) ... ok
+test_duplicate_cases_block (__main__.ReleaseGateTests.test_duplicate_cases_block) ... ok
+test_failed_result_with_falsely_green_counts_blocks (__main__.ReleaseGateTests.test_failed_result_with_falsely_green_counts_blocks) ... ok
+test_fingerprint_ignores_generated_reports_and_normalizes_checkout_endings (__main__.ReleaseGateTests.test_fingerprint_ignores_generated_reports_and_normalizes_checkout_endings) ... ok
+test_future_timestamp_blocks (__main__.ReleaseGateTests.test_future_timestamp_blocks) ... ok
+test_linux_native_report_is_not_windows_evidence (__main__.ReleaseGateTests.test_linux_native_report_is_not_windows_evidence) ... ok
+test_manual_acceptance_cannot_predate_metadata_capture (__main__.ReleaseGateTests.test_manual_acceptance_cannot_predate_metadata_capture) ... ok
+test_manual_acceptance_rejects_changed_metadata (__main__.ReleaseGateTests.test_manual_acceptance_rejects_changed_metadata) ... ok
+test_manual_acceptance_requires_observations (__main__.ReleaseGateTests.test_manual_acceptance_requires_observations) ... ok
+test_manual_acceptance_requires_tester_and_ime (__main__.ReleaseGateTests.test_manual_acceptance_requires_tester_and_ime) ... ok
+test_matching_temporary_fixtures_pass_validator (__main__.ReleaseGateTests.test_matching_temporary_fixtures_pass_validator) ... ok
+test_missing_manual_acceptance_blocks (__main__.ReleaseGateTests.test_missing_manual_acceptance_blocks) ... ok
+test_missing_named_case_blocks (__main__.ReleaseGateTests.test_missing_named_case_blocks) ... ok
+test_missing_native_report_blocks (__main__.ReleaseGateTests.test_missing_native_report_blocks) ... ok
+test_native_case_discovery_includes_toolbar_file (__main__.ReleaseGateTests.test_native_case_discovery_includes_toolbar_file) ... ok
+test_noninteractive_windows_blocks (__main__.ReleaseGateTests.test_noninteractive_windows_blocks) ... ok
+test_old_timestamp_blocks (__main__.ReleaseGateTests.test_old_timestamp_blocks) ... ok
+test_production_policy_requires_separate_acceptance_file (__main__.ReleaseGateTests.test_production_policy_requires_separate_acceptance_file) ... ok
+test_skipped_cases_block (__main__.ReleaseGateTests.test_skipped_cases_block) ... ok
+test_stale_source_blocks (__main__.ReleaseGateTests.test_stale_source_blocks) ... ok
+test_template_is_never_completed_acceptance_evidence (__main__.ReleaseGateTests.test_template_is_never_completed_acceptance_evidence) ... ok
+test_wrong_framework_blocks (__main__.ReleaseGateTests.test_wrong_framework_blocks) ... ok
+test_wrong_native_architecture_blocks (__main__.ReleaseGateTests.test_wrong_native_architecture_blocks) ... ok
+
+----------------------------------------------------------------------
+Ran 25 tests in 0.054s
+
+OK
+  Determining projects to restore...
+  Restored /workspace/scratch/659dbfe320ef/LikeEdit.CSharp/src/LikeEdit.WinForms/LikeEdit.WinForms.csproj (in 165 ms).
+  Restored /workspace/scratch/659dbfe320ef/LikeEdit.CSharp/tests/LikeEdit.Tests/LikeEdit.Tests.csproj (in 165 ms).
+  Restored /workspace/scratch/659dbfe320ef/LikeEdit.CSharp/src/LikeEdit.Core/LikeEdit.Core.csproj (in 156 ms).
+  Restored /workspace/scratch/659dbfe320ef/LikeEdit.CSharp/src/LikeEdit.Syntax/LikeEdit.Syntax.csproj (in 165 ms).
+  Restored /workspace/scratch/659dbfe320ef/LikeEdit.CSharp/src/LikeEdit.Console/LikeEdit.Console.csproj (in 165 ms).
+  Restored /workspace/scratch/659dbfe320ef/LikeEdit.CSharp/tests/LikeEdit.WinForms.Tests/LikeEdit.WinForms.Tests.csproj (in 166 ms).
+  Restored /workspace/scratch/659dbfe320ef/LikeEdit.CSharp/src/LikeEdit.Demo.WinForms/LikeEdit.Demo.WinForms.csproj (in 165 ms).
+  LikeEdit.Core -> /workspace/scratch/659dbfe320ef/LikeEdit.CSharp/src/LikeEdit.Core/bin/Release/net8.0/LikeEdit.Core.dll
+  LikeEdit.Syntax -> /workspace/scratch/659dbfe320ef/LikeEdit.CSharp/src/LikeEdit.Syntax/bin/Release/net8.0/LikeEdit.Syntax.dll
+  LikeEdit.Console -> /workspace/scratch/659dbfe320ef/LikeEdit.CSharp/src/LikeEdit.Console/bin/Release/net8.0/LikeEdit.Console.dll
+  LikeEdit.WinForms -> /workspace/scratch/659dbfe320ef/LikeEdit.CSharp/src/LikeEdit.WinForms/bin/Release/net8.0-windows/LikeEdit.WinForms.dll
+  LikeEdit.Demo.WinForms -> /workspace/scratch/659dbfe320ef/LikeEdit.CSharp/src/LikeEdit.Demo.WinForms/bin/Release/net8.0-windows/LikeEdit.Demo.WinForms.dll
+  LikeEdit.Tests -> /workspace/scratch/659dbfe320ef/LikeEdit.CSharp/tests/LikeEdit.Tests/bin/Release/net8.0/LikeEdit.Tests.dll
+  LikeEdit.WinForms.Tests -> /workspace/scratch/659dbfe320ef/LikeEdit.CSharp/tests/LikeEdit.WinForms.Tests/bin/Release/net8.0-windows/LikeEdit.WinForms.Tests.dll
+
+Build succeeded.
+    0 Warning(s)
+    0 Error(s)
+
+Time Elapsed 00:00:22.40
+PASS Document: empty document has one line
+PASS Document: mixed endings normalize and preserve final newline
+PASS Document: invalid UTF-16 and NUL rejected
+PASS Document: position order and range normalization
+PASS Document: offsets roundtrip across newline
+PASS Document: multiline selected text
+PASS Editing: insert split and join
+PASS Editing: delete forward joins lines
+PASS Editing: multiline paste one undo unit
+PASS Editing: reversed selection replacement
+PASS Editing: select all delete leaves one empty line
+PASS Editing: empty operations do not create undo entries
+PASS Editing: invalid insertion leaves document and journal intact
+PASS Undo: savepoint survives undo and redo
+PASS Undo: branch invalidates redo without reusing savepoint
+PASS Undo: direct document edit invalidates stale session journal
+PASS Undo: saving does not erase undo history
+PASS Read only: insertion deletion undo redo replace cannot modify
+PASS Unicode: surrogate pair navigates and deletes as one unit
+PASS Unicode: combining sequence navigates and deletes together
+PASS Unicode: adding combining mark is exactly reversible
+PASS Unicode: insertion before combining mark places caret after resulting grapheme
+PASS Unicode: line join with combining mark keeps caret at valid following boundary
+PASS Unicode: emoji family is one text element
+PASS Navigation: vertical desired column preserved through short line
+PASS Navigation: shift arrows select and ordinary arrow collapses
+PASS Navigation: document home/end and page clamps
+PASS Escape: four presses emit once and preserve document
+PASS Escape: held-key repeats do not count
+PASS Escape: intervening ignored key and text reset sequence
+PASS Escape: independent editors cannot combine counters
+PASS Escape: prompt cancels on first press and still counts
+PASS Vi: insert append home end
+PASS Vi: text chunk switching into Insert preserves surrogate pairs
+PASS Vi: counted moves and gg G
+PASS Vi: dd at beginning middle and final line
+PASS Vi: counted dd one undo unit
+PASS Vi: yy p register isolated between instances
+PASS Vi: open line above and below
+PASS Vi: word movement crosses punctuation and lines
+PASS Navigation: word motions cannot stall inside joined emoji
+PASS Navigation: backward words skip blank lines and retain combining text
+PASS Ex: commands delegate exact arguments and force flags
+PASS Ex: Enter dispatches prompt once
+PASS Ex: prompt backspace handles grapheme and exits empty prompt
+PASS Search: forward wraps and backward finds previous
+PASS Search: case setting and multiline match
+PASS Search: command prompt and n repeat
+PASS Replace all: nonoverlapping literal replacement and atomic undo
+PASS Replace all: empty pattern is a no-op
+PASS Events: first changed line tracks mutation and undo
+PASS Independent editors: document undo modes and selections isolated
+PASS Disposal: unsubscribes and rejects further interaction
+PASS Files: BOM CRLF Unicode and final newline roundtrip
+PASS Files: no BOM and no trailing newline preserved
+PASS Files: new save creates path and clean savepoint
+PASS Files: invalid UTF-8 rejected
+PASS Files: binary NUL rejected
+PASS Files: oversized sparse file rejected before reading
+PASS Files: external modifications protected
+PASS Files: failed save preserves buffer and leaves no temp file
+PASS Files: atomic replacement leaves no temporary files
+PASS Files: save through symbolic link is rejected safely
+PASS Properties: newline and BOM changes mark document dirty
+PASS Formatting: reverted BOM and newline return to the saved state
+PASS Formatting: file format changes preserve text undo and redo
+PASS Formatting: changed events distinguish content format and savepoint
+PASS Recovery marker: empty draft stays dirty until explicitly saved
+PASS Search: literal partial graphemes never select unrelated characters
+PASS Replace all: partial graphemes are preserved
+PASS Search: emoji subcomponents are not individual matches
+PASS Search: invalid UTF16 query and replacement do not mutate text
+PASS Search: backward search handles overlapping boundary matches
+PASS Search: command repeats preserve case sensitivity
+PASS Escape: modified Escape resets and does not count
+PASS Prompt: batched input cannot embed line breaks in command text
+PASS Editing settings: tabs default literal and optional spaces align stops
+PASS Editing settings: autoindent Enter is one reversible operation
+PASS Editing settings: autoindent preserves selection prefix and pasted newlines
+PASS Editing settings: o and O copy indentation only when enabled
+PASS Editing settings: each session retains independent options
+PASS Vi: uppercase P pastes yanked lines before the caret line
+PASS Undo budget: oldest edits are evicted without changing current text
+PASS Undo budget: reducing history keeps reachable redo order
+PASS Undo budget: oversized edits clear incompatible history but retain data
+PASS Undo budget: redo branching updates retained byte count
+PASS Files: deleted original is an external conflict and is not recreated
+PASS Files: changed output after save is detected on the next save
+PASS Randomized edit journal: 400 mixed edits undo and redo exactly
+PASS Syntax / extension mapping
+PASS Syntax / C keyword
+PASS Syntax / Cpp keyword
+PASS Syntax / CSharp keyword
+PASS Syntax / Python keyword
+PASS Syntax / JavaScript keyword
+PASS Syntax / TypeScript keyword
+PASS Syntax / Json keyword
+PASS Syntax / Shell keyword
+PASS Syntax / Css keyword
+PASS Syntax / Rust keyword
+PASS Syntax / Go keyword
+PASS Syntax / Java keyword
+PASS Syntax / Sql keyword
+PASS Syntax / PowerShell keyword
+PASS Syntax / Yaml keyword
+PASS Syntax / Ini keyword
+PASS Syntax / C++ includes inherited C keywords
+PASS Syntax / plain text stays plain
+PASS Syntax / identifiers are not substring keywords
+PASS Syntax / escaped C# keyword identifier
+PASS Syntax / C# built-in types
+PASS Syntax / normal string escaped quotes
+PASS Syntax / multiline block comment closes before code
+PASS Syntax / comment markers inside strings
+PASS Syntax / nested Rust comments
+PASS Syntax / C comments do not nest
+PASS Syntax / C# multiline verbatim strings and doubled quotes
+PASS Syntax / C# interpolated inner expression quotes
+PASS Syntax / C# raw delimiter width
+PASS Syntax / C# multiple-dollar raw string prefix
+PASS Syntax / C# broken normal string recovers next line
+PASS Syntax / Python triple quotes
+PASS Syntax / Python decorators
+PASS Syntax / C++ custom raw delimiter
+PASS Syntax / Rust raw strings and lifetimes
+PASS Syntax / Java text blocks
+PASS Syntax / Go raw string
+PASS Syntax / JavaScript template literal multiline
+PASS Syntax / JavaScript regex character class and division
+PASS Syntax / JSON property names and literals
+PASS Syntax / SQL escaped quotes and dollar strings
+PASS Syntax / HTML multiline comments
+PASS Syntax / XML multiline tag attribute
+PASS Syntax / XML CDATA excludes tags
+PASS Syntax / shell quoted hash and heredoc
+PASS Syntax / PowerShell here string and block comment
+PASS Syntax / YAML block scalar dedent
+PASS Syntax / Markdown fences require matching marker width
+PASS Syntax / numeric exponents and operators remain separate
+PASS Syntax / preprocessor begins after whitespace only
+PASS Syntax / cache reuses unedited lines and invalidates multiline state
+PASS Syntax / cache preserves prefix on later-line change
+PASS Syntax / independent cache and highlighter replacement
+PASS Syntax / empty lines carry multiline comment state
+PASS Syntax / disposed cache detaches and rejects reads
+PASS Syntax / invalid custom token offsets rejected
+PASS Syntax / randomized coverage and state progress
+PASS layout.tab-columns-and-hit-test
+PASS layout.unicode-graphemes-and-wide-cells
+PASS layout.flag-keycap-and-emoji-presentation-width
+PASS layout.control-characters-displayed-safely
+PASS layout.empty-and-clamped-columns
+PASS Preferences: bounded normalization and theme names
+PASS Preferences: roundtrip defaults and per-document isolation
+PASS Preferences: corrupt file preserved without enabling overwrite
+PASS Preferences: newer format preserved
+PASS Preferences: oversized input rejected before deserialization
+PASS Preferences: document history bounded to most recent 200 entries
+PASS Recovery: active session not offered as abandoned
+PASS Recovery: complete Unicode draft restores unnamed and dirty
+PASS Recovery: empty draft is still unsaved
+PASS Recovery: restoration cannot silently overwrite original file
+PASS Recovery: two processes' journals remain isolated
+PASS Recovery: corrupt and future snapshots retained for inspection
+PASS Recovery: checksum corruption detected
+PASS Recovery: acknowledge only after transfer and remove saved drafts
+PASS Recovery: oversized revision preserves previous checkpoint
+PASS Recovery: scan bounds retained drafts without deleting excess
+PASS Syntax cache: formatting and saved state do not invalidate text tokens
+PASS Recovery: disposed journal refuses further writes
+
+170/170 passed; 0 failed; 0.507s
+PASS Redirected --help exits successfully
+PASS Redirected editing is rejected clearly
+PASS Insert, :w, keyword colors, four-Escape exit, terminal restoration
+PASS Dirty four-Escape quit guard preserves data until Ctrl+S
+PASS Multiple buffers, bottom-half picker, automatic insert, isolated saved text
+PASS UTF-8 typing preserves accented, supplementary and combining characters
+PASS Source terminal-control sequences are rendered safely and bytes remain unchanged
+PASS Failed :wq keeps unsaved buffer alive; explicit :q! exits
+8/8 terminal scenarios passed
+Build and requested tests succeeded for net8.0. Portable report: /workspace/scratch/659dbfe320ef/LikeEdit.CSharp/artifacts/tests/net8.0/portable.json

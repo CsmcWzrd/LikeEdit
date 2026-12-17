@@ -1,0 +1,27 @@
+{
+  "port": "LikeEdit C#",
+  "version": "1.1.0-rc.1",
+  "sourceArchives": [
+    {
+      "name": "LikeEdit-Unix-v1.1.0-source.zip",
+      "sha256": "22e756d20e8d7c4f0462b9d96b8b7d42aa03b5d49b67623a47f3b6142b6449d5",
+      "bytes": 126840
+    },
+    {
+      "name": "LikeEdit-v1.0.0-source.zip",
+      "sha256": "4be5f654921c9eb6cbf105b7061159d5085b7f8150810ee6c7b02129582ddffd",
+      "bytes": 30758
+    }
+  ],
+  "sourceInspection": [
+    "Windows README, design notes, document/input implementation and syntax scanner",
+    "Unix README, porting notes and implementation layout"
+  ],
+  "implementation": "New managed C# implementation; no native source copied into this package.",
+  "managedBaseline": {
+    "name": "LikeEdit-CSharp-1.0.0-Source.zip",
+    "sha256": "0292faf05605e40f676a198fbd3f83ef76f2d69f105fa2d36fbca9f0609c55f6",
+    "manifestFilesVerified": 58,
+    "libraryFileId": "libfile_3c868011924c819199ae148888e193b5"
+  }
+}

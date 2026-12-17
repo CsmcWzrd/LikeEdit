@@ -1,0 +1,20 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>$(LikeEditTargetFramework)-windows</TargetFramework>
+    <OutputType>WinExe</OutputType>
+    <UseWindowsForms>true</UseWindowsForms>
+    <EnableWindowsTargeting>true</EnableWindowsTargeting>
+    <ApplicationHighDpiMode>PerMonitorV2</ApplicationHighDpiMode>
+    <AssemblyName>LikeEdit.Notepad</AssemblyName>
+    <RootNamespace>LikeEdit.Notepad</RootNamespace>
+    <Product>LikeEdit Notepad</Product>
+    <Title>LikeEdit Notepad</Title>
+    <Description>Tabbed text and source editor using the LikeEdit library.</Description>
+    <Version>1.1.0-rc.1</Version>
+    <ApplicationIcon>../../assets/LikeEditNotepad.ico</ApplicationIcon>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../LikeEdit.WinForms/LikeEdit.WinForms.csproj" />
+    <EmbeddedResource Include="../../assets/LikeEditNotepad.ico" LogicalName="LikeEdit.Notepad.AppIcon.ico" />
+  </ItemGroup>
+</Project>

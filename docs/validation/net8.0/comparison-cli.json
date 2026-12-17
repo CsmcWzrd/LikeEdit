@@ -1,0 +1,136 @@
+{
+  "schemaVersion": 1,
+  "suite": "LikeEdit.Comparison.Cli",
+  "sourceFingerprint": "fa814b8565c39ac80f2d2dfafa37f77304b76eb7368d80efb646058fcaae56bf",
+  "assemblyFingerprints": {
+    "LikeEdit.Console": "fa814b8565c39ac80f2d2dfafa37f77304b76eb7368d80efb646058fcaae56bf",
+    "LikeEdit.Core": "fa814b8565c39ac80f2d2dfafa37f77304b76eb7368d80efb646058fcaae56bf",
+    "LikeEdit.Syntax": "fa814b8565c39ac80f2d2dfafa37f77304b76eb7368d80efb646058fcaae56bf"
+  },
+  "assemblyFingerprintsMatch": true,
+  "framework": "net8.0",
+  "timestampUtc": "2026-12-14T11:01:48.801718+00:00",
+  "environment": {
+    "osPlatform": "Linux",
+    "osDescription": "Debian GNU/Linux 13 (trixie)",
+    "frameworkDescription": ".NET 8.0.34",
+    "architecture": "X64",
+    "userInteractive": true
+  },
+  "total": 18,
+  "passed": 18,
+  "failed": 0,
+  "skipped": 0,
+  "assemblySha256": "ddb7fab37ec083112e9e590cbc6523ac1c1374c94e8ab24d0a6411c309e43f46",
+  "inputsUnchanged": true,
+  "results": [
+    {
+      "name": "CLI diff: changed source files emit actual removed and added lines",
+      "passed": true,
+      "elapsedMilliseconds": 84.31243200038807,
+      "error": null
+    },
+    {
+      "name": "CLI diff: identical Unicode files return zero without change hunks",
+      "passed": true,
+      "elapsedMilliseconds": 73.14234899968142,
+      "error": null
+    },
+    {
+      "name": "CLI diff: recursive sample directories report all ten leaf outcomes",
+      "passed": true,
+      "elapsedMilliseconds": 94.35414000017772,
+      "error": null
+    },
+    {
+      "name": "CLI diff: equal directory trees return zero",
+      "passed": true,
+      "elapsedMilliseconds": 94.2958370001179,
+      "error": null
+    },
+    {
+      "name": "CLI diff: equal-size binary differences have an explicit nontext result",
+      "passed": true,
+      "elapsedMilliseconds": 75.42278300024918,
+      "error": null
+    },
+    {
+      "name": "CLI diff: identical binary bytes return zero",
+      "passed": true,
+      "elapsedMilliseconds": 65.84718800013434,
+      "error": null
+    },
+    {
+      "name": "CLI diff: empty files and insertion into an empty file are distinct",
+      "passed": true,
+      "elapsedMilliseconds": 146.37689500023043,
+      "error": null
+    },
+    {
+      "name": "CLI diff: BOM-only differences are reported even when text agrees",
+      "passed": true,
+      "elapsedMilliseconds": 90.47341199993753,
+      "error": null
+    },
+    {
+      "name": "CLI diff: missing final newline is visible in the report",
+      "passed": true,
+      "elapsedMilliseconds": 83.43580800010386,
+      "error": null
+    },
+    {
+      "name": "CLI diff: missing and extra operands are rejected",
+      "passed": true,
+      "elapsedMilliseconds": 192.14245900002425,
+      "error": null
+    },
+    {
+      "name": "CLI diff: missing input returns an error",
+      "passed": true,
+      "elapsedMilliseconds": 67.49417699984406,
+      "error": null
+    },
+    {
+      "name": "CLI diff: mixed file and directory roots are rejected",
+      "passed": true,
+      "elapsedMilliseconds": 85.3693160001967,
+      "error": null
+    },
+    {
+      "name": "CLI diff: unknown options include usage instead of opening a file",
+      "passed": true,
+      "elapsedMilliseconds": 55.75887300028626,
+      "error": null
+    },
+    {
+      "name": "CLI diff: paths containing spaces are separate operands",
+      "passed": true,
+      "elapsedMilliseconds": 78.90187899965895,
+      "error": null
+    },
+    {
+      "name": "CLI diff: option terminator accepts hyphen-prefixed file names",
+      "passed": true,
+      "elapsedMilliseconds": 81.55015499960427,
+      "error": null
+    },
+    {
+      "name": "CLI diff: source terminal-control characters are escaped",
+      "passed": true,
+      "elapsedMilliseconds": 92.7984429999924,
+      "error": null
+    },
+    {
+      "name": "CLI diff: UTF-16 BOM text produces a Unicode line report",
+      "passed": true,
+      "elapsedMilliseconds": 78.70228199999474,
+      "error": null
+    },
+    {
+      "name": "CLI diff: nested file-directory conflicts count as differences",
+      "passed": true,
+      "elapsedMilliseconds": 80.51618799981952,
+      "error": null
+    }
+  ]
+}

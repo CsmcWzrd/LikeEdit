@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "timestampUtc": "2026-12-14T11:02:08.632563+00:00",
+  "sourceFingerprint": "fa814b8565c39ac80f2d2dfafa37f77304b76eb7368d80efb646058fcaae56bf",
+  "publication": "framework-dependent win-x64",
+  "nativeWindowsExecuted": false,
+  "executables": [
+    {
+      "path": "console/LikeEdit.Console.exe",
+      "bytes": 162304,
+      "sha256": "857b6b689399ea745cdb0c624f70960cb4c4780ca5633accea64eb4385818827",
+      "peMachine": "0x8664",
+      "format": "Windows PE x64"
+    },
+    {
+      "path": "gui/LikeEdit.Notepad.exe",
+      "bytes": 173056,
+      "sha256": "3c3fdb24f3f25b3ea0e6ed931af4418d39d48ccd71077f5da0466b2699044450",
+      "peMachine": "0x8664",
+      "format": "Windows PE x64"
+    },
+    {
+      "path": "native-tests/LikeEdit.Notepad.exe",
+      "bytes": 173056,
+      "sha256": "3c3fdb24f3f25b3ea0e6ed931af4418d39d48ccd71077f5da0466b2699044450",
+      "peMachine": "0x8664",
+      "format": "Windows PE x64"
+    },
+    {
+      "path": "native-tests/LikeEdit.WinForms.Tests.exe",
+      "bytes": 162304,
+      "sha256": "3eb0aa99c488b4c837fcb35fb3971276a5bdc1eeb2412a4f5ffd6ef719e17038",
+      "peMachine": "0x8664",
+      "format": "Windows PE x64"
+    }
+  ],
+  "publishedConsoleBuildInfo": {
+    "schemaVersion": 1,
+    "sourceFingerprint": "fa814b8565c39ac80f2d2dfafa37f77304b76eb7368d80efb646058fcaae56bf",
+    "assemblyFingerprints": {
+      "LikeEdit.Console": "fa814b8565c39ac80f2d2dfafa37f77304b76eb7368d80efb646058fcaae56bf",
+      "LikeEdit.Core": "fa814b8565c39ac80f2d2dfafa37f77304b76eb7368d80efb646058fcaae56bf",
+      "LikeEdit.Syntax": "fa814b8565c39ac80f2d2dfafa37f77304b76eb7368d80efb646058fcaae56bf"
+    },
+    "assemblyFingerprintsMatch": true,
+    "framework": "net10.0",
+    "environment": {
+      "osPlatform": "Linux",
+      "osDescription": "Debian GNU/Linux 13 (trixie)",
+      "frameworkDescription": ".NET 10.0.16",
+      "architecture": "X64",
+      "userInteractive": true
+    }
+  },
+  "nativeTestAppAndLibraryCopiesMatchGui": true,
+  "metadataExecutionNote": "Published console metadata was read using the Linux .NET runtime; Windows executables were not run."
+}

@@ -1,0 +1,11 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>$(LikeEditTargetFramework)-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <EnableWindowsTargeting>true</EnableWindowsTargeting>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../LikeEdit.Core/LikeEdit.Core.csproj" />
+    <ProjectReference Include="../LikeEdit.Syntax/LikeEdit.Syntax.csproj" />
+  </ItemGroup>
+</Project>

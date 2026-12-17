@@ -1,0 +1,13 @@
+<Project>
+  <PropertyGroup>
+    <LikeEditTargetFramework Condition="'$(LikeEditTargetFramework)' == ''">net8.0</LikeEditTargetFramework>
+    <LangVersion>12.0</LangVersion>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Deterministic>true</Deterministic>
+    <Version>1.3.0-rc.1</Version>
+    <Authors>Anoop Kumar Narayanan</Authors>
+    <Product>LikeEdit C#</Product>
+    <EnableNETAnalyzers>true</EnableNETAnalyzers>
+  </PropertyGroup>
+</Project>

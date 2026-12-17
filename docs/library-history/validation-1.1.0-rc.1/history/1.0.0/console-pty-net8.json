@@ -1,0 +1,14 @@
+{
+  "platform": "Linux",
+  "scenario_count": 8,
+  "passed": [
+    "Redirected --help exits successfully",
+    "Redirected editing is rejected clearly",
+    "Insert, :w, keyword colors, four-Escape exit, terminal restoration",
+    "Dirty four-Escape quit guard preserves data until Ctrl+S",
+    "Multiple buffers, bottom-half picker, automatic insert, isolated saved text",
+    "UTF-8 typing preserves accented, supplementary and combining characters",
+    "Source terminal-control sequences are rendered safely and bytes remain unchanged",
+    "Failed :wq keeps unsaved buffer alive; explicit :q! exits"
+  ]
+}

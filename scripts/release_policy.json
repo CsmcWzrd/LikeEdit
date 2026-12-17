@@ -1,0 +1,131 @@
+{
+  "schemaVersion": 1,
+  "productionFramework": "net10.0",
+  "compatibilityFramework": "net8.0",
+  "maxEvidenceAgeHours": 168,
+  "requiredEvidence": [
+    {
+      "file": "portable.json",
+      "suite": "LikeEdit.Tests",
+      "assemblies": [
+        "LikeEdit.Tests",
+        "LikeEdit.Core",
+        "LikeEdit.Syntax"
+      ],
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "minimumCases": 309
+    },
+    {
+      "file": "console-pty.json",
+      "suite": "LikeEdit.Console.Pty",
+      "assemblies": [
+        "LikeEdit.Console",
+        "LikeEdit.Core",
+        "LikeEdit.Syntax"
+      ],
+      "platforms": [
+        "Linux",
+        "macOS"
+      ],
+      "minimumCases": 8
+    },
+    {
+      "file": "comparison-cli.json",
+      "suite": "LikeEdit.Comparison.Cli",
+      "assemblies": [
+        "LikeEdit.Console",
+        "LikeEdit.Core",
+        "LikeEdit.Syntax"
+      ],
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "minimumCases": 18
+    },
+    {
+      "file": "native-windows.json",
+      "suite": "LikeEdit.WinForms.Tests",
+      "assemblies": [
+        "LikeEdit.WinForms.Tests",
+        "LikeEdit.Core",
+        "LikeEdit.Syntax",
+        "LikeEdit.WinForms",
+        "LikeEdit.Notepad"
+      ],
+      "platforms": [
+        "Windows"
+      ],
+      "interactive": true,
+      "nativeWindows": true,
+      "minimumCases": 86,
+      "requiredCases": [
+        "four Esc returns focus without closing a tab or invoking the form CancelButton",
+        "autorepeat does not advance the Esc counter",
+        "tab and focus changes reset each session's Esc counter",
+        "undo and caret histories remain independent across tabs",
+        "Ctrl+Shift+S emits one save-as request",
+        "dirty tabs cannot close without a host decision",
+        "bottom-half picker opens without destroying editors",
+        "surrogate pair text input is inserted as one character",
+        "read-only editor preserves text during keyboard editing",
+        "all built-in syntax modes paint in a real control",
+        "externally owned session remains usable after control disposal",
+        "explicit language and custom highlighter survive save",
+        "disposing editor preserves host-owned context menu"
+      ],
+      "discoverNativeCases": true,
+      "architectures": [
+        "X64"
+      ]
+    },
+    {
+      "file": "windows-acceptance.json",
+      "suite": "LikeEdit.Windows.Acceptance",
+      "assemblies": [
+        "LikeEdit.WinForms.Tests",
+        "LikeEdit.Core",
+        "LikeEdit.Syntax",
+        "LikeEdit.WinForms",
+        "LikeEdit.Notepad"
+      ],
+      "platforms": [
+        "Windows"
+      ],
+      "architectures": [
+        "X64"
+      ],
+      "interactive": true,
+      "nativeWindows": true,
+      "manualAcceptance": true,
+      "minimumCases": 20,
+      "requiredCases": [
+        "Windows DPI 100%: text, caret, selection and floating toolbar remain aligned",
+        "Windows DPI 150%: text, caret, selection and floating toolbar remain aligned",
+        "Windows DPI 200%: text, caret, selection and floating toolbar remain aligned",
+        "Windows IME: committed Unicode input roundtrips without corruption",
+        "Windows clipboard: Unicode copy, cut and paste roundtrip",
+        "Windows Escape: four physical presses return focus without closing tabs",
+        "Windows Escape: held-key autorepeat does not trigger exit",
+        "Windows tabs: Escape sequence and editing state remain isolated",
+        "Windows toolbar: keyboard access, focus return and settings changes",
+        "Windows toolbar: vertical drag stays inside editor bounds",
+        "Windows toolbar: narrow host remains usable and controls stay visible",
+        "Notepad: opening and saving ASCII and UTF-8/16/32 files preserves chosen encoding and BOM",
+        "Notepad: Save As conversion errors and cancellation preserve the document and source file",
+        "Notepad: close buttons and normal typing remain safe across several tabs",
+        "Notepad: settings and recovery restore Unicode drafts without overwriting originals",
+        "Notepad: print preview and page setup paginate text without clipping or changing the document",
+        "Notepad comparison: file diff navigation, refresh and appearance preserve both input files",
+        "Notepad comparison: recursive directory results, drilldown and cancellation remain responsive",
+        "Notepad history: double-click and Enter reopen the selected file in a tab without losing existing edits",
+        "Notepad history: 8192-entry capacity and Clear persist without closing tabs or deleting source files"
+      ]
+    }
+  ]
+}

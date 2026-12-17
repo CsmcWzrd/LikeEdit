@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "version": "1.1.0-rc.1",
+  "productionReady": false,
+  "iterations": [
+    {
+      "id": 1,
+      "name": "Baseline recovery",
+      "status": "complete",
+      "result": "Recovered original managed source and verified58manifest entries."
+    },
+    {
+      "id": 2,
+      "name": "Core correctness",
+      "status": "complete",
+      "result": "Grapheme search/navigation, undo/savepoint/format, bounded history and external deletion fixes;89core cases passing."
+    },
+    {
+      "id": 3,
+      "name": "Floating toolbar",
+      "status": "implemented_native_execution_pending",
+      "result": "Per-instance right toolbar/settings/keyboard/geometry;11native toolbar cases compiled."
+    },
+    {
+      "id": 4,
+      "name": "Preferences and recovery",
+      "status": "portable_validation_complete",
+      "result": "Atomic settings, per-process bounded recovery, corrupt-file preservation and safe transfer;18persistence/cache cases passing."
+    },
+    {
+      "id": 5,
+      "name": "Host lifecycle hardening",
+      "status": "implemented_native_execution_pending",
+      "result": "Reentrant closure, ownership, hidden-find isolation, focused disposal and completed-close-only cleanup."
+    },
+    {
+      "id": 6,
+      "name": "Release qualification",
+      "status": "blocked_native_windows",
+      "result": "Both builds clean;170portable and8terminal cases pass per target;25validator tests pass;31native and11desktop cases await actualWindows."
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>$(LikeEditTargetFramework)-windows</TargetFramework>
+    <OutputType>Exe</OutputType>
+    <UseWindowsForms>true</UseWindowsForms>
+    <EnableWindowsTargeting>true</EnableWindowsTargeting>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../../src/LikeEdit.WinForms/LikeEdit.WinForms.csproj" />
+    <ProjectReference Include="../../src/LikeEdit.Notepad/LikeEdit.Notepad.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="../TestEvidence.cs" Link="TestEvidence.cs" />
+  </ItemGroup>
+</Project>
